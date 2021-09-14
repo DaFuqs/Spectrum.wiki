@@ -1,0 +1,39 @@
+If you dont't know what do do next you will find the most common answers here.
+
+> ! This whole page is considered to be one big spoiler. Half of the fun is figuring out stuff by yourself !
+
+<details> 
+  <summary>I don't know how to start</summary>
+  As soon as you find your first gemstone geode you are given Spectrums manual "Colorful World" and a new advancement tree. To progress take a look at your advancements from time to time. Newly unlocked manual entries (marked with (!)) can also help.
+</details>
+
+<details> 
+  <summary>I crafted an Pigment Pedestal, but it does not work</summary>
+  The Pigment Pedestal requires a redstone signal
+</details>
+
+<details> 
+  <summary>I can not craft an Item that I need to progress</summary>
+  Chances are you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example if you are missing the recipe for the "Bottle of Fading" try to find a Nether Fortress first.
+</details>
+
+<details> 
+  <summary>I can not find all kinds of geodes</summary>
+  Geodes generate at different world heights. Try to search in parts of the world with different height. Once you have found 3 different types you are golden!
+
+<details> 
+  <summary>The cyan ones</summary>
+  Search in steep hills and mountains. Time for an Adventure!
+</details>
+
+<details> 
+  <summary>The magenta ones</summary>
+  Those are the vanilla Amethyst ones. They are found deep underground. Maybe you will stumble about one in one of your mining trips.
+</details>
+
+<details> 
+  <summary>The yellow ones</summary>
+  Found near surface level. Pack your bundle and go on a small exploration trip. Who knows hat else you may find!
+</details>
+</details>
+
