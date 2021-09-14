@@ -11,3 +11,6 @@ _This mod is not meant to be rushed. It is best played alongside your normal pla
 The world is scattered with gemstone geodes. The vanilla Amethyst ones, but some more, too. If you manage to stumble upon one and get your first gemstone shards you will be gifted Spectrums manual "Colorful World". This is where the fun begins. 
 
 Have fun!
+
+# Playing with Friends
+Since Spectrum is highly progression driven some things that one player is able to do it not the thing another can, when lacking sufficient progression. That said 90 % of the progression can be done collaboratively perfectly fine, especially if sharing base and inventory. If anything, sharing newly found discoveries can be lots of fun!
