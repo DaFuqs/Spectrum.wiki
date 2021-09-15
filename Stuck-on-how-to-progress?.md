@@ -45,7 +45,6 @@ If you dont't know what do do next you will find the most common answers here.
   You unlocked the matching gemstone ore for that color. Dig around your geode and you will find a good load of ore to give you a gemstone shard kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
 </details>
 
-
 <details> 
   <summary>As I first used the Pedestal for crafting</summary>
   Go on a mining trip.
@@ -58,7 +57,7 @@ If you dont't know what do do next you will find the most common answers here.
 
 <details> 
   <summary>As I got my first Pigment Item</summary>
-  Did you stumble about clovers, already? Did you think you were so unlucky not to find a single four-leaved one? Now you can.
+  Did you stumble about clovers, already? and thought you were really unlucky?
 </details>
 
 <details> 
@@ -76,12 +75,10 @@ If you dont't know what do do next you will find the most common answers here.
   Visit the End.
 </details>
 
-
 <details> 
   <summary>As I improved my Pedestal with tree gemstones</summary>
   Search for a swamp.
 </details>
-
 
 <details> 
   <summary>As I improved my Pedestal the second time</summary>
