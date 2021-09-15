@@ -1,6 +1,6 @@
 If you dont't know what do do next you will find the most common answers here.
 
-> ! This whole page is considered to be one big spoiler. Half of the fun is figuring out stuff by yourself !
+> ! This whole page is considered to be major spoilers. Half of the fun is figuring out stuff by yourself !
 
 <details> 
   <summary>I don't know how to start</summary>
@@ -37,3 +37,55 @@ If you dont't know what do do next you will find the most common answers here.
 </details>
 </details>
 
+<details> 
+  <summary>I got a popup telling me something new in the world was revealed, but I can not find it</summary>
+
+<details> 
+  <summary>As I got my first gemstone</summary>
+  You unlocked the matching gemstone ore for that color. Dig around your geode and you will find a good load of ore to give you a gemstone shard kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
+</details>
+
+
+<details> 
+  <summary>As I first used the Pedestal for crafting</summary>
+  Go on a mining trip.
+</details>
+
+<details> 
+  <summary>As I crafted my first colored sapling</summary>
+  You can now see colored trees all arouund the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees.
+</details>
+
+<details> 
+  <summary>As I got my first Pigment Item</summary>
+  Did you stumble about clovers, already? Did you think you were so unlucky not to find a single four-leaved one? Now you can.
+</details>
+
+<details> 
+  <summary>As I got my first Corrupted Obsidian ore</summary>
+  Go on an exploration in a thunderstorm.
+</details>
+
+<details> 
+  <summary>As I picked up a pearl in the water</summary>
+  Try searching below the position where you found this pearl.
+</details>
+
+<details> 
+  <summary>As I got beneath the bedrock floor</summary>
+  Visit the End.
+</details>
+
+
+<details> 
+  <summary>As I improved my Pedestal with tree gemstones</summary>
+  Search for a swamp.
+</details>
+
+
+<details> 
+  <summary>As I improved my Pedestal the second time</summary>
+  Visit the Nether.
+</details>
+
+</details>
