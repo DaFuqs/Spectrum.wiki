@@ -13,22 +13,17 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 * "yellow" (int): Required amount of Citrine Powder
 * "black" (int): Required amount of Onyx Powder
 * "white" (int): Required amount of Moonstone Powder
-* "required_advancements" (optional): A list of advancements a player must have unlocked to craft his recipe. Will automatically show an unlock toast when advancement has been unlocked.
-* "world_conditions" (optional): A list of conditions about the world that have to be met for the crafting to progress
-* "start_crafting_effect" (optional): The effect that should play on the last crafting tick
-* "during_crafting_effects" (optional): The effect that should play while crafting. If it is a list the effects will be played in order, with each effect playing the same amount of time
-* "finish_crafting_effect" (optional): The effect that should play on the last crafting tick
-* "description" (optional): A localization string explaining the recipe (like the requirements). Is shown via Roughly Enough Items
+* "required_advancements" (optional): A list of advancements a player must have unlocked to craft his recipe. A list of advancements a player must have unlocked to craft his recipe. Spectrum will automatically show a toast to the player when these advancements have all been unlocked and the player can now craft this recipe
 
 ## Pedestal Tiers
-1. basic: Cyan, Magenta and Yellow variants
-1. simple: CMY variant with matching structure
-1. advanced: Onyx variant with matching structure
-1. complex: Moonstone variant with matching structure
+1. "basic": Cyan, Magenta and Yellow pedestal variants
+2. "simple": CMY pedestal variant with matching structure
+3. "advanced": Onyx pedestal variant with matching structure
+4. "complex": Moonstone pedestal variant with matching structure
 
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
-If you specify "black:2" in a "tier:simple" recipe chances are high, players will not be able to craft this recipe yet.
+If you specify "black": 2 in a "tier": "simple" recipe chances are players will not be able to craft this recipe yet.
 
 ## Example
 The default crafting recipe of the ender dropper
