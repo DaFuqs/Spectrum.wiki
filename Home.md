@@ -8,7 +8,7 @@ _This mod is not meant to be rushed. It is best enjoyed alongside your normal pl
 Have fun!
 
 ## Revelations
-As you make progress (like finding yourfirst geode, constructing a structure around the pigment pedestal or craft a specific item) new revelations are unlocked. Ores that previously looked like simple stone can now be seen and drop their ore items. What previously looked like oak trees will be dipped in color. New natural phenomena occur, like shooting stars.
+As you make progress (like finding your first geode, constructing a structure around the pigment pedestal or craft a specific item) new revelations are unlocked. Ores that previously looked like simple stone can now be seen and drop their ore items. What previously looked like oak trees will be dipped in color. New natural phenomena occur, like shooting stars.
 
 You will be notified via a toast message when new things become visible to you, without stating what exactly. Go on some mining and adventuring trips and sooner or later you will find it.
 
