@@ -1,10 +1,10 @@
 As a modpack maker you are able to add additional recipes for the fusion shrine. The fusion shrine requires a structure and an optional liquid to craft a list of item stacks to a single output stack.
 
 ## Properties
-* "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localisation string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "ingredients": A list of ingredients (item or tag). Max 8
 * "result": Output item stack; 1 ingredient can have >1 items as result, but not less than 1
-* "time": Time in ticks this recipes needs to craft
+* "time": Time in ticks this recipe needs to craft
 * "experience": How much experience should be spawned per 1 crushed ingredient
 * "fluid" (optional): The fluid that has to be in the shrine (omitting it means the shrine has to be empty)
 * "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player can now craft this recipe
