@@ -1,25 +1,25 @@
-If you dont't know what do do next you will find the most common answers here.
+If you don't know what to do next, you will find the most common answers here.
 
-> ! This whole page is considered to be major spoilers. Half of the fun is figuring out stuff by yourself !
+> ! This whole page consists of major spoilers. Half of the fun is figuring out stuff by yourself !
 
 <details> 
   <summary>I don't know how to start</summary>
-  As soon as you find your first gemstone geode you are given Spectrums manual "Colorful World" and a new advancement tree. To progress take a look at your advancements from time to time. Newly unlocked manual entries (marked with (!)) can also help.
+  As soon as you find your first gemstone geode, you are given Spectrums manual "Colorful World" and a new advancement tree. To progress, take a look at your advancements from time to time. Newly unlocked manual entries (marked with (!)) can also help.
 </details>
 
 <details> 
-  <summary>I crafted an Pigment Pedestal, but it does not work</summary>
+  <summary>I crafted a Pigment Pedestal, but it does not work</summary>
   The Pigment Pedestal requires a redstone signal
 </details>
 
 <details> 
   <summary>I can not craft an Item that I need to progress</summary>
-  Chances are you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example if you are missing the recipe for the "Bottle of Fading" try to find a Nether Fortress first.
+  Chances are, you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example, if you are missing the recipe for the "Bottle of Fading" try to find a Nether Fortress first.
 </details>
 
 <details> 
   <summary>I can not find all kinds of geodes</summary>
-  Geodes generate at different world heights. Try to search in parts of the world with different height. Once you have found 3 different types you are golden!
+  Geodes generate at different world heights. Try to search in parts of the world with different height. Once you have found 3 different types, you are golden!
 
 <details> 
   <summary>The cyan ones</summary>
@@ -42,7 +42,7 @@ If you dont't know what do do next you will find the most common answers here.
 
 <details> 
   <summary>As I got my first gemstone</summary>
-  You unlocked the matching gemstone ore for that color. Dig around your geode and you will find a good load of ore to give you a gemstone shard kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
+  You unlocked the matching gemstone ore for that color. Dig around your geode, and you will find a good load of ore to give you a gemstone shard kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
 </details>
 
 <details> 
@@ -52,12 +52,12 @@ If you dont't know what do do next you will find the most common answers here.
 
 <details> 
   <summary>As I crafted my first colored sapling</summary>
-  You can now see colored trees all arouund the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees.
+  You can now see colored trees all around the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees.
 </details>
 
 <details> 
   <summary>As I got my first Pigment Item</summary>
-  Did you stumble about clovers, already? and thought you were really unlucky?
+  Did you stumble about clovers, already? Did you think you were really unlucky?
 </details>
 
 <details> 
