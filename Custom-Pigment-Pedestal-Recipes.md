@@ -1,12 +1,12 @@
-As a modpack maker you are able to add additional recipes for the Pigment Pedestal. Depending on the recipe tier the Pigment Pedestal requires a structure built around it.
+As a modpack maker you are able to add additional recipes for the Pigment Pedestal. Depending on the recipe tier, the Pigment Pedestal requires a structure built around it.
 
 ## Properties
-* "group" (optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localisation string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* "group" (optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "pattern": A shaped crafting pattern in size up to 3x3. Exactly like in crafting table recipes
 * "key": A list of pattern entries mapped to an ingredients (item or tag). Exactly like in crafting table recipes
 * "result" (itemstack): Output item stack; 1 ingredient can have >1 items as result, but not less than 1
 * "tier" (pedestal tier): The required pedestal tier
-* "time" (int): Time in ticks this recipes needs to craft
+* "time" (int): Time in ticks this recipe needs to craft
 * "experience" (float): How much experience should be spawned per 1 crushed ingredient
 * "cyan" (int): Required amount of Topaz Powder
 * "magenta" (int): Required amount of Amethyst Powder
@@ -23,10 +23,10 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
-If you specify "black": 2 in a "tier": "simple" recipe chances are players will not be able to craft this recipe yet.
+If you specify "black": 2 in a "tier": "simple" recipe, chances are players will not be able to craft this recipe yet.
 
 ## Example
-The default crafting recipe of the ender dropper
+The default crafting recipe of the Ender Dropper
 
 ```
 {
