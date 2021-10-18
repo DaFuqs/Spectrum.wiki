@@ -14,3 +14,5 @@ Since Spectrums progression system is notably complex, you as a modpack maker ca
 2. Fusion Shrine recipes that have a required advancement set, that does not exist (making it impossible to unlock that recipe)
 3. Cloakable blocks/items that have a required advancement set, that does not exist (making the block/item unable to be revealed)
 4. Pigment Pedestal recipes that use a kind of gemstone powder not available at that recipe tier yet (making it unable for the player to craft it at this time). This is intended in some cases.
+
+This command also lists the amount of gemstone powder used in all recipes for each pedestal tier. This can be used to determine which color is used the most/least often to add some balance.
