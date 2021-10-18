@@ -1,5 +1,7 @@
 [About Spectrum](https://github.com/DaFuqs/Spectrum/wiki)
 
+[Design Principles](https://github.com/DaFuqs/Spectrum/wiki/Design-Principles)
+
 <u><b>For Players:</b></u>
 + [Getting Started](https://github.com/DaFuqs/Spectrum/wiki/getting-started)
 + [Color Symbolism](https://github.com/DaFuqs/Spectrum/wiki/Color-Symbolism)
