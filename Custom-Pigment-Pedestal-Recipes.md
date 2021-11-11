@@ -2,9 +2,9 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 
 ## Properties
 * "group" (optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* "pattern": A shaped crafting pattern in size up to 3x3. Exactly like in crafting table recipes
-* "key": A list of pattern entries mapped to an ingredients (item or tag). Exactly like in crafting table recipes
-* "result" (itemstack): Output item stack; 1 ingredient can have >1 items as result, but not less than 1
+* "pattern": A shaped crafting pattern in size up to 3x3. Exactly like in vanilla shaped crafting recipes
+* "key": A list of pattern entries mapped to an ingredients (item or tag). Exactly like in vanilla shaped crafting recipes
+* "result" (itemstack): Output item stack. Exactly like in vanilla recipes
 * "tier" (pedestal tier): The required pedestal tier
 * "time" (int): Time in ticks this recipe needs to craft
 * "experience" (float): How much experience should be spawned per 1 crushed ingredient
@@ -13,7 +13,8 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 * "yellow" (int): Required amount of Citrine Powder
 * "black" (int): Required amount of Onyx Powder
 * "white" (int): Required amount of Moonstone Powder
-* "required_advancements" (optional): A list of advancements a player must have unlocked to craft his recipe. A list of advancements a player must have unlocked to craft his recipe. Spectrum will automatically show a toast to the player when these advancements have all been unlocked and the player can now craft this recipe
+* "required_advancements" (string list, optional): A list of advancements a player must have unlocked to craft his recipe. A list of advancements a player must have unlocked to craft his recipe. Spectrum will automatically show a toast to the player when these advancements have all been unlocked and the player can now craft this recipe
+* "disable_yield_upgrade" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Defaults to false.
 
 ## Pedestal Tiers
 1. "basic": Cyan, Magenta and Yellow pedestal variants
@@ -23,7 +24,7 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
-If you specify "black": 2 in a "tier": "simple" recipe, chances are players will not be able to craft this recipe yet.
+If you specify "black": 2 in a "tier": "simple" recipe, chances are players will not be able to craft this recipe when unlocking it.
 
 ## Example
 The default crafting recipe of the Ender Dropper
