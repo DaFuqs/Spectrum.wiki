@@ -14,7 +14,7 @@ As a modpack maker you are able to add additional recipes for the Pigment Pedest
 * "black" (int): Required amount of Onyx Powder
 * "white" (int): Required amount of Moonstone Powder
 * "required_advancements" (string list, optional): A list of advancements a player must have unlocked to craft his recipe. A list of advancements a player must have unlocked to craft his recipe. Spectrum will automatically show a toast to the player when these advancements have all been unlocked and the player can now craft this recipe
-* "disable_yield_upgrade" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Defaults to false.
+* "disable_yield_upgrades" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Defaults to false.
 
 ## Pedestal Tiers
 1. "basic": Cyan, Magenta and Yellow pedestal variants
