@@ -13,6 +13,7 @@ As a modpack maker you are able to add additional recipes for the fusion shrine.
 * "during_crafting_effects" (optional): The effect that should play while crafting. If it is a list the effects will be played in order, with each effect playing the same amount of time
 * "finish_crafting_effect" (optional): The effect that should play on the last crafting tick
 * "description" (optional): A localization string explaining the recipe (like the requirements). Is shown via Roughly Enough Items
+* "disable_yield_upgrades" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable tools, ...). Defaults to false.
 
 ## World Conditions
 All available conditions are listed here:
