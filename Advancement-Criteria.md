@@ -125,3 +125,21 @@ Triggered by Spectrums implementation of Patchoulis multiblock system. Triggers 
   }
 }
 ```
+
+## Item dropped by using the Treasure Hunter Enchantment: "treasure_hunter_drop"
+Triggers when killing an entity with a Treasure Hunter enchanted tool and a Treasure Hunter specific drop happens.
+
+### Properties
+* "dropped_item": The item stack dropped via Treasure Hunter
+
+### Example
+```
+  "criteria": {
+    "dropped_any_head": {
+      "trigger": "spectrum:treasure_hunter_drop",
+      "conditions": {
+        "dropped_item": { "items": [ "spectrum:mob_heads" ] }
+      }
+    }
+  }
+```
