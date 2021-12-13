@@ -9,7 +9,7 @@ If you don't know what to do next, you will find the most common answers here.
 
 <details> 
   <summary>I crafted a Pigment Pedestal, but it does not work</summary>
-  The Pigment Pedestal requires a redstone signal
+  Like the craftinging recipe suggests and is mentioned in the manual, the Pigment Pedestal requires a redstone signal to work
 </details>
 
 <details> 
