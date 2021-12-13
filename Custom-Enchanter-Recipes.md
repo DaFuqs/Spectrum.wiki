@@ -1,4 +1,4 @@
-As a modpack maker you are able to add additional recipes for the Enchanter. The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (Usually a Knowledge Drop). The output is a single output stack.
+The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (usually a Knowledge Drop). The output is a single output stack.
 
 ## Properties
 * "group" (optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
