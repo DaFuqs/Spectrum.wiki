@@ -25,7 +25,7 @@ That gives modpack makers huge control about adjusting all those enchantment loc
 
 # What can be adjusted
 
-## Recipes
+## Modifying Recipe Unlocks
 
 All recipe types besides Anvil Crushing have a property "advancement_identifier". In the case of Pedestal Crafting this even is a list of advancements. By making a data pack that modifies said recipe you can adjust when this recipe will unlock for the player
 
@@ -63,7 +63,7 @@ Note that the required advancement is set to a advancement that is so specific t
 
 Now that you are able wo work with! The use of Spectrums ["has_advancement" trigger](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#advancement-gotten-has_advancement) makes it really easy to gate stuff behind other advancements: in this case the player will unlock the recipe and manual entry when he both placed a Pigment Pedestal down and found an Amethyst shard.
 
-# Revelations
+# Modifying Revelations
 
 One of Spectrums more interesting progression methods is the Revelation system. Only when players reach a specific point in the progression it they are able to see new blocks and get their corresponding drops.
 
