@@ -61,11 +61,11 @@ Note that the required advancement is set to a advancement that is so specific t
 }
 ```
 
-Now that you are able wo work with! The use of Spectrums ["has_advancement" trigger](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#advancement-gotten-has_advancement) makes it really easy to gate stuff behind other advancements: in this case the player will unlock the recipe and manual entry when he both placed a Pigment Pedestal down and found an Amethyst shard.
+Now that you are able to work with! The use of Spectrums ["has_advancement" trigger](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#advancement-gotten-has_advancement) makes it really easy to gate stuff behind other advancements: in this case the player will unlock the recipe and manual entry when he both placed a Pigment Pedestal down and found an Amethyst shard.
 
 # Modifying Revelations
 
-One of Spectrums more interesting progression methods is the Revelation system. Only when players reach a specific point in the progression it they are able to see new blocks and get their corresponding drops.
+One of Spectrums more interesting progression methods is the Revelation system. Only when players reach a specific point in the progression it they are able to see new blocks and get their corresponding drops. If one of those is triggered, the player will receive a toast message indicating that something new in the world is now visible to them so they can go look for it if they so desire.
 
 Those locks are exposed in the form of advancements. Those advancements are found in the directory "milestones" and will have "reveal_" in their name.
 
@@ -83,8 +83,6 @@ Those locks are exposed in the form of advancements. Those advancements are foun
 ```
 
 This example is from one of Spectrums earliest unlockable ores, Sparklestone. The use of the single ["has_advancement" trigger](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#advancement-gotten-has_advancement) shows, that this advancement will be granted to the player as soon as he unlocks the "spectrum:craft_using_pedestal" advancement, which is itself granted the first time the player uses the Pigment Pedestal to craft any item via [Pigment Pedestal crafting](https://github.com/DaFuqs/Spectrum/wiki/Custom-Pigment-Pedestal-Recipes).
-
-If "reveal_sparklestone" is triggered, the player will receive a toast message indicating that something new in the world is now visible to them so they can look for it if they so desire.
 
 ### Modifying Revelations
 
