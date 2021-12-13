@@ -18,3 +18,6 @@
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
+
+<u><b>For Contributors
++ [Miscellaneous Stuff](https://github.com/DaFuqs/Spectrum/wiki/For-Contributors)
