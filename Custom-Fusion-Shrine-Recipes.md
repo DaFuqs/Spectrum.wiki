@@ -1,17 +1,17 @@
-As a modpack maker you are able to add additional recipes for the fusion shrine. The fusion shrine requires a structure and an optional liquid to craft a list of item stacks to a single output stack.
+The Fusion Shrine requires a structure and an optional liquid to craft a list of item stacks into a single output stack.
 
 ## Properties
 * "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "ingredients": A list of ingredients (item or tag). Max 8
-* "result": Output item stack; 1 ingredient can have >1 items as result, but not less than 1
-* "time": Time in ticks this recipe needs to craft
-* "experience": How much experience should be spawned per 1 crushed ingredient
-* "fluid" (optional): The fluid that has to be in the shrine (omitting it means the shrine has to be empty)
-* "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player can now craft this recipe
+* "result": Output item stack, supports NBT. If all input stacks have a count > 1 the output count will je adjusted accordingly
+* "time" (int): Time in ticks this recipe takes to craft
+* "experience" (float): How much experience should be spawned per 1 crushed ingredient
+* "fluid" (fluid identifier, optional): The fluid that has to be in the shrine (omitting it means the shrine has to be empty)
+* "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player is able to craft this recipe
 * "world_conditions" (optional): A list of conditions about the world that have to be met for the crafting to progress
-* "start_crafting_effect" (optional): The effect that should play on the last crafting tick
-* "during_crafting_effects" (optional): The effect that should play while crafting. If it is a list the effects will be played in order, with each effect playing the same amount of time
-* "finish_crafting_effect" (optional): The effect that should play on the last crafting tick
+* "start_crafting_effect" (crafting effect, optional): The effect that should play on the last crafting tick
+* "during_crafting_effects" (crafting effect, can be empty): The effect that should play while crafting. If it is a list the effects will be played in order, with each effect playing the same amount of time
+* "finish_crafting_effect" (crafting effect, optional): The effect that should play on the last crafting tick
 * "description" (optional): A localization string explaining the recipe (like the requirements). Is shown via Roughly Enough Items
 * "disable_yield_upgrades" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable tools, ...). Defaults to false.
 
