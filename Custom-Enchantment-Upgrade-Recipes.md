@@ -2,6 +2,12 @@ The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, 
 
 The crafting duration is dependent on the amount of items required for each upgrade step.
 
+***
+
+_You are able to specify enchantment upgrades over the usual max level (and very welcome to!)._
+
+_Upgrading to those levels will be not possible until the player unlocked the advancement "spectrum:milestones/unlock_overenchanting_with_enchanter" though. If you do not like overenchanting at all or want to make it accessible right when unlocking the Enchanter instead, feel free to modify this advancement with a data pack._
+
 ## Properties
 * "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "enchantment": The enchantment identifier for this upgrade path
