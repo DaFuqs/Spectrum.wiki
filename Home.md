@@ -1,4 +1,4 @@
-![Spectrum Banner](https://raw.githubusercontent.com/DaFuqs/Spectrum/master/images/banner.png "Spectrums Banner")
+![Spectrum Banner](https://raw.githubusercontent.com/DaFuqs/Spectrum/1.18/images/banner.png "Spectrums Banner")
 
 ## Overview
 Spectrum is a storydriven, exploration-based magic mod focusing on the natural energies that flow in the world, represented in color.
