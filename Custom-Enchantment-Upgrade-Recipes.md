@@ -1,5 +1,7 @@
 The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (Usually a Knowledge Drop). The output is a single output stack.
 
+![Enchantment Upgrading](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/enchantment_upgrade.png?raw=true)
+
 The crafting duration is dependent on the amount of items required for each upgrade step.
 
 ***
