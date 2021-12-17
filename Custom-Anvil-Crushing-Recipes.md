@@ -1,5 +1,7 @@
 Anvil Crushing recipes are "crafted" by dropping an item stack on the ground and letting an anvil fall on it. The anvil may get damaged in the process depending on fall height, just like in vanilla. Multiple items can be crushed at once.
 
+![Anvil Crushing](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/anvil_crushing.png?raw=true)
+
 ## Properties
 * "ingredient" (ingredient): A single ingredient (item or tag)
 * "result" (int): Output item stack, supports NBT.
