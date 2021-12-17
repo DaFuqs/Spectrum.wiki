@@ -1,5 +1,7 @@
 The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (usually a Knowledge Drop). The output is a single output stack.
 
+![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/enchanter.png?raw=true)
+
 ## Properties
 * "group" (optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "ingredients" (9 ingredients): A list of 9 ingredients (item or tag). The first ingredient will have to be placed on the Enchanter itself, the other 8 on the surrounding Item Bowls clockwise
