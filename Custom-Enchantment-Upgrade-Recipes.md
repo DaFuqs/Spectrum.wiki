@@ -1,4 +1,5 @@
-The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (Usually a Knowledge Drop). The output is a single output stack.
+Enchantment Upgrade recipes in the Enchanter differ quite a bit from other recipe types. Specififally that you need just a single recipe.json to specify an upgrade path for all enchantment levels all in one.
+As for normal recipes the Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience (Usually a Knowledge Gem). The bowls have to be filled with a specified amount of a single item and an enchanted book with the enchantment wished to upgrade. The result is always an Enchanted Book with a level equal to the previous level + 1.
 
 ![Enchantment Upgrading](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/enchantment_upgrade.png?raw=true)
 
@@ -14,7 +15,7 @@ _Upgrading to those levels will be not possible until the player unlocked the ad
 * "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "enchantment": The enchantment identifier for this upgrade path
 * "levels": An object array specifying the requirements for upgrading the enchantment, starting with level 1=> level 2. Properties
-  * "experience": The experience consumed from the Knowledge Drop for this upgrade step
+  * "experience": The experience consumed from the Knowledge Gem for this upgrade step
   * "item": The item identifier required in the Item Bowls (no tags allowed)
   * "item_count": The item count required in the Item Bowls
 * "experience": How much experience should be spawned per 1 crushed ingredient
