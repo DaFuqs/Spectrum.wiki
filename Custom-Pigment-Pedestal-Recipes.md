@@ -18,6 +18,9 @@ Delete first sentence
 * "disable_yield_upgrades" (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable tools, ...). Defaults to false.
 
 ## Pedestal Tiers
+![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/pedestal_guis.png?raw=true)
+The four different Pigment Pedestal Tiers can be recognized by their different borders and shown gemstone shards in their GUI
+
 1. "basic": Cyan, Magenta and Yellow pedestal variants
 2. "simple": CMY pedestal variant with matching structure
 3. "advanced": Onyx pedestal variant with matching structure
