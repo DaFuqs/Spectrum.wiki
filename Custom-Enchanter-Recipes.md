@@ -1,4 +1,4 @@
-The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (usually a Knowledge Drop). The output is a single output stack.
+The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (usually a Knowledge Gem). The output is a single output stack.
 
 ![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/enchanter.png?raw=true)
 
@@ -7,7 +7,7 @@ The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, 
 * "ingredients" (9 ingredients): A list of 9 ingredients (item or tag). The first ingredient will have to be placed on the Enchanter itself, the other 8 on the surrounding Item Bowls clockwise
 * "result" (item stack): Output item stack, supports NBT
 * "time" (int): Time in ticks this recipe takes to craft
-* "required_experience" (int): The amount of experience that needs to be stored and removed from the Knowledge Drop
+* "required_experience" (int): The amount of experience that needs to be stored and removed from the Knowledge Gem
 * "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player can now craft this recipe
 * "disable_yield_and_efficiency_upgrades" (boolean, optional): When true, yield and efficiency upgrades do not affect the output of this recipe. Defaults to false.
 
