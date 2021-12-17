@@ -1,5 +1,7 @@
 The Fusion Shrine requires a structure and an optional liquid to craft a list of item stacks into a single output stack.
 
+![Fusion Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fusion_shrine.png?raw=true)
+
 ## Properties
 * "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * "ingredients": A list of ingredients (item or tag). Max 8
