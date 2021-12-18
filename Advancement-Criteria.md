@@ -143,3 +143,25 @@ Triggers when killing an entity with a Treasure Hunter enchanted tool and a Trea
     }
   }
 ```
+
+## Convert a block using the Nature's Staff: "natures_staff_conversion"
+Triggers when using the natures staff on a block and converting it to another block.
+
+### Properties
+* "source_block": The source block converting from
+* "source_state": A list of block states to match for the source block
+* "target_block":The target block converting to
+* "target_state": A list of block states to match for the target block
+
+### Example
+```
+{
+  "criteria": {
+    "used_natures_staff_on_dead_bush": {
+      "trigger": "spectrum:natures_staff_conversion",
+      "conditions": {
+        "source_block": "minecraft:dead_bush"
+      }
+    }
+  }
+```
