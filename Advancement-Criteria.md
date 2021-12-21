@@ -165,3 +165,76 @@ Triggers when using the natures staff on a block and converting it to another bl
     }
   }
 ```
+
+
+## Used the Enchanter to craft an Enchanter Recipe: "enchanter_crafting"
+Triggered every time a recipe of type "spectrum:enchanter" is crafted.
+These are fixed recipes defigned via json, analogous to the Pigment Pedestal or Fusion Shrine recipes.
+Experience is supplied via Knowledge Gem.
+
+### Properties
+* "item" (ItemPredicate): The output item of the recipe
+* "spent_experience" (IntProvider): An IntProvider able to match the experience used
+
+### Example
+```
+  "criteria": {
+    "crafted_resonance_book": {
+      "trigger": "spectrum:enchanter_crafting",
+        "conditions": {
+        "item": [
+            "item": "minecraft:enchanted_book",
+            "enchantments": [{ "enchantment": "spectrum:resonance" }]
+          }
+        ]
+      }
+    }
+  }
+```
+
+## Enchanted Item with the Enchanter: "enchanter_enchanting"
+Triggered every time the enchanter is used to enchant an Item using Enchanted Books.
+This is done by putting Items in the Item Bowls surrounding the Enchanter, putting the Item to enchant in the center. Experience is supplied via Knowledge Gem.
+
+### Properties
+* "item" (ItemPredicate): The output item after all enchantments have been applied
+* "spent_experience" (IntProvider): An IntProvider able to match the experience used
+
+### Example
+```
+  "criteria": {
+    "enchanted_using_2500_experience": {
+      "trigger": "spectrum:enchanter_enchanting",
+      "conditions": {
+        "spent_experience": {
+          "min": 2500
+        }
+      }
+    }
+  }
+```
+
+## Upgraded an Enchanted Book in the Enchanter: "enchantment_upgraded"
+Triggered every time a recipe of type "spectrum:enchantment_upgrade" is crafted.
+Note that the target levels can exceed vanilla max level limits, as long as the player has the required progression and it specified that way in the recipe.json.
+
+### Properties
+* "enchantment_identifier" (Identifier): The output item after all enchantments have been applied
+* "enchantment_level" (IntProvider): An IntProvider able to match the result enchantment level
+* "spent_experience" (IntProvider): An IntProvider able to match the experience used
+
+### Example
+```
+  "criteria": {
+    "requirement": {
+      "trigger": "spectrum:enchantment_upgraded",
+        "conditions": {
+          "enchantment_identifier": "minecraft:fortune",
+          "enchantment_level": {
+            "min": 4
+          }
+        ]
+      }
+    }
+  }
+```
