@@ -1,0 +1,4 @@
+Spectrums progression is a fragile little thing. Because it is so intertwined, there is some stuff to look out for when creating a modpack. Here is a small checklist what to look out for that lists the most essential stuff:
+- Make sure the Overworld generates Citrine and Topaz geodes. Adjust the generation heights and frequency in the config. Players would not be able to progress after just a few hours of play time.
+- Make sure all of Spectrums Enchantments are not able to be gotten through other mods. This will break progression in a big way
+- Make sure the world generates swamp and plains biomes and finding them is not too hard. Otherwise add suitable alternatives in the mods config.
