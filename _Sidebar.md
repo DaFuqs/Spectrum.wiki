@@ -15,6 +15,7 @@
 + [Custom Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Enchantment-Upgrade-Recipes)
 
 <u><b>For Server Admins / Modpack Creators</b></u>
++ [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks)
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
