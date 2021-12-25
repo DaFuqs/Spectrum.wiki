@@ -7,5 +7,5 @@ Spectrums progression is a fragile little thing. Because it is so intertwined, t
   * Known Conflicts: Consistency+
 
 # Frequent Problems
-- If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. ("java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null"). Try to find out which mod did it by disabling mods with a Patchouli Bug one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about.
+- If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. ("java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null"). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about it.
   * Previous Offenders: Besmirchment
