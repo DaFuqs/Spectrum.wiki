@@ -238,3 +238,25 @@ Note that the target levels can exceed vanilla max level limits, as long as the 
     }
   }
 ```
+
+## Used a Inertia enchanted tool to break a Block: "inertia_used"
+Triggered every time a player breaks a block using Spectrums Inertia enchantment.
+This enchantment is an alternative to Efficiency. Instead giving a flat bonus to block breaking speed it gets faster and faster the more blocks of the same type the player breaks
+
+### Properties
+* "state" (StatePredicate): The Block state that was broken
+* "amount" (IntProvider): The amount of continous blocks broken of the same type. Includes the now broken block (so always > 0)
+
+### Example
+```
+  "criteria": {
+    "500_blocks_mined_with_inertia": {
+      "trigger": "spectrum:inertia_used",
+      "conditions": {
+        "amount": {
+          "min": 500
+        }
+      }
+    }
+  }
+```
