@@ -42,7 +42,7 @@ If you don't know what to do next, you will find the most common answers here.
 
 <details> 
   <summary>As I got my first gemstone</summary>
-  You unlocked the matching gemstone ore for that color. Dig around your geode, and you will find a good load of ore to give you a gemstone shard kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
+  You unlocked the matching gemstone ore for that color. Dig around your geode, and you will find a good amount of ore to give you a kickstart, without having to wait for the geode to grow again. This will also make it much easier to locate new geodes of that color in the future.
 </details>
 
 <details> 
@@ -52,7 +52,7 @@ If you don't know what to do next, you will find the most common answers here.
 
 <details> 
   <summary>As I crafted my first colored sapling</summary>
-  You can now see colored trees all around the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees.
+  You can now see colored trees all around the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees instead.
 </details>
 
 <details> 
@@ -61,18 +61,13 @@ If you don't know what to do next, you will find the most common answers here.
 </details>
 
 <details> 
-  <summary>As I got my first Corrupted Obsidian ore</summary>
+  <summary>As I got my first Neolith</summary>
   Go on an exploration in a thunderstorm.
 </details>
 
 <details> 
   <summary>As I picked up a pearl in the water</summary>
   Try searching below the position where you found this pearl.
-</details>
-
-<details> 
-  <summary>As I got beneath the bedrock floor</summary>
-  Visit the End.
 </details>
 
 <details> 
@@ -83,6 +78,11 @@ If you don't know what to do next, you will find the most common answers here.
 <details> 
   <summary>As I improved my Pedestal the second time</summary>
   Visit the Nether.
+</details>
+
+<details> 
+  <summary>As I got beneath the bedrock floor</summary>
+  Visit the End.
 </details>
 
 </details>
