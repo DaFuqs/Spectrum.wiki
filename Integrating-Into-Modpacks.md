@@ -8,6 +8,13 @@ Spectrums progression is a fragile little thing. Because it is so intertwined, t
   * Known Conflicts: Consistency+
 - Using fixed weather or a fixed daylight cycle will prevent users from getting some optional, but very useful resources
 
+# Modifying / Removing Recipes
+Before adjusting recipes to better fit the pack please read the chapter [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression). Instead of just overwriting the recipe with an empty value check these things instead:
+- Set the recipe unlock advancement (for example spectrum:progression/unlock_light staff) to an impossible value
+  * This will also prevent the associated manual page from unlocking ✔
+- If the recipe is associated with any displayed advancements remove that too. Your players will be unable to complete it and be confused - rightfully so
+- Check if any of the advancements you modified/removed are associated in other (hidden) advancements. You will need to add a replacement there and switch it to a functional one
+
 # Frequent Problems
 - If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. ("java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null"). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about it.
   * Previous Offenders: Besmirchment
