@@ -16,9 +16,9 @@
 
 <u><b>For Server Admins / Modpack Creators</b></u>
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks---Servers)
-+ [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [New Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
++ [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
 
 <u><b>For Contributors
