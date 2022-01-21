@@ -3,6 +3,8 @@ Spectrum "Colorful World" is powered by Patchouli, an extensible guidebook api. 
 ## Pedestal Recipe
 Renders a single Pigment Pedestal Recipe on the page. Also has room for accompanying description text.
 
+![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_pedestal_page.jpg?raw=true)
+
 ### Example
 ```
 {
@@ -15,6 +17,8 @@ Renders a single Pigment Pedestal Recipe on the page. Also has room for accompan
 
 ## Fusion Shrine Recipe
 Renders a single Fusion Shrine Recipe on the page. Also has room for accompanying description text.
+
+![Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_fusion_shrine_page.jpg?raw=true)
 
 ### Example
 ```
@@ -29,6 +33,8 @@ Renders a single Fusion Shrine Recipe on the page. Also has room for accompanyin
 ## Enchanter Crafting
 Renders a single Enchanter Crafting Recipe on the page. Also has room for accompanying description text.
 
+![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_enchanter_recipe.jpg?raw=true)
+
 ### Example
 ```
 {
@@ -41,6 +47,8 @@ Renders a single Enchanter Crafting Recipe on the page. Also has room for accomp
 
 ## Enchantment Upgrade
 Renders a single Enchantment Upgrade Recipe on the page. Also has room for accompanying description text.
+
+![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_enchantment_upgrade_recipe.jpg?raw=true)
 
 ### Example
 ```
@@ -58,6 +66,8 @@ By clicking on the button the text will be revealed, given the player has the re
 Spectrum uses this page in its guidebooks hints category, to allow players to buy some tips if they are stuck in progression.
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
+
+![Hint Page](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_hint_page.jpg?raw=true)
 
 ### Example
 ```
