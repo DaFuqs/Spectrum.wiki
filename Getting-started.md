@@ -12,7 +12,7 @@ As you make progress (like finding your first geode, constructing a structure ar
 
 You will be notified via a toast message when new things become visible to you, without stating what exactly. Go on some mining and adventuring trips and sooner or later you will find it.
 
-## Colorful World: Spectrums guidebook
+## Colorful World: Spectrums Guidebook
 The guidebook is gifted to you automatically when you find your first gemstone geode.
 In it, you will find detailed explanations for every item and block you already stumbled about or is craftable. Entries consist of a lore part (you as a player writing down your findings and ideas) and a mechanical part: The recipe and a short explanation.
 
