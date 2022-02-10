@@ -9,14 +9,15 @@ Spectrums progression is a fragile little thing. Because it is so intertwined, t
 
 ## Modifying / Removing Recipes
 Before adjusting recipes to better fit the pack please read the chapter [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression). Instead of just overwriting the recipe with an empty value check these things instead:
-- Set the recipe unlock advancement (for example spectrum:progression/unlock_light staff) to an impossible value
+- Set the recipe unlock advancement (for example `spectrum:progression/unlock_light staff`) to an impossible value
   * This will also prevent the associated manual page from unlocking ✔
 - If the recipe is associated with any displayed advancements remove that too. Your players will be unable to complete it and be confused - rightfully so
 - Check if any of the advancements you modified/removed are associated in other (hidden) advancements. You will need to add a replacement there and switch it to a functional one
 
 # Server Hosters
 - Fixed weather / daylight cycle or settings to always skip the night will prevent users from getting some necessary resources (like very low /gameRule sleepPlacerPercentage values)
+- Enderman will spawn holding Blocks. The gamerule `mobGriefing false` will prevent Endermen from placing those blocks. Since Endermen holding blocks will not despawn they will accumulate over time. Try to use a more granular configurable mod that does not allow Endermen to pick up blocks, but allow them to place blocks down.
 
 # Frequent Problems
-- If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. ("java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null"). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about it.
+- If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. (`java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null`). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about it.
   * Previous Offenders: Besmirchment
