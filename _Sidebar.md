@@ -5,7 +5,7 @@
 <u><b>For Players</b></u>
 + [Getting Started](https://github.com/DaFuqs/Spectrum/wiki/getting-started)
 + [Color Symbolism](https://github.com/DaFuqs/Spectrum/wiki/Color-Symbolism)
-+ [Mixing Colors](https://github.com/DaFuqs/Spectrum/wiki/Mixing Colors)
++ [Mixing Colors](https://github.com/DaFuqs/Spectrum/wiki/Mixing-Colors)
 + [Stuck on how to progress?](https://github.com/DaFuqs/Spectrum/wiki/Stuck-on-how-to-progress%3F)
 
 <u><b>For Server Admins / Modpack Creators</b></u>
