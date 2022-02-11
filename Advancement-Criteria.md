@@ -300,3 +300,74 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
   }
 ```
 
+## Filling / draining the Pigment Palette: "pigment_palette_change"
+Triggered each time the stored energy inside a Pigment Palette has changed.
+
+### Properties
+* "black": The amount of Black energy stored after the change
+* "blue": The amount of Blue energy stored after the change
+* "brown": The amount of Brown energy stored after the change
+* "cyan": The amount of Cyan energy stored after the change
+* "gray": The amount of Gray energy stored after the change
+* "green": The amount of Green energy stored after the change
+* "light_blue": The amount of Light Blue energy stored after the change
+* "light_gray": The amount of Light Gray energy stored after the change
+* "lime": The amount of Lime energy stored after the change
+* "magenta": The amount of Magenta energy stored after the change
+* "orange": The amount of Orange energy stored after the change
+* "pink": The amount of Pink energy stored after the change
+* "purple": The amount of Purple energy stored after the change
+* "red": The amount of Red energy stored after the change
+* "white": The amount of White energy stored after the change
+* "yellow": The amount of Yellow energy stored after the change
+* "total_change_tick": The total amount of energy stored / drained this tick
+
+### Example
+```
+  "criteria": {
+    "filled_pigment_palette_with_cmyk_colors": {
+      "trigger": "spectrum:pigment_palette_change",
+      "conditions": {
+        "black": {
+          "min": 1
+        },
+        "blue": {
+          "min": 1
+        },
+        "brown": {
+          "min": 1
+        },
+        "cyan": {
+          "min": 1
+        },
+        "green": {
+          "min": 1
+        },
+        "light_blue": {
+          "min": 1
+        },
+        "lime": {
+          "min": 1
+        },
+        "magenta": {
+          "min": 1
+        },
+        "orange": {
+          "min": 1
+        },
+        "pink": {
+          "min": 1
+        },
+        "purple": {
+          "min": 1
+        },
+        "red": {
+          "min": 1
+        },
+        "yellow": {
+          "min": 1
+        }
+      }
+    }
+  }
+```
