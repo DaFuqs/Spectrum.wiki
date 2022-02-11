@@ -260,3 +260,41 @@ This enchantment is an alternative to Efficiency. Instead giving a flat bonus to
     }
   }
 ```
+
+## Brewed a Potion in the Potion Workshop: "potion_workshop_brewing"
+Triggered every time a player brews a Potion or Tipped Arrow in the Potion Workshop.
+Also triggers when a Potion Pendant is filled with a new new Effect. In that case the list "effects" contains all effects of the resultant Potion Pendant, not only the most current one.
+
+### Properties
+* "items": A list of items that the brewed itemstack is evaluated against
+* "effects": The list of effect identifiers of the potion
+* "effect_count": The count of effects
+
+### Example
+```
+  "criteria": {
+    "brewed_potion_with_min_regeneration_three": {
+      "trigger": "spectrum:potion_workshop_brewing",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+              "minecraft:splash_potion"
+              "minecraft:lingering_potion"
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "effect": "minecraft:regeneration",
+            "levels": {
+              "min": 3
+            }
+          }
+        ]
+      }
+    }
+  }
+```
+
