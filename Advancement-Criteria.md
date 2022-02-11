@@ -392,3 +392,23 @@ Triggered when the player jumps while having a Take-Off Belt equipped and the Hi
     }
   }
 ```
+
+## Player gains / loses Azure Dike charges: "azure_dike_charge_change"
+Triggered each time the player gains / loses Azure Dike charges, like them recharging through equipment, or drained via hit
+
+### Properties
+* "charges" (number): The amount of Azure Dike charges after the change
+* "recharge_rate" (number): The current recharge rate of Azure Dike
+* "change" (number): The amount of charges changed. When recharging this will be positive, when hit negative
+
+### Example
+```
+  "criteria": {
+    "five_azure_dike_charge": {
+      "trigger": "spectrum:azure_dike_charge_change",
+      "charges": {
+        "min": 5
+      },
+    }
+  }
+```
