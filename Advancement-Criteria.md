@@ -371,3 +371,24 @@ Triggered each time the stored energy inside a Pigment Palette has changed.
     }
   }
 ```
+
+## Making a High Jump with the Take-Off Belt equipped: "take_off_belt_jump"
+Triggered when the player jumps while having a Take-Off Belt equipped and the High Jump potion effect active
+
+### Properties
+* "belt_stack": The take-Off Belt stack
+* "charges" (number): The amount of charges that the Take-Off belt was charged up to
+
+### Example
+```
+  "criteria": {
+    "high_jump": {
+      "trigger": "spectrum:take_off_belt_jump",
+      "conditions": {
+        "charges": {
+          "min": 6
+        }
+      }
+    }
+  }
+```
