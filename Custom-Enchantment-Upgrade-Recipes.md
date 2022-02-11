@@ -18,7 +18,7 @@ _Upgrading to those levels will be not possible until the player unlocked the ad
   * "experience": The experience consumed from the Knowledge Gem for this upgrade step
   * "item": The item identifier required in the Item Bowls (no tags allowed)
   * "item_count": The item count required in the Item Bowls
-* "experience": How much experience should be spawned per 1 crushed ingredient
+* "experience": How much experience should be spawned per Enchantment Upgrade
 * "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player is able to craft this recipe
 
 ## Example
