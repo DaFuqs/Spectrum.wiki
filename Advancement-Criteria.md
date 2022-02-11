@@ -268,7 +268,9 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
 ### Properties
 * "items": A list of items that the brewed itemstack is evaluated against
 * "effects": The list of effect identifiers of the potion
-* "effect_count": The count of effects
+* "max_effect_level": The highest level of all effects
+* "max_effect_duration": The longest duration of all effects
+* "effect_count": The total count of effects
 
 ### Example
 ```
