@@ -111,11 +111,14 @@ Much like recipes you can override those advancements to introduce additional lo
 
 There are some other locks that you as a modpack maker can adjust. You will find them in the "milestones" advancement directory together with the ones for the [Revelations](#Revelations). Here are some examples:
 
-> **spectrum:revelations/unlock_shooting_stars**
+> **spectrum:milestones/unlock_shooting_stars**
 
 When this is unlocked sometimes there will spawn Shooting Stars (a collectible item that itself gates some optional recipes) around the player in the night.
 
-> **spectrum:revelations/unlock_overenchanting_with_enchanter**
+> **spectrum:milestones/unlock_overenchanting_with_enchanter**
 
 When this is unlocked the player will be able to [use the Enchanter](https://github.com/DaFuqs/Spectrum/wiki/Custom-Enchantment-Upgrade-Recipes) to create enchanted books that have higher levels than what is possible with vanilla
 
+> **spectrum:milestones/unlock_fourth_potion_workshop_reagent_slot**
+
+When this is unlocked the player will be able to access a 4th reagent slot in the [Potion Workshop](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Recipes) instead of only 3 previously. This will allow the player to create more potent Potions.
