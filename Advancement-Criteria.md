@@ -268,8 +268,8 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
 ### Properties
 * "items": A list of items that the brewed itemstack is evaluated against
 * "effects" (effects list like in minecraft:effects_changed): The list of effect identifiers of the potion
-* "max_effect_amplifier": The highest amplifier of all effects of the potion
-* "max_effect_duration": The longest duration of all effects of the potion
+* "max_amplifier": The highest amplifier of all effects of the potion
+* "max_duration": The longest duration of all effects of the potion
 * "effect_count": The total count of effects
 
 ### Example
@@ -278,7 +278,7 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
     "brewed_potion_with_min_regeneration_three": {
       "trigger": "spectrum:potion_workshop_brewing",
       "conditions": {
-        "items": [
+        "item": [
           {
             "items": [
               "minecraft:potion"
