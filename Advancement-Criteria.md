@@ -320,7 +320,7 @@ Triggered each time the stored energy inside a Pigment Palette has changed.
 * "red": The amount of Red energy stored after the change
 * "white": The amount of White energy stored after the change
 * "yellow": The amount of Yellow energy stored after the change
-* "total_change_tick": The total amount of energy stored / drained this tick
+* "change": The total amount of energy stored / drained in that single transaction
 
 ### Example
 ```
