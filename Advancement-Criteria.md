@@ -412,3 +412,26 @@ Triggered each time the player gains / loses Azure Dike charges, like them recha
     }
   }
 ```
+
+
+## Player equips/unequips a Spectrum Trinket: "trinket_change"
+Triggered each time the player equips or unequips one of Spectrums trinkets
+
+### Properties
+* "items": All equipped trinkets after the change
+* "total_count" (number): The amount of all equipped Trinkets
+* "spectrum_count" (number): The amount of all equipped Spectrum Trinkets
+
+### Example
+```
+  "criteria": {
+    "equipped_three_trinkets": {
+      "trigger": "spectrum:trinket_change",
+	  "conditions": {
+		"spectrum_count": {
+		  "min": 3
+	    }
+      }
+    }
+  }
+```
