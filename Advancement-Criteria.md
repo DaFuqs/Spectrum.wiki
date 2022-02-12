@@ -300,7 +300,7 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
   }
 ```
 
-## Filling / draining the Pigment Palette: "pigment_palette_change"
+## Filling / draining the Pigment Palette: "pigment_palette_use"
 Triggered each time the stored energy inside a Pigment Palette has changed.
 
 ### Properties
