@@ -21,6 +21,8 @@
 + [Custom Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Fusion-Shrine-Recipes)
 + [Custom Enchanter Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Enchanter-Recipes)
 + [Custom Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Enchantment-Upgrade-Recipes)
++ [Custom Potion Workshop Brewing Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes)
++ [Custom Potion Workshop Crafting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Crafting-Recipes)
 
 <u><b>For Contributors
 + [Miscellaneous Stuff](https://github.com/DaFuqs/Spectrum/wiki/For-Contributors)
