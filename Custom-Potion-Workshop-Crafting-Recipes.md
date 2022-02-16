@@ -1,0 +1,51 @@
+The Potion Workshop can not only be used to [brew Potions](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes), but can also be used as a provider for all kinds of recipes, using the recipe type described on this page. Spectrum utilizes this type of recipe to make crafting of its liquids easier and more efficient, but you can get creative.
+
+![Potion Workshop Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/potion_workshop_crafting.png?raw=true)
+
+## Properties
+* `"group"` (string, optional): A string that represents a recipe group. Potion Worksop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"base_item"` (item): The item identifier used in the filling slot. Usually you want to use "minecraft:bottle" here
+* `"use_up_base_item"` (boolean): If the item in the "base_item" slot will get consumed
+* `"ingredient1"` (item): First input ingredient
+* `"ingredient2"` (item): Second input ingredient
+* `"ingredient3"` (item): Third input ingredient
+* `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
+
+## Example: Creating Liquid Crystal
+Using Pigments and Sparklestone to create Buckets of Liquid Crystal
+
+```
+{
+  "type": "spectrum:potion_workshop_crafting",
+  "time": 200,
+  "base_item": "minecraft:bucket",
+  "use_up_base_item": true,
+  "ingredient1": "spectrum:pink_pigment",
+  "ingredient2": "spectrum:yellow_pigment",
+  "ingredient3": "spectrum:sparklestone_gem",
+  "result" : {
+    "item": "spectrum:liquid_crystal_bucket"
+  },
+  "required_advancement": "spectrum:progression/unlock_liquid_crystal_bucket"
+}
+```
+
+
+## Example: Creating Liquid Crystal
+The creation of Lava by utilising a Wet Lava Sponge
+
+```
+{
+  "type": "spectrum:potion_workshop_crafting",
+  "time": 200,
+  "base_item": "spectrum:wet_lava_sponge",
+  "use_up_base_item": false,
+  "ingredient1": "minecraft:bucket",
+  "ingredient2": "minecraft:magma_block",
+  "ingredient3": "spectrum:light_gray_pigment",
+  "result" : {
+    "item": "minecraft:lava_bucket"
+  },
+  "required_advancement": "spectrum:hidden/collect_pigment/collect_light_gray_pigment"
+}
+```
