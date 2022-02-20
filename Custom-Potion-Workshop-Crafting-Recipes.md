@@ -31,7 +31,7 @@ Using Pigments and Sparklestone to create Buckets of Liquid Crystal
 ```
 
 
-## Example: Creating Liquid Crystal
+## Example: Creating Lava
 The creation of Lava by utilising a Wet Lava Sponge
 
 ```
