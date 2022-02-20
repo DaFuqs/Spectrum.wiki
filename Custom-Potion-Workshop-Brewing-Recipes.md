@@ -8,8 +8,8 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Potion Worksop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* `"base_item"` (item): The item identifier used in the filling slot. Usually you want to use "minecraft:bottle" here
-* `"use_up_base_item"` (boolean): If the item in the "base_item" slot will get consumed
+* `"base_ingredient"` (item): The ingredient used in the filling slot. Usually you want to use "minecraft:bottle" here
+* `"use_up_base_ingredient"` (boolean): If the item in the "base_item" slot will get consumed
 * `"effect"`: The Potion effect that is brewed
 * `"ingredient1"` (item): Item that gets used as potion brewing ingredient. For most potions you should use "minecraft:nether_wart"
 * `"ingredient2"` (item): Item that gets used as potion brewing ingredient
@@ -27,8 +27,8 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
 {
   "type": "spectrum:potion_workshop_brewing",
   "time": 200,
-  "base_item": "minecraft:bottle",
-  "use_up_base_item": true,
+  "base_ingredient": "minecraft:bottle",
+  "use_up_base_ingredient": true,
   "ingredient1": "minecraft:nether_wart",
   "ingredient2": "minecraft:magma_cream",
   "effect": "minecraft:fire_resistance",
