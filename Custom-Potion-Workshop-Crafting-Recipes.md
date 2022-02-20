@@ -9,6 +9,7 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 * `"ingredient1"` (ingredient): First input ingredient
 * `"ingredient2"` (ingredient): Second input ingredient
 * `"ingredient3"` (ingredient): Third input ingredient
+* `"time"` (int): The crafting time in ticks. Defaults to 200
 * `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Creating Liquid Crystal
