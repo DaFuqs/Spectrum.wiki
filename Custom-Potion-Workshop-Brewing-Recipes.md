@@ -8,6 +8,7 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Potion Worksop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"time"` (int): The brewing time in ticks. Defaults to 200
 * `"base_ingredient"` (item): The ingredient used in the filling slot. Usually you want to use "minecraft:bottle" here
 * `"use_up_base_ingredient"` (boolean): If the item in the "base_item" slot will get consumed
 * `"effect"`: The Potion effect that is brewed
