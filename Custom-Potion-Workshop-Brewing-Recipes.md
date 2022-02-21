@@ -31,7 +31,7 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
   "ingredient2": "minecraft:magma_cream",
   "effect": "minecraft:fire_resistance",
   "base_duration_ticks": 3600,
-  "potency_modifier": 0.0,
+  "potency_modifier": 1.0,
   "applicable_to_potions": true,
   "applicable_to_tipped_arrows": true,
   "required_advancement": "spectrum:progression/unlock_potion_workshop"
