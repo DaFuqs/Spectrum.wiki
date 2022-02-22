@@ -14,7 +14,7 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 * `"ingredient2"` (item): Item that gets used as potion brewing ingredient
 * `"ingredient3"` (item): Item that gets used as potion brewing ingredient. If it is a Potion with negative efect you should use "minecraft:fermented_spider_eye"
 * `"base_duration_ticks"` (int): The default duration of this effects common potion. This value can be increased / shortened by the player using reagents
-* `"potency_modifier"` (float): How hard it should be to get Potions with higher level effects. Use values <1.0 for powerful Potions, like Wither, or >1.0 for weak effects, like Slowness (Vanilla uses Slowness IV as its improved Potion effect). Unused for Effects that have no increased Effect, like Invisibility or Fire Resistance
+* `"potency_modifier"` (float): How hard it should be to get Potions with higher level effects. Use values <1.0 for powerful Potions, like Wither, or >1.0 for weak effects, like Slowness (Vanilla uses Slowness IV as its improved Potion effect). Use 0.0 for Effects that have no increased Effect, like Invisibility or Fire Resistance
 * `"color"` (int): The color the potion should use. Default: the color of the main effect
 * `"applicable_to_potions"` (boolean): If Potions can be brewed with this Effect
 * `"applicable_to_tipped_arrows"` (boolean): If tipped arrows can be created with this Effect
@@ -38,7 +38,7 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
   },
   "effect": "minecraft:invisibility",
   "base_duration_ticks": 3600,
-  "potency_modifier": 1.0,
+  "potency_modifier": 0.0,
   "applicable_to_potions": true,
   "applicable_to_tipped_arrows": true,
   "required_advancement": "spectrum:progression/unlock_potion_workshop"
