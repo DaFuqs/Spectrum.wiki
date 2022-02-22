@@ -26,10 +26,17 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
 ```
 {
   "type": "spectrum:potion_workshop_brewing",
-  "time": 200,
-  "ingredient1": "minecraft:nether_wart",
-  "ingredient2": "minecraft:magma_cream",
-  "effect": "minecraft:fire_resistance",
+
+  "ingredient1": {
+    "item": "minecraft:nether_wart"
+  },
+  "ingredient2": {
+    "item": "minecraft:golden_carrot"
+  },
+  "ingredient3": {
+    "item": "minecraft:fermented_spider_eye"
+  },
+  "effect": "minecraft:invisibility",
   "base_duration_ticks": 3600,
   "potency_modifier": 1.0,
   "applicable_to_potions": true,
