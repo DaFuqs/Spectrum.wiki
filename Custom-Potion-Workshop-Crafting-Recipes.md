@@ -10,6 +10,7 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 * `"ingredient2"` (ingredient): Second input ingredient
 * `"ingredient3"` (ingredient): Third input ingredient
 * `"time"` (int): The crafting time in ticks. Defaults to 200
+* `"color"` (int): The color the potion should use. Default: pink (12595288)
 * `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Creating Liquid Crystal
@@ -18,16 +19,23 @@ Using Pigments and Sparklestone to create Buckets of Liquid Crystal
 ```
 {
   "type": "spectrum:potion_workshop_crafting",
-  "time": 200,
-  "base_ingredient": "minecraft:bucket",
-  "use_up_base_ingredient": true,
-  "ingredient1": "spectrum:pink_pigment",
-  "ingredient2": "spectrum:yellow_pigment",
-  "ingredient3": "spectrum:sparklestone_gem",
-  "result" : {
-    "item": "spectrum:liquid_crystal_bucket"
+  "base_ingredient": {
+    "item": "spectrum:wet_lava_sponge"
   },
-  "required_advancement": "spectrum:progression/unlock_liquid_crystal_bucket"
+  "use_up_base_ingredient": false,
+  "color": 13387304,
+  "ingredient1": {
+    "item": "minecraft:bucket"
+  },
+  "ingredient2": {
+    "item": "minecraft:magma_block"
+  },
+  "ingredient3": {
+    "item": "spectrum:orange_pigment"
+  },
+  "result" : {
+    "item": "minecraft:lava_bucket"
+  }
 }
 ```
 
