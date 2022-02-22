@@ -26,19 +26,15 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
 ```
 {
   "type": "spectrum:potion_workshop_brewing",
-
   "ingredient1": {
     "item": "minecraft:nether_wart"
   },
   "ingredient2": {
-    "item": "minecraft:golden_carrot"
+    "item": "minecraft:amethyst_shard"
   },
-  "ingredient3": {
-    "item": "minecraft:fermented_spider_eye"
-  },
-  "effect": "minecraft:invisibility",
+  "effect": "minecraft:haste",
   "base_duration_ticks": 3600,
-  "potency_modifier": 0.0,
+  "potency_modifier": 1.0,
   "applicable_to_potions": true,
   "applicable_to_tipped_arrows": true,
   "required_advancement": "spectrum:progression/unlock_potion_workshop"
