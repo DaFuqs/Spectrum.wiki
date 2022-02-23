@@ -89,6 +89,7 @@ Renders a single Potion Workshop Recipe on the page. Depending on the type used,
 Features obfuscated text and a button that displays the text "Reveal Hint" and the given cost.
 By clicking on the button the text will be revealed, given the player has the required items in the inventory.
 Spectrum uses this page in its guidebooks hints category, to allow players to buy some tips if they are stuck in progression.
+Do not use any formatting codes in the text part, or else it will look pretty weird when revealing the entry.
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
 
