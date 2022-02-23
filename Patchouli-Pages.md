@@ -60,6 +60,31 @@ Renders a single Enchantment Upgrade Recipe on the page. Also has room for accom
 }
 ```
 
+## Potion Workshop Brewing / Crafting
+Renders a single Potion Workshop Recipe on the page. Depending on the type used, searches for brewing or crafting recipes. Also has room for accompanying description text.
+
+![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_potion_workshop.jpg?raw=true)
+
+### Brewing Example
+```
+{
+  "type": "spectrum:potion_workshop_brewing",
+  "title": "Absorption",
+  "recipe": "spectrum:potion_workshop_brewing/absorption",
+  "text": ""
+}
+```
+
+### Crafting Example
+```
+{
+  "type": "spectrum:potion_workshop_crafting",
+  "title": "Lava",
+  "recipe": "spectrum:potion_workshop_crafting/lava_bucket",
+  "text": "The $(l:magical_blocks/lava_sponge)Lava Sponge$(/l) will not get used up, allowing you to create large amounts of Lava quickly."
+}
+```
+
 ## Hint
 Features obfuscated text and a button that displays the text "Reveal Hint" and the given cost.
 By clicking on the button the text will be revealed, given the player has the required items in the inventory.
