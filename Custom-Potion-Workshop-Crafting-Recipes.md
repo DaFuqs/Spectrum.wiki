@@ -5,7 +5,7 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Potion Workshop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * `"base_ingredient"` (ingredient): The item identifier used in the filling slot. Usually you want to use "minecraft:bottle" here
-* `"use_up_base_ingredient"` (boolean): If the item in the "base_item" slot will get consumed
+* `"use_up_base_ingredient"` (boolean): If the item in the `"base_item"` slot will get consumed
 * `"required_experience"` (int): The amount of experience drained from the first Experience Provider (like a Knowledge Gem) in the ingredients.
 * `"ingredient1"` (ingredient): First input ingredient
 * `"ingredient2"` (ingredient): Second input ingredient
