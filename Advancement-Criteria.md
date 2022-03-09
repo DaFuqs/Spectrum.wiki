@@ -413,7 +413,6 @@ Triggered each time the player gains / loses Azure Dike charges, like them recha
   }
 ```
 
-
 ## Player equips/unequips a Spectrum Trinket: "trinket_change"
 Triggered each time the player equips or unequips one of Spectrums trinkets
 
@@ -431,6 +430,26 @@ Triggered each time the player equips or unequips one of Spectrums trinkets
 		"spectrum_count": {
 		  "min": 3
 	    }
+      }
+    }
+  }
+```
+
+## Player kills an Entity while having a Jeopardant equipped: "jeopardant_kill"
+Triggered each time the player deals a killing blow to an entity while having a Jeopardant equipped as a Trinket.
+
+### Properties
+* "entity": The killed entity
+* "killing_blow" (damage source predicate): The damage source predicate of the killing blow. Similar to the same property in "player_killed_entity"
+* "lives_left" (number): The amount of lives the player has at the time of kill
+
+### Example
+```
+  "killed_entity_with_jeopardant_and_half_a_heart": {
+    "trigger": "spectrum:jeopardant_kill",
+    "conditions": {
+      "lives_left": {
+        "max": 1
       }
     }
   }
