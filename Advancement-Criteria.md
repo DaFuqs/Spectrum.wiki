@@ -262,7 +262,7 @@ This enchantment is an alternative to Efficiency. Instead giving a flat bonus to
 ```
 
 ## Brewed a Potion in the Potion Workshop: "potion_workshop_brewing"
-Triggered every time a player brews a Potion or Tipped Arrow in the Potion Workshop.
+Triggered every time a player brews a Potion, Tipped Arrow in the Potion Workshop.
 Also triggers when a Potion Pendant is filled with a new new Effect. In that case the list "effects" contains all effects of the resultant Potion Pendant, not only the most current one.
 
 ### Properties
@@ -293,6 +293,31 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
             "levels": {
               "min": 3
             }
+          }
+        ]
+      }
+    }
+  }
+```
+
+## Crafted an Item in the Potion Workshop: "potion_workshop_crafting"
+Triggered every time a player crafts an item in the Potion Workshop.
+
+### Properties
+* "items": A list of items that the crafted itemstack is evaluated against
+
+### Example
+```
+  "criteria": {
+    "crafted_liquid_bucket": {
+      "trigger": "spectrum:potion_workshop_crafting",
+      "conditions": {
+        "item": [
+          {
+            "items": [
+              "spectrum:mud_bucket"
+              "spectrum:liquid_crystal_bucket"
+            ]
           }
         ]
       }
