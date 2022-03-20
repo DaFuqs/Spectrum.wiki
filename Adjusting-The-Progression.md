@@ -5,7 +5,7 @@
 
 - if not done with caution you will very likely
 - tamper with the players enjoyment of the mod, confuse them
-- or make the player unplayable to progress entirely!
+- or make the player incapable to progress entirely!
 
 + If you want to adjust Spectrums progression to weave it
 + into the progression of your mod pack feel free to contact me
