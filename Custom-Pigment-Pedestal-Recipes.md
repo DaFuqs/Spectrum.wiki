@@ -3,13 +3,14 @@ Depending on the recipe tier, the Pigment Pedestal requires a structure built ar
 ![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/pigment_pedestal.png?raw=true)
 
 ## Properties
-* `"group"` (optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
 * `"pattern"`: A shaped crafting pattern in size up to 3x3. Exactly like in vanilla shaped crafting recipes
 * `"key"`: A list of pattern entries mapped to an ingredients (item or tag). Exactly like in vanilla shaped crafting recipes
 * `"result"`: Output item stack, supports NBT
 * `"tier"` (pedestal tier): The required pedestal tier
 * `"time"` (int): Time in ticks this recipe takes to craft
 * `"experience"` (float): How much experience should be spawned when crafting is finished
+* `"skip_recipe_remainders"` (boolean, optional): If recipe remainders should not be given (like empty buckets by crafting with a water bucket. Defaults to false
 * `"cyan"` (int): Required amount of Topaz Powder
 * `"magenta"` (int): Required amount of Amethyst Powder
 * `"yellow"` (int): Required amount of Citrine Powder
