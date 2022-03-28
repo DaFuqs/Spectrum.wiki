@@ -83,6 +83,7 @@ Spectrums main crafting block is the Pigment Pedestal. This criterion is trigger
 
 ### Properties
 * "items": A list of items that the crafted itemstack is evaluated against
+* "gained_experience": The experience rewarded for crafting that recipe
 
 ### Example
 ```
@@ -99,6 +100,7 @@ Analog to "crafted_with_pedestal" this criterion is evaluated when a Fusion Shri
 
 ### Properties
 * "items": A list of items that the crafted itemstack is evaluated against
+* "gained_experience": The experience rewarded for crafting that recipe
 
 ### Example
 ```
@@ -106,6 +108,23 @@ Analog to "crafted_with_pedestal" this criterion is evaluated when a Fusion Shri
   "created_onyx": {
     "trigger":"spectrum:crafted_with_fusion_shrine",
     "conditions": { "items": [{ "items": [ "spectrum:onyx_shard" ]}] }
+  }
+}
+```
+
+## Spirit Instiller Crafting: "crafted_with_spirit_instiller"
+Analog to "crafted_with_pedestal" this criterion is evaluated when a Spirit Instiller finishes crafting. The receiver is always the last player that interacted with the instiller.
+
+### Properties
+* "items": A list of items that the crafted itemstack is evaluated against
+* "gained_experience": The experience rewarded for crafting that recipe
+
+### Example
+```
+"criteria": {
+  "instilled_budding_onyx": {
+    "trigger":"spectrum:crafted_with_spirit_instiller",
+    "conditions": { "items": [{ "items": [ "spectrum:budding_onyx" ]}] }
   }
 }
 ```
