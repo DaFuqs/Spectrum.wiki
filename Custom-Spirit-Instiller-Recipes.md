@@ -10,6 +10,7 @@ The Spirit Instiller is a Structure unlocked in Midgame. The structure features 
 * `"time"` (int, optional): The crafting time in ticks. Defaults to 200
 * `"experience"` (float): How much experience should be spawned when crafting is finished
 * `"result"` (ItemStack): Output item stack, supports NBT
+* `"disable_yield_and_efficiency_upgrades"` (boolean, optional): When true, yield and efficiency upgrades do not affect the output of this recipe. Defaults to false.
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Creating the Ominous Sapling
