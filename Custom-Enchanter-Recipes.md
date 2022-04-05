@@ -9,7 +9,7 @@ The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, 
 * "time" (int): Time in ticks this recipe takes to craft
 * "required_experience" (int): The amount of experience that needs to be stored and removed from the Knowledge Gem
 * "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player can now craft this recipe
-* "disable_yield_and_efficiency_upgrades" (boolean, optional): When true, yield and efficiency upgrades do not affect the output of this recipe. Defaults to false.
+* "disable_yield_and_efficiency_upgrades" (boolean, optional): When true, yield and efficiency upgrades do not affect the output of this recipe. Defaults to false
 
 ## Example 1
 Creating an enchanted book with Autosmelt.
