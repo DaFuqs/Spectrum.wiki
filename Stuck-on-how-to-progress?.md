@@ -1,6 +1,10 @@
-If you don't know what to do next, you will find the most common answers here.
+If you don't know what to do next, you will find the most common answers for Spectrums Earlygame stage here.
 
-> ! This whole page consists of major spoilers. Half of the fun is figuring out stuff by yourself !
+Anything in this list also has a chapter in the Guidebooks "hints" section. These hint pages are revealed to you as soon as you actively require these items. If you naturally stumble upon a resource by happy accident earlier: Contratulations! You unlocked a lot of stuff way earlier than your peers. :)
+
+# Hints for Earlygame
+
+> ! This upcoming lists consists of major spoilers. Half of the fun is figuring out stuff by yourself !
 
 <details> 
   <summary>I don't know how to start</summary>
@@ -9,21 +13,22 @@ If you don't know what to do next, you will find the most common answers here.
 
 <details> 
   <summary>I crafted a Pigment Pedestal, but it does not work</summary>
-  Like the craftinging recipe suggests and is mentioned in the manual, the Pigment Pedestal requires a redstone signal to work
+  Like the crafting recipe suggests and is mentioned in the guidebook and advancements, the Pigment Pedestal requires a Redstone signal to start crafting. Want only one item? Use a button or a short Redstone pulse. Want to craft endlessly? Lever it is.
 </details>
 
 <details> 
   <summary>I can not craft an Item that I need to progress</summary>
-  Chances are, you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example, if you are missing the recipe for the "Bottle of Fading" try to find a Nether Fortress first.
+  Chances are, you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example, if you are missing the recipe for the "Bottle of Failing" try finding a Swamp first.
 </details>
 
+
 <details> 
-  <summary>I can not find all kinds of geodes</summary>
-  Geodes generate at different world heights. Try to search in parts of the world with different height. Once you have found 3 different types, you are golden!
+  <summary>I can not find all kinds of Geodes</summary>
+  There are 3 different naturally generating Geode. They are found at different world heights in any biome.
 
 <details> 
   <summary>The cyan ones</summary>
-  Search in steep hills and mountains. Time for an Adventure!
+  Search in steep hills and mountains. Time for some mountain climbing!
 </details>
 
 <details> 
@@ -47,12 +52,12 @@ If you don't know what to do next, you will find the most common answers here.
 
 <details> 
   <summary>As I first used the Pedestal for crafting</summary>
-  Go on a mining trip.
+  Go on a mining trip near surface level.
 </details>
 
 <details> 
   <summary>As I crafted my first colored sapling</summary>
-  You can now see colored trees all around the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees instead.
+  You can now see colored trees all around the world. They grow in small groups everywhere it is habitable for trees. Others will just see normal oak trees instead. But you know better now.
 </details>
 
 <details> 
@@ -61,28 +66,18 @@ If you don't know what to do next, you will find the most common answers here.
 </details>
 
 <details> 
-  <summary>As I got my first Neolith</summary>
-  Go on an exploration in a thunderstorm.
-</details>
-
-<details> 
   <summary>As I picked up a pearl in the water</summary>
   Try searching below the position where you found this pearl.
 </details>
 
 <details> 
-  <summary>As I improved my Pedestal with tree gemstones</summary>
+  <summary>As I improved my Pedestal with three gemstones</summary>
   Search for a swamp.
 </details>
 
 <details> 
   <summary>As I improved my Pedestal the second time</summary>
   Visit the Nether.
-</details>
-
-<details> 
-  <summary>As I got beneath the bedrock floor</summary>
-  Visit the End.
 </details>
 
 </details>
