@@ -1,10 +1,10 @@
 <u><b>General</b></u>
 + [About Spectrum](https://github.com/DaFuqs/Spectrum/wiki)
 + [Design Principles](https://github.com/DaFuqs/Spectrum/wiki/Design-Principles)
++ [Color Symbolism](https://github.com/DaFuqs/Spectrum/wiki/Color-Symbolism)
 
 <u><b>For Players</b></u>
 + [Getting Started](https://github.com/DaFuqs/Spectrum/wiki/getting-started)
-+ [Color Symbolism](https://github.com/DaFuqs/Spectrum/wiki/Color-Symbolism)
 + [Mixing Colors](https://github.com/DaFuqs/Spectrum/wiki/Mixing-Colors)
 + [Stuck on how to progress?](https://github.com/DaFuqs/Spectrum/wiki/Stuck-on-how-to-progress%3F)
 
