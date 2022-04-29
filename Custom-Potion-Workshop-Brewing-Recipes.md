@@ -18,6 +18,7 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 * `"color"` (int): The color the potion should use. Default: the color of the main effect
 * `"applicable_to_potions"` (boolean): If Potions can be brewed with this Effect
 * `"applicable_to_tipped_arrows"` (boolean): If tipped arrows can be created with this Effect
+* `"applicable_to_potion_pendants"` (boolean): If Potion Pendants can be filled with this Effect
 * `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example
