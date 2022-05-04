@@ -344,8 +344,9 @@ Triggered every time a player crafts an item in the Potion Workshop.
   }
 ```
 
-## Filling / draining the Pigment Palette: "pigment_palette_use"
+## Filling / draining the Pigment / Artists Palette: "pigment_palette_use"
 Triggered each time the stored energy inside a Pigment Palette has changed.
+When using the Pigment Palette all values are used. Since the Artists Palette only stores CMYKW all other color values will be 0.
 
 ### Properties
 * "black": The amount of Black energy stored after the change
@@ -364,52 +365,22 @@ Triggered each time the stored energy inside a Pigment Palette has changed.
 * "red": The amount of Red energy stored after the change
 * "white": The amount of White energy stored after the change
 * "yellow": The amount of Yellow energy stored after the change
+* "item" (ItemStack): The item that was changed
 * "change": The total amount of energy stored / drained in that single transaction
 
 ### Example
 ```
   "criteria": {
-    "filled_pigment_palette_with_cmyk_colors": {
+    "filled_artists_palette_with_black": {
       "trigger": "spectrum:pigment_palette_change",
       "conditions": {
         "black": {
           "min": 1
         },
-        "blue": {
-          "min": 1
-        },
-        "brown": {
-          "min": 1
-        },
-        "cyan": {
-          "min": 1
-        },
-        "green": {
-          "min": 1
-        },
-        "light_blue": {
-          "min": 1
-        },
-        "lime": {
-          "min": 1
-        },
-        "magenta": {
-          "min": 1
-        },
-        "orange": {
-          "min": 1
-        },
-        "pink": {
-          "min": 1
-        },
-        "purple": {
-          "min": 1
-        },
-        "red": {
-          "min": 1
-        },
-        "yellow": {
-          "min": 1
+        "item": {
+          "items": [
+            "spectrum:artists_palette"
+          ]
         }
       }
     }
@@ -494,6 +465,25 @@ Triggered each time the player deals a killing blow to an entity while having a 
     "conditions": {
       "lives_left": {
         "max": 1
+      }
+    }
+  }
+```
+
+
+## Player uses a Bouncy Idol: "slime_sizing"
+Triggered when a player interactively uses a bouncy idol du increase the size of a nearby slime / magma cube.
+
+### Properties
+* "size": The new size of the slime (see MC-Wiki for details)
+
+### Example
+```
+  "created_huge_slime": {
+    "trigger": "spectrum:slime_sizing",
+    "conditions": {
+      "size": {
+        "min": 1
       }
     }
   }
