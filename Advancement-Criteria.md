@@ -344,10 +344,8 @@ Triggered every time a player crafts an item in the Potion Workshop.
   }
 ```
 
-## Filling / draining the Pigment Palette: "pigment_palette_use"
-Triggered each time the stored energy inside a Pigment Palette has changed.
-Each Pigment Item provides 100 energy.
-When using the Pigment Palette all values are used. Since the Artists Palette only stores CMYKW all other color values will be 0.
+## Filling / draining INK containers: "ink_container_interaction"
+Triggered each time the stored energy inside a Pigment Palette/Ink Flask/... has changed. When storing energy, "change_amount" will be positive. When energy is getting used, that value is negative.
 
 ### Properties
 * "black": The amount of Black energy stored after the change
@@ -366,7 +364,7 @@ When using the Pigment Palette all values are used. Since the Artists Palette on
 * "red": The amount of Red energy stored after the change
 * "white": The amount of White energy stored after the change
 * "yellow": The amount of Yellow energy stored after the change
-* "item" (ItemStack): The item that was changed
+* "item" (item stack predicate): The item that was changed
 * "change_color" (string): The color that was stored / drained
 * "change_amount" (Int Provider): The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
 
@@ -374,35 +372,6 @@ When using the Pigment Palette all values are used. Since the Artists Palette on
 ```
   "criteria": {
     "filled_pigment_palette_with_black": {
-      "trigger": "spectrum:pigment_palette_change",
-      "conditions": {
-        "change_color": "black",
-        "change_amount": {
-          "min": 1
-        }
-      }
-    }
-  }
-```
-
-## Filling / draining the Artists Palette: "artists_palette_use"
-Similar to "pigment_palette_use". Since the Artists Palette only stores CMYKW na mixes colors dynamically, only elemental colors are used as store.
-Only CMYKW colors can be stored ("change_amount" positive), but all 16 colors can be drained ("change_amount" negative).
-
-### Properties
-* "black": The amount of Black energy stored after the change
-* "cyan": The amount of Cyan energy stored after the change
-* "magenta": The amount of Magenta energy stored after the change
-* "white": The amount of White energy stored after the change
-* "yellow": The amount of Yellow energy stored after the change
-* "item" (ItemStack): The item that was changed
-* "change_color": The color that was stored / drained
-* "change_amount": The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
-
-### Example
-```
-  "criteria": {
-    "filled_artists_palette_with_all_colors": {
       "trigger": "spectrum:pigment_palette_change",
       "conditions": {
         "change_color": "black",
