@@ -484,3 +484,22 @@ Triggered when a player interactively uses a bouncy idol du increase the size of
     }
   }
 ```
+
+
+## Blocks harvested by the Crystal Apothecary: "collect_using_crystal_apothecary"
+Triggered when a Crystal Apothecary that was placed by the player harvests a block in the `crystal_apothecary_harvestable` block tag.
+
+### Properties
+* "item": A item stack that was dropped as the result of the harvesting
+
+### Example
+```
+    "collected_using_crystal_apothecary": {
+      "trigger":"spectrum:collect_using_crystal_apothecary",
+      "conditions": {
+        "item": {
+          "tag": "spectrum:gemstone_shards"
+        }
+      }
+    }
+```
