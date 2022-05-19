@@ -18,7 +18,7 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 * `"color"` (int): The color the potion should use. Default: the color of the main effect
 * `"applicable_to_potions"` (boolean): If Potions can be brewed by this recipe
 * `"applicable_to_tipped_arrows"` (boolean): If tipped arrows can be created by this recipe
-* `"applicable_to_potion_fillabes"` (boolean): If Potion Fillables, like Potion Pendants, can be filled by this recipe
+* `"applicable_to_potion_fillables"` (boolean): If Potion Fillables, like Potion Pendants, can be filled by this recipe
 * `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example
@@ -38,6 +38,7 @@ The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses
   "potency_modifier": 1.0,
   "applicable_to_potions": true,
   "applicable_to_tipped_arrows": true,
+  "applicable_to_potion_fillables": true,
   "required_advancement": "spectrum:progression/unlock_potion_workshop"
 }
 ```
