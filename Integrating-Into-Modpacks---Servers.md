@@ -3,6 +3,7 @@ Spectrums progression is a fragile little thing. Because it is so intertwined, t
 - Make sure the Overworld generates Citrine and Topaz geodes. Adjust the generation heights and frequency in the config. Otherwise players would not be able to progress after just a few hours of play time.
   * The default values are perfectly fine for the vanilla terrain generator
 - Make sure the world generates swamp, ocean and plains biomes and finding them is not too hard. Otherwise add suitable alternatives in the mods config.
+- Using only 1 high flat bedrock world bottoms is discouraged. While it does not make the mod impossible to finish, it makes it quite a bit harder for players to get certain materials
 - Check for recipe conflicts. Since Spectrum uses its own recipe types 99 % of the time you will me mostly fine. The one critical thing are the smelting/blast furnace recipes for Polished Calcite and Polished Basalt blocks, as well as the 3x3 Amethyst Blocks.
   * Known Conflicts: Consistency+
 - Mods like Dark Enchanting may offer Spectrums Enchantments to players, despite them being set to not be available through all normal means. Enchantments obtained that way will not be usable unless enough Progress in Spectrum is reached by the player. So it is best to disable Spectrums Enchantments in their configs to not confuse your players.
