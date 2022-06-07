@@ -16,8 +16,7 @@ Depending on the recipe tier, the Pigment Pedestal requires a structure built ar
 * `"yellow"` (int): Required amount of Citrine Powder
 * `"black"` (int): Required amount of Onyx Powder
 * `"white"` (int): Required amount of Moonstone Powder
-* `"required_advancements"` (list of advancement identifiers, optional): The advancements a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player is able to craft this recipe
-Delete first sentence
+* `"required_advancement"` (advancement identifier): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
 * `"disable_yield_upgrades"` (boolean, optional): When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable tools, ...). Defaults to false.
 
 ## Pedestal Tiers
@@ -32,6 +31,9 @@ The four different Pigment Pedestal Tiers can be recognized by their different b
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
 If you specify "black": 2 in a "tier": "simple" recipe, chances are players will not be able to craft this recipe when unlocking it.
+
+## Notes
+Up to Version 1.4.2 this recipe type used a list of advancements as the field `"required_advancements"` instead of `"required_advancement"`
 
 ## Example
 The default crafting recipe of the Ender Dropper
@@ -70,6 +72,6 @@ The default crafting recipe of the Ender Dropper
     "item": "spectrum:ender_dropper",
     "count": 1
   },
-  "required_advancements": ["spectrum:progression/unlock_ender_blocks"]
+  "required_advancement": "spectrum:progression/unlock_ender_blocks"
 }
 ```
