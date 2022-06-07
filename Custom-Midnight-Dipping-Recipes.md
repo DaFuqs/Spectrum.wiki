@@ -6,6 +6,9 @@ The Midnight Solution is an aggressive, acid-like, fluid which hurts living enti
 * `"ingredient"` (ingredient): The item identifier of the item dropped into the fluid
 * `"result"` (ItemStack): Output item stack, supports NBT
 
+## Note
+Items that are defined as output in a midnight dipping recipe will never be considered a valid ingredient (to prevent lag-inducing loops)
+
 ## Example: Converting Stone to Blackstone
 Dropping Stone into Midnight Solution converts it to Blackstone.
 
