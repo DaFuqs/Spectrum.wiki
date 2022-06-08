@@ -519,3 +519,30 @@ Triggered for the player that placed down a memory and a creature emerges from i
     }
   }
 ```
+
+
+## Placing down an Upgrade Block: "upgrade_place"
+Triggered after the player placed down an Upgrade Block (speed, yield, efficiency, experience) to enhance one of Spectrums multiblock structures, like the pedestal.
+Every upgrade grants the player a bonus to one of that structures properties depending on it's tier, with multiple upgrades of the same type declining in efficiency (100%, 75%, 50%, 25% respecively). The defaults for all modifiers are `1.0`, higher is better.
+
+### Properties
+* "count" (Int Provider): The total count of placed upgrades
+* "speed_mod" (Float Provider): The resulting speed modifier
+* "experience_mod" (Float Provider): The resulting experience modifier
+* "efficiency_mod" (Float Provider): The resulting efficiency modifier
+* "yield_mod" (Float Provider): The resulting yield modifier
+
+### Example
+```
+  "criteria": {
+    "used_all": {
+      "trigger":"spectrum:upgrade_place",
+      "conditions": {
+	"count": 4
+	"block": {
+          "tag": "spectrum:pedestals"
+	}
+      }
+    }
+  }
+```
