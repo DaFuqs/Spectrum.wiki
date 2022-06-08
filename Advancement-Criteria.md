@@ -366,7 +366,7 @@ Triggered each time the stored energy inside a Pigment Palette/Ink Flask/... has
 * "yellow": The amount of Yellow energy stored after the change
 * "item" (item stack predicate): The item that was changed
 * "change_color" (string): The color that was stored / drained
-* "change_amount" (Int Provider): The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
+* "change_range" (Int Provider): The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
 
 ### Example
 ```
@@ -502,4 +502,20 @@ Triggered when a Crystal Apothecary that was placed by the player harvests a blo
         }
       }
     }
+```
+
+
+## Creature hatches from a Memory: "memory_manifesting"
+Triggered for the player that placed down a memory and a creature emerges from it after enough time has passed.
+
+### Properties
+* "manifested_entity" (entity properties): The entity that hatched from the memory
+
+### Example
+```
+  "criteria": {
+    "hatch_any": {
+      "trigger":"spectrum:memory_manifesting"
+    }
+  }
 ```
