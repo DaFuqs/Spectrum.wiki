@@ -36,48 +36,6 @@ Triggered when a block is broken by a player.
 }
 ```
 
-## Advancement gotten: "has_advancement"
-Triggered when the player receives an advancement. A great way to build complex requirement chains.
-
-### Properties
-* "advancement_identifier": The full qualified identifier of the required advancement
-
-### Example
-```
-"criteria": {
-  "has_vegetal": {
-    "trigger":"spectrum:has_advancement",
-    "conditions": { "advancement_identifier": "spectrum:collect_vegetal" }
-  },
-  "collected_topaz_shard": {
-    "trigger":"spectrum:has_advancement",
-    "conditions": { "advancement_identifier": "spectrum:hidden/collect_shards/collect_topaz_shard" }
-  },
-  "collected_amethyst_shard": {
-    "trigger":"spectrum:has_advancement",
-    "conditions": { "advancement_identifier": "spectrum:hidden/collect_shards/collect_amethyst_shard" }
-  }
-}
-```
-
-## Hidden block revealed: "had_revelation"
-One of Spectrums most unique features is the revelation system. As the player is progressing through the mod more and more blocks that were previously invisible to the player can now be seen and broken.
-
-Like Sparklestone Ore looks like common stone and only drops what common stone would do until required progression is reached. If the player gains enough progression to see Sparklestone this criterion is triggered with Sparklestone as the identifier.
-
-### Properties
-* "revelation_identifier": The block or item identifier of a block. If empty or omitted triggers for any revelation.
-
-### Example
-```
-"criteria": {
-  "revealed_sparklestone": {
-    "trigger":"spectrum:had_revelation",
-    "conditions": { "revelation_identifier": "spectrum:sparklestone_ore" }
-  }
-}
-```
-
 ## Pedestal Crafting: "crafted_with_pedestal"
 Spectrums main crafting block is the Pigment Pedestal. This criterion is triggered every time a pedestal crafting process finishes. Receiver is the last user of the pedestal.
 
