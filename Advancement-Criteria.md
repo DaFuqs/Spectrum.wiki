@@ -2,6 +2,13 @@ Spectrum adds quite a list of additional advancement criteria - meaning requirem
 
 You can find documentation about vanilla advancement predicates here: https://minecraft.gamepedia.com/wiki/Advancement/JSON_format
 
+## Advancement gotten: "revelationary:advancement_gotten"
+Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelationary/wiki/Advancement-Criteria)
+
+
+## Hidden block/item revealed: "revelationary:had_revelation"
+Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelationary/wiki/Advancement-Criteria)
+
 ## Broken block: "block_broken"
 Triggered when a block is broken by a player.
 
