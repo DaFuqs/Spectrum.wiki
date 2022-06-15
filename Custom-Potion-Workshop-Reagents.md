@@ -1,7 +1,7 @@
 When using the Potion Workshop to [brew Potions](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes), the player can add up to three reagents. These can not only mimic the same functionality as addons in the vanilla Brewing Stand, but have the ability to enhance the brewed potions in a wide variety of ways.
 When using multiple reagents, all of the reagents will be summed up.
 
-![Potion Workshop Reagents](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/potion_workshop_reagents.png?raw=true)
+![Potion Workshop Reagents](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/potion_workshop_reagents.png?raw=true?raw=true)
 
 ## Properties
 * `"item"` (item identifier): The item that is getting used as reagent
