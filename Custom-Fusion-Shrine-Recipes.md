@@ -4,7 +4,7 @@ The Fusion Shrine requires a structure and an optional liquid to craft a list of
 
 ## Properties
 * "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* "ingredients": A list of ingredients (item or tag). Max 8
+* "ingredients": A list of ingredients (item or tag). Max of 7 entries
 * "result": Output item stack, supports NBT. If all input stacks have a count > 1 the output count will je adjusted accordingly
 * "time" (int): Time in ticks this recipe takes to craft
 * "experience" (float): How much experience should be spawned per 1 crushed ingredient
