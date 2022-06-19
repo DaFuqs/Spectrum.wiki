@@ -27,6 +27,7 @@
 + [Custom Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Spirit-Instiller-Recipes)
 + [Custom Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Midnight-Dipping-Recipes)
 + [Custom Ink Converting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Ink-Converting-Recipes)
++ [Custom Crystallarieum Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crystallarieum-Recipes)
 
 <u><b>For Contributors
 + [Miscellaneous](https://github.com/DaFuqs/Spectrum/wiki/For-Contributors)
