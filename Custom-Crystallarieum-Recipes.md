@@ -16,13 +16,13 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 ## Crystallarieum Catalysts
 * `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum 
 * `"growth_acceleration_mod"` (float): How much faster/slower the growing should be compared to using no catalyst (default: 1.0)
-* `"ink_efficiency_mod"` (float):  How much Ink the growing should use compared to using no catalyst (default: 1.0)
+* `"ink_consumption_mod"` (float):  How much Ink the growing should use compared to using no catalyst (default: 1.0)
 * `"consume_chance_per_second"` (float): The chance for the catalyst to get used up (0.0: never; 1.0: 100 % every second)
 
 ## Example: Growing Iron Clustes/Native Iron from Raw Iron
 To grow Iron with the Crystallarieum, the player has to either throw raw iron on top (the crystallarieum decrements that item stack by 1 and plants a Small Iron Bud on top of it), or place any block state listed in the `growth_stage_states`. The Crystallarieum will slowly grow through all possible stages until the last one is reached.
 
-The player can optionally () supply Quitoxic Powder to make this growth process 3x as fast (`growth_acceleration_mod`) and since `ink_efficiency_mod` is smaller than `growth_acceleration_mod` the total used Ink will even be more efficient (grows 3x as fast, but only consumes 2x the amount of ink every tick).
+The player can optionally supply Quitoxic Powder to make this growth process 3x as fast (`growth_acceleration_mod`) and since `ink_consumption_mod` is `0.5` secondly used Ink will even be more efficient (grows 3x as fast & only consumes 1/2 the amount of ink => x6 more Ink efficient).
 
 ```
 {
@@ -36,7 +36,7 @@ The player can optionally () supply Quitoxic Powder to make this growth process 
     "spectrum:large_iron_bud",
     "spectrum:iron_cluster"
   ],
-  "ticks_per_growth_stage": 800,
+  "seconds_per_growth_stage": 800,
   "ink_color": "brown",
   "ink_per_second": 10,
   "grows_without_catalyst": true,
@@ -46,7 +46,7 @@ The player can optionally () supply Quitoxic Powder to make this growth process 
         "item": "spectrum:quitoxic_powder"
       },
       "growth_acceleration_mod": 3.0,
-      "ink_efficiency_mod": 2.0,
+      "ink_consumption_mod": 0.5,
       "consume_chance_per_second": 0.04
     }
   ]
