@@ -4,7 +4,7 @@ Anvil Crushing recipes are "crafted" by dropping an item stack on the ground and
 
 ## Properties
 * "ingredient" (ingredient): A single ingredient (item or tag)
-* "result" (int): Output item stack, supports NBT.
+* "result" (itemstack + count + nbt): Output item stack, supports NBT.
 * "crushedItemsPerPointOfDamage" (float): How much anvil damage is needed to crush 1 ingredient item. If the damage exceeds this value, a single anvil fall can convert more than 1 ingredient at once
 * "experience" (float): How much experience should be spawned per 1 crushed ingredient
 * "particleEffectIdentifier" (particle effect identifier): The particle effect that should play
