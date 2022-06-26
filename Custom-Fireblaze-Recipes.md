@@ -10,6 +10,14 @@ The Full Blast Fireblaze is in it's core an advanced Blast Furnace and Furnace, 
 * `"results"` (list of items + counts + nbts): Output item stacks. Count support floating point numbers greater and smaller than 1. Supports NBT.
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
+## Ink Effects
+The Fireblaze needs 
+
+- Orange: Main Smelting Power
+- Light Blue: Multiplying Output
+- Purple: Increases the amount of XP collected into a Knowledge Gem
+- Magenta: Drastically increases Speed
+
 ## Example: Smelting Native Iron
 
 ```
