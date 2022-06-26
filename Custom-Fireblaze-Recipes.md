@@ -1,12 +1,13 @@
-The Crystallarieum can be best described as a player created, ink-powered artificial Budding Block. In contrast to normal Budding Blocks, this one can only grow Resources on it's top, but it can grow a a wide range of crystal materials (chemically speaking, refined metals are crystals, too!)
+The Full Blast Fireblaze is in it's core an advanced Blast Furnace and Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
 
-![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fireblaze_smelting.png?raw=true)
+![Fireblaze Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fireblaze_smelting.png?raw=true)
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum
+* `"ingredient"` (ingredient): The ingredient that get's smelted
+* `"time"` (ingredient): The time it takes for a single smelting process
 * `"experience"` (float): How much experience should be granted for a single smelted item
-* `"results"` (list of items + counts + nbts): Output item stacks. Count as floats supports NBT.
+* `"results"` (list of items + counts + nbts): Output item stacks. Count support floating point numbers greater and smaller than 1. Supports NBT.
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Smelting Native Iron
