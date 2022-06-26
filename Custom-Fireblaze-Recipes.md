@@ -11,8 +11,7 @@ The Full Blast Fireblaze is in it's core an advanced Blast Furnace and Furnace, 
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Ink Effects
-The Fireblaze needs 
-
+The Fireblaze needs Orange Ink to function. Other types of Ink modify the way it works:
 - Orange: Main Smelting Power
 - Light Blue: Multiplying Output
 - Purple: Increases the amount of XP collected into a Knowledge Gem
