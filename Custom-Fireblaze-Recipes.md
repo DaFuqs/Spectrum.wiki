@@ -7,7 +7,7 @@ The Full Blast Fireblaze is in it's core an advanced Blast Furnace and Furnace, 
 * `"ingredient"` (ingredient): The ingredient that get's smelted
 * `"time"` (ingredient): The time it takes for a single smelting process
 * `"experience"` (float): How much experience should be granted for a single smelted item
-* `"results"` (list of items + counts + nbts): Output item stacks. Count support floating point numbers greater and smaller than 1. Supports NBT.
+* `"results"` (list of items + counts + nbts + chance): Output item stacks. Supports NBT. Chance is a float between 0-1
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Ink Effects
