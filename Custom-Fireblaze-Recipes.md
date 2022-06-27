@@ -30,11 +30,15 @@ The Fireblaze needs Orange Ink to function. Other types of Ink modify the way it
   "results": [
     {
       "item": "minecraft:iron_ingot",
-      "count": 2
+      "count": 2.0
     },
     {
       "item": "minecraft:iron_nugget",
-      "count": 3
+      "count": 3.5
+    },
+    {
+      "item": "minecraft:iron_block",
+      "count": 0.1
     }
   ]
 }
