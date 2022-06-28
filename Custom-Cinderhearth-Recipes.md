@@ -1,0 +1,48 @@
+The Cinderhearth is in it's core an advanced Blast Furnace and Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
+
+![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/cinderhearth_smelting.png?raw=true)
+
+## Properties
+* `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"ingredient"` (ingredient): The ingredient that get's smelted
+* `"time"` (ingredient): The time it takes for a single smelting process
+* `"experience"` (float): How much experience should be granted for a single smelted item
+* `"results"` (list of items + counts + nbts + chance): Output item stacks. Supports NBT. Chance is a float between 0-1
+* `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
+
+## Ink Effects
+The Cinderhearth needs Orange Ink to function. Other types of Ink modify the way it works:
+- Orange: Main Smelting Power
+- Light Blue: Multiplying Output
+- Purple: Increases the amount of XP collected into a Knowledge Gem
+- Magenta: Drastically increases Speed
+
+## Example: Smelting Native Iron
+
+```
+{
+  "type": "spectrum:cinderhearth",
+  "ingredient": {
+    "item": "spectrum:native_iron"
+  },
+  "time": 800,
+  "experience": 1.0,
+  "results": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 2,
+      "chance": 1.0
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 3,
+      "chance": 0.2
+    },
+    {
+      "item": "minecraft:iron_block",
+      "count": 1,
+      "chance": 0.05
+    }
+  ]
+}
+```
