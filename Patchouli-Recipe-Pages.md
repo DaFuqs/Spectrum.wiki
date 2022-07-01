@@ -3,7 +3,7 @@ Spectrums Guidebook "Colorful World" is powered by Patchouli, an extensible guid
 ## Anvil Crushing
 Renders a single Anvil Crushing Recipe on the page. Also has room for accompanying description text.
 
-![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/anvil_crushing.png?raw=true)
+![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_anvil_crushing_page.jpg?raw=true)
 
 ### Example
 ```
