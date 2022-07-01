@@ -12,6 +12,7 @@
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks---Servers)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [New Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
++ [New Patchouli Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Recipe-Pages)
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
 
