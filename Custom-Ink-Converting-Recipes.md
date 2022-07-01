@@ -1,6 +1,6 @@
 At the start of Midgame, the player gets introduced to Spectrums energy system, Ink. Ink comes in all 16 Minecraft colors and is used to power most of Spectrums tools and apparati. Converting items to Ink is done in the Color Picker.
 
-![Ink Converting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/ink_converting.png?raw=true)
+![Ink Converting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/color_picker.png?raw=true)
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
