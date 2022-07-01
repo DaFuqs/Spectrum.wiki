@@ -14,6 +14,20 @@ Renders a single Pigment Pedestal Recipe on the page. Also has room for accompan
   "text": "Description Text"
 }
 ```
+## Pedestal Recipe
+Renders a single Pigment Pedestal Recipe on the page. Also has room for accompanying description text.
+
+![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_pedestal_page.jpg?raw=true)
+
+### Example
+```
+{
+  "type": "spectrum:pedestal_crafting",
+  "title": "Pedestal Recipe",
+  "recipe": "spectrum:pedestal/tier2/ender_hopper",
+  "text": "Description Text"
+}
+```
 
 ## Fusion Shrine Recipe
 Renders a single Fusion Shrine Recipe on the page. Also has room for accompanying description text.
@@ -103,4 +117,38 @@ Cost should always be set to never feel grindy to the player, just acting as a s
   "cost": "minecraft_amethyst_shard#8",
   "text": "A sleeping a day keeps the phantoms away."
 }
+```
+
+## Checklist
+Automatically generates a checklist based on the advancements the player has.
+
+The `checklist` tag consists of a map of advancement : text. Advancements that the player has are displayed with strikethrough and a checkmark.
+
+![Checklist Page](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_checklist_page.jpg?raw=true)
+
+### Example
+```
+    {
+      "type": "spectrum:checklist",
+      "title": "Pigments",
+      "checklist": {
+        "spectrum:hidden/collect_pigment/collect_black_pigment": "$(c_black)Black",
+        "spectrum:hidden/collect_pigment/collect_blue_pigment": "$(c_blue)Blue",
+        "spectrum:hidden/collect_pigment/collect_brown_pigment": "$(c_brown)Brown",
+        "spectrum:hidden/collect_pigment/collect_cyan_pigment": "$(c_cyan)Cyan",
+        "spectrum:hidden/collect_pigment/collect_gray_pigment": "$(c_gray)Gray",
+        "spectrum:hidden/collect_pigment/collect_green_pigment": "$(c_green)Green",
+        "spectrum:hidden/collect_pigment/collect_light_blue_pigment": "$(c_light_blue)Light Blue",
+        "spectrum:hidden/collect_pigment/collect_light_gray_pigment": "$(c_light_gray)Light Gray",
+        "spectrum:hidden/collect_pigment/collect_lime_pigment": "$(c_lime)Lime",
+        "spectrum:hidden/collect_pigment/collect_magenta_pigment": "$(c_magenta)Magenta",
+        "spectrum:hidden/collect_pigment/collect_orange_pigment": "$(c_orange)Orange",
+        "spectrum:hidden/collect_pigment/collect_pink_pigment": "$(c_pink)Pink",
+        "spectrum:hidden/collect_pigment/collect_purple_pigment": "$(c_purple)Purple",
+        "spectrum:hidden/collect_pigment/collect_red_pigment": "$(c_red)Red",
+        "spectrum:hidden/collect_pigment/collect_white_pigment": "$(c_white)White",
+        "spectrum:hidden/collect_pigment/collect_yellow_pigment": "$(c_yellow)Yellow"
+      },
+      "text": "Maybe these exist?"
+    }
 ```
