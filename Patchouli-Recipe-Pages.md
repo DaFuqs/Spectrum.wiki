@@ -132,7 +132,7 @@ Renders a single Spirit Instilling Recipe on the page. Also has room for accompa
 ## Midnight Dipping
 Renders a single Midnight Dipping Recipe on the page. Also has room for accompanying description text.
 
-![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_checklist_page.jpg?raw=true)
+![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_midnight_dipping_page.jpg?raw=true)
 
 ### Example
 ```
