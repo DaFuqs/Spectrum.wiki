@@ -1,6 +1,6 @@
 The Cinderhearth is in it's core an advanced Blast Furnace and Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
 
-![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/cinderhearth_smelting.png?raw=true)
+![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/cinderhearth.png?raw=true)
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
