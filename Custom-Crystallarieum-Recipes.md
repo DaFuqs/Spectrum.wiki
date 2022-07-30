@@ -1,6 +1,6 @@
 The Crystallarieum can be best described as a player created, ink-powered artificial Budding Block. In contrast to normal Budding Blocks, this one can only grow Resources on it's top, but it can grow a a wide range of crystal materials (chemically speaking, refined metals are crystals, too!)
 
-![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/crystallarieum_growing.png?raw=true)
+![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/crystallarieum_growing.png?raw=true)
 
 ## Properties
 * `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
