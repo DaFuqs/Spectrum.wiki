@@ -255,6 +255,7 @@ Also triggers when a Potion Pendant is filled with a new new Effect. In that cas
 * "max_amplifier": The highest amplifier of all effects of the potion
 * "max_duration": The longest duration of all effects of the potion
 * "effect_count": The total count of effects
+* "unique_effect_count": The total count of unique effects
 
 ### Example
 ```
