@@ -53,3 +53,40 @@ The `checklist` tag consists of a map of advancement : text. Advancements that t
       "text": "Maybe these exist?"
     }
 ```
+
+
+## Confirmation Button
+Displays a page containing a Button that triggers an advancement criterion when pressed. Using this page type, you can actively query the player for confirmation, if they read an entry, understood something, or any other reason you would want some direct interaction.
+
+* `checked_advancement`: The advancement that is queried for completion to determine if the button has been pressed already.
+* `button_text`: The button's text when pressed/player has the advancement
+* `button_text_confirmed`: The button's text when pressed/player has the advancement
+* `confirmation`: 
+
+![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_confirmation_button_page.jpg?raw=true)
+
+### Example
+The book page:
+
+```json
+      "type": "spectrum:confirmation_button",
+      "title": "Important Question",
+      "checked_advancement": "spectrum:milestones/confirmed_being_cute",
+      "button_text": "I am cute",
+      "button_text_confirmed": "Confirmed ✔",
+      "confirmation": "confirm_being_cute",
+      "text": "Press the button below to confirm you are cure."
+```
+
+The accompaning advancement `spectrum:milestones/confirmed_being_cute`:
+
+```json
+{
+  "criteria": {
+    "confirmed_drinking_cute": {
+      "trigger":"spectrum:confirmation_button_pressed",
+      "conditions": { "confirmation": "confirm_being_cute" }
+    }
+  }
+}
+```
