@@ -143,3 +143,19 @@ Renders a single Midnight Dipping Recipe on the page. Also has room for accompan
       "text": "Throwing some items into the liquid seems to corrupt them up to a point they turn into something else entirely."
     }
 ```
+
+## Titration Barrel
+Renders a one or two Titration Barrel recipes on the page. Also has room for accompanying description text.
+
+![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_titration_barrel_page.jpg?raw=true)
+
+### Example
+```
+    {
+      "type": "spectrum:titration_barrel_fermenting",
+      "title": "Recipes for you",
+      "recipe": "spectrum:titration_barrel/infused_beverages/golden_apple_cider",
+      "recipe2": "spectrum:titration_barrel/infused_beverages/enchanted_apple_cider",
+      "text": "A handy description"
+    }
+```
