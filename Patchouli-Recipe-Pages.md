@@ -147,7 +147,7 @@ Renders a single Midnight Dipping Recipe on the page. Also has room for accompan
 ## Titration Barrel
 Renders a one or two Titration Barrel recipes on the page. Also has room for accompanying description text.
 
-![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_titration_barrel_page.jpg?raw=true)
+![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_titration_barrel_page.png?raw=true)
 
 ### Example
 ```
