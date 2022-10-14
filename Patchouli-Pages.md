@@ -63,7 +63,7 @@ Displays a page containing a Button that triggers an advancement criterion when 
 * `button_text_confirmed`: The button's text when pressed/player has the advancement
 * `confirmation`: 
 
-![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_confirmation_button_page.jpg?raw=true)
+![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_confirmation_button_page.png?raw=true)
 
 ### Example
 The book page:
