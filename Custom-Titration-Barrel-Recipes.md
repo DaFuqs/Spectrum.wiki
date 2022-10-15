@@ -9,7 +9,7 @@ NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that add
 * `"ingredients"` (list of ingredient): The ingredients that have to be put into the Barrel before sealing it with a Colored Plank
 * `"result"` (itemstack + nbt): The output
 * `"min_fermentation_time_hours"` (int): The amount of real-life hours this recipe takes to finish. Counted even if the game is not running.
-* `"tapping_ingredient"` (optional; item id): An item that is required to get one of the output items of the Barrel, like an empty Bottle
+* `"tapping_item"` (identifier, optional): An item that is required to get one of the output items of the Barrel, like an empty Bottle
 * `"fermentation_data"` (optional): If present, the `result` will get additional NBT set, depending on various properties of the fermentation process. See Fermentation Data below
 * `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
@@ -85,11 +85,7 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
     }
   ],
   "min_fermentation_time_hours": 12,
-  "tapping_ingredient": [
-    {
-      "item": "minecraft:glass_bottle"
-    }
-  ],
+  "tapping_item": "minecraft:glass_bottle",
   "fermentation_data": {
     "fermentation_speed_mod": 2.0,
     "effects": [
