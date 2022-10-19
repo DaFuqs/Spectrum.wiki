@@ -534,8 +534,8 @@ Triggered each time a block on the Crystallarieum advances a step. Triggers for 
   }
 ```
 
-## Smelted an item in the Full Blast Fireblaze: "fireblaze_smelting"
-Triggered each time an item is smelted in the Full Blast Fireblaze
+## Smelted an item in the Cinderhearth: "cinderhearth_smelting"
+Triggered each time an item is smelted in the Cinderhearth
 
 ### Properties
 * "input" (Item Predicate): The item that was smelted
@@ -549,8 +549,8 @@ Smelting Raw Iron at least twice as fast
 
 ```
   "criteria": {
-    "smelted_in_fireblaze": {
-      "trigger": "spectrum:fireblaze_smelting",
+    "smelted_raw_iron_in_cinderhearth": {
+      "trigger": "spectrum:cinderhearth_smelting",
       "conditions": {
         "input": {
           "item": "minecraft:raw_iron"
@@ -562,3 +562,88 @@ Smelting Raw Iron at least twice as fast
     }
   }
 ```
+
+###############
+###############
+###############
+
+## Tapping output of a Titration Barrel: "titration_barrel_tapping"
+Triggered each time the player interacts with a Titration Barrel which was sealed, fermented and then opened to extract it's contents.
+
+
+### Properties
+* "items" (Item Predicates): The item that was smelted
+* "age_ingame_days" (int): The amount of minecraft days (20 real life minutes) the Barrel was sealed. Note that this time is counted even if the server was not running / the chunk was not loaded
+* "ingredient_count" (int): The amount of items that was put into the Barrel before sealing
+
+### Example
+Tapping a Titration Barrel and getting Suspicious Brew out of it.
+
+```
+  "criteria": {
+    "tapped_suspicious_brew": {
+      "trigger": "spectrum:titration_barrel_tapping",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spectrum:suspicious_brew"
+            ]
+          }
+        ]
+      }
+    }
+  }
+```
+
+
+## Successful realing in a Spectrum Fishing Rod: "fishing_rod_hooked"
+Triggered each time a player fishes successfully using one of Spectrum's fishing rods. It gives more freedom in it's properties than the default vanilla fishing criterion: You can specify conditions for [Entity Fishing](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Entity-Fishing), as well as the fluid that was fished in (Spectrum's Rods can not only fish in water)
+
+This advancement criterion does *not* trigger for the vanilla fishing rod, or ones from other mods, unless they implement Spectrum's entity fishing mechanics.
+This advancement criterion triggers *additionally* to the vanilla fishing criterion. 
+
+### Properties
+* "rod" (Item Predicate): The fishing rod
+* "bobber" (Entity Predicate): The fishing bobber at the time of reeling in
+* "hooked_entity" (Entity Predicate): The entity that was hooked at the time of reeling in (like when hooking another player)
+* "fished_entity" (Entity Predicate): The entity that was reeled in via Entity Fishing
+* "item" (Item Predicate): The item that was reeled in. Did the player reel in a living entity or hooked a creature this will be empty
+* "fluid" (Fluid Predicate): The fluid that was fished in (either via fluid name or fluid tag)
+
+### Example: Fishing in Lava
+Triggers when the player successfully uses a Spectrum Fishing rod that can be used in Lava.
+
+```
+  "criteria": {
+    "fished_in_lava": {
+      "trigger": "spectrum:fishing_rod_hooked",
+      "conditions": {
+        "fluid": {
+          "tag": "minecraft:lava"
+        }
+      }
+    }
+  }
+```
+
+### Example: Reeling in a any creature via Entity Fishing
+Triggers when the player reels in a living entity via [Entity Fishing](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Entity-Fishing). Since `fished_entity` is empty here, it will be valid for any entity that is fished.
+
+```
+  "criteria": {
+    "fished_an_entity": {
+      "trigger": "spectrum:fishing_rod_hooked",
+      "conditions": {
+        "fished_entity": { }
+      }
+    }
+  }
+```
+
+
+## Pressing the button in a dedicated Guidebook page: "confirmation_button_pressed"
+Spectrum adds a custom page for Patchouli (Spectrum's Guidebook API) that can be used to request a confirmation from a player.
+You can use this page to require interaction with the player, like confirming if they have read a specific entry.
+
+See [Patchouli Confirmation Button Page](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages#confirmation-button)
