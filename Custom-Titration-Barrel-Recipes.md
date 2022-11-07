@@ -23,7 +23,7 @@ If set, the resulting item stack will get set additional NBT: How long the item 
 
 The alc % calculation is a logarythmic calculation over time, local downfall and thickness (water content). The `fermentation_speed_mod` is used as a base for this logarythmic calculation. Therefore smaller mods result in high %, while high mods result in low %. These following example values are for plains biomes with a thickness of 1:
 
-| Beverage Type         | Ferm.Mod | 32  | 72  | 144 | 216 | 288 | 1008 | 2160 |
+| Beverage Type         | Ferm.Mod | 12h | 1d  | 2d  | 3d  | 4d  | 14d  | 30d  |
 |-----------------------|----------|-----|-----|-----|-----|-----|------|------|
 | Non Alcoholic         | 0        | 0%  | 0%  | 0%  | 0%  | 0%  | 0%   | 0%   |
 | Beers/Ciders          | 1,25     | 4%  | 5%  | 6%  | 6%  | 7%  | 8%   | 9%   |
