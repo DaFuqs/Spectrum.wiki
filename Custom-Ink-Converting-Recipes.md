@@ -3,11 +3,13 @@ At the start of Midgame, the player gets introduced to Spectrums energy system, 
 ![Ink Converting](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/color_picker.png?raw=true)
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * `"ingredient"` (ingredient): The ingredient that gets converted into Ink
 * `"color"` (string): The color of Ink that get's produced (One of the 16 minecraft colors)
 * `"amount"` (long): The amount of Ink to generate
-* `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Creating Cyan Ink from Pigment
 Pigment always generates 100 Ink per item, vanilla Dyes 5.
