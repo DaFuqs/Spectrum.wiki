@@ -3,9 +3,9 @@ Depending on the recipe tier, the Pigment Pedestal requires a structure built ar
 ![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/pigment_pedestal.png?raw=true)
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* `"secret"` (boolean, optional): 
-* `"required_advancement"` (advancement identifier, optional): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
 
 * `"pattern"`: A shaped crafting pattern in size up to 3x3. Exactly like in vanilla shaped crafting recipes
 * `"key"`: A list of pattern entries mapped to an ingredients (item or tag). Exactly like in vanilla shaped crafting recipes
