@@ -3,13 +3,17 @@ Anvil Crushing recipes are "crafted" by dropping an item stack on the ground and
 ![Anvil Crushing](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/anvil_crushing.png?raw=true)
 
 ## Properties
-* "ingredient" (ingredient): A single ingredient (item or tag)
-* "result" (itemstack + count + nbt): Output item stack, supports NBT.
-* "crushedItemsPerPointOfDamage" (float): How much anvil damage is needed to crush 1 ingredient item. If the damage exceeds this value, a single anvil fall can convert more than 1 ingredient at once
-* "experience" (float): How much experience should be spawned per 1 crushed ingredient
-* "particleEffectIdentifier" (particle effect identifier): The particle effect that should play
-* "particleCount" (int, optional): The amount of particles spawned on crushing
-* "soundEventIdentifier" (sound event identifier): The sound event that should play
+* `"group"` (string, optional): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"secret"` (boolean, optional): 
+* `"required_advancement"` (advancement identifier, optional): The advancement a player needs to have to be able to view this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
+* `"ingredient"` (ingredient): A single ingredient (item or tag)
+* `"result"` (itemstack + count + nbt): Output item stack, supports NBT.
+* `"crushedItemsPerPointOfDamage"` (float): How much anvil damage is needed to crush 1 ingredient item. If the damage exceeds this value, a single anvil fall can convert more than 1 ingredient at once
+* `"experience"` (float): How much experience should be spawned per 1 crushed ingredient
+* `"particleEffectIdentifier"` (particle effect identifier): The particle effect that should play
+* `"particleCount"` (int, optional): The amount of particles spawned on crushing
+* `"soundEventIdentifier"` (sound event identifier): The sound event that should play
 
 ## Example
 Crushing 1 blaze rod into 4 blaze powder by crushing it with an anvil
