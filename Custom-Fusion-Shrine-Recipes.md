@@ -3,13 +3,15 @@ The Fusion Shrine requires a structure and an optional liquid to craft a list of
 ![Fusion Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fusion_shrine.png?raw=true)
 
 ## Properties
-* "group" (optional): A string that represents a recipe group. Fusion shrine recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to view this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * "ingredients": A list of ingredients (item or tag). Max of 7 entries
 * "result": Output item stack, supports NBT. If all input stacks have a count > 1 the output count will je adjusted accordingly
 * "time" (int): Time in ticks this recipe takes to craft
 * "experience" (float): How much experience should be spawned per 1 crushed ingredient
 * "fluid" (fluid identifier, optional): The fluid that has to be in the shrine (omitting it means the shrine has to be empty)
-* "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player is able to craft this recipe
 * "world_conditions" (optional): A list of conditions about the world that have to be met for the crafting to progress
 * "start_crafting_effect" (crafting effect, optional): The effect that should play on the last crafting tick
 * "during_crafting_effects" (crafting effect, can be empty): The effect that should play while crafting. If it is a list the effects will be played in order, with each effect playing the same amount of time
