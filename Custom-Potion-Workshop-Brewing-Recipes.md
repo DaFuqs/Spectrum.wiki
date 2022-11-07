@@ -7,7 +7,10 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 ![Potion Workshop Brewing](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/potion_workshop_brewing.png?raw=true)
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Potion Worksop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * `"time"` (int): The brewing time in ticks. Defaults to 200
 * `"effect"`: The Potion effect that is brewed
 * `"ingredient1"` (item): Item that gets used as potion brewing ingredient. For most potions you should use "minecraft:nether_wart"
@@ -19,7 +22,6 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 * `"applicable_to_potions"` (boolean): If Potions can be brewed by this recipe
 * `"applicable_to_tipped_arrows"` (boolean): If tipped arrows can be created by this recipe
 * `"applicable_to_potion_fillables"` (boolean): If Potion Fillables, like Potion Pendants, can be filled by this recipe
-* `"required_advancement"` (advancement identifier): The advancement a player must have to be able to brew his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example
 The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses the same ingredients like brewing in a Brewing Stand and the same base duration of 3.600 ticks. It can be brewed as soon as the potion workshop is unlocked.
