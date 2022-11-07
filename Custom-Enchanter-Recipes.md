@@ -3,12 +3,14 @@ The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, 
 ![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/enchanter.png?raw=true)
 
 ## Properties
-* "group" (optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * "ingredients" (9 ingredients): A list of 9 ingredients (item or tag). The first ingredient will have to be placed on the Enchanter itself, the other 8 on the surrounding Item Bowls clockwise
 * "result" (item stack): Output item stack, supports NBT
 * "time" (int): Time in ticks this recipe takes to craft
 * "required_experience" (int): The amount of experience that needs to be stored and removed from the Knowledge Gem
-* "required_advancement" (optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and the player can now craft this recipe
 * "disable_yield_and_efficiency_upgrades" (boolean, optional): When true, yield and efficiency upgrades do not affect the output of this recipe. Defaults to false
 
 ## Example 1
