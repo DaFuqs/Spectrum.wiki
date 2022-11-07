@@ -22,10 +22,13 @@ If set, the resulting item stack will get set additional NBT: How long the item 
 * `"fermentation_speed_mod"`: A modifier that is used to determine how fast the drink ferments.
 
 The alc % calculation is a logarythmic calculation over time, local downfall and thickness (water content). The `fermentation_speed_mod` is used as a base for this logarythmic calculation. Therefore smaller mods result in high %, while high mods result in low %. These following example values are for plains biomes with a thickness of 1:
-  * A modifier of <=0 or omitting this value will always result in zero alcohol content (great for non drinkers and minors!)
-  * A modifier of 0,2 would result in 20 % for a real-life day, 40 % for a real-life month
-  * A modifier of 1 would result in 5 % for a real-life day, 10 % for a real-life month
-  * A modifier of 4 would result in 2,3 % for a real-life day, 4,5 % for a real-life month
+
+| Beverage Type         | Ferm.Mod | 32  | 72  | 144 | 216 | 288 | 1008 | 2160 |
+|-----------------------|----------|-----|-----|-----|-----|-----|------|------|
+| Non Alcoholic         | 0        | 0%  | 0%  | 0%  | 0%  | 0%  | 0%   | 0%   |
+| Beers/Ciders          | 1,25     | 4%  | 5%  | 6%  | 6%  | 7%  | 8%   | 9%   |
+| Liquor / Creme Liquor | 0,25     | 14% | 18% | 21% | 22% | 24% | 29%  | 33%  |
+| High %                | 0,125    | 26% | 33% | 39% | 43% | 45% | 56%  | 62%  |
 
 * `"effects"` (fermentation effects, optional): If set, consuming the output will grant status effect. (See below)
 
