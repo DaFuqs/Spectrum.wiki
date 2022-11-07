@@ -4,6 +4,9 @@ When using multiple reagents, all of the reagents will be summed up.
 ![Potion Workshop Reagents](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/potion_workshop_reagents.png?raw=true?raw=true)
 
 ## Properties
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
 * `"item"` (item identifier): The item that is getting used as reagent
 * `"modifiers"`: A single modifier object OR ALTERNATIVELY an array with a list of modifier objects (see examples)
 * `"required_advancement"` (advancement identifier): The advancement a player needs to have to get this reagent recipe displayed. Spectrum will automatically show a toast to the player when this advancement has been unlocked
