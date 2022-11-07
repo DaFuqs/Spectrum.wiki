@@ -3,7 +3,10 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 ![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/crystallarieum_growing.png?raw=true)
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum
 * `"growth_stage_states"` (block state list): When a valid ingredient is found on top of the Crystallarieum, the first block state is getting placed. This block state is advanced every time `seconds_per_growth_stage` has elapsed, until the last state is reached
 * `"seconds_per_growth_stage"` (long): How long each block state should take until it get's advanced to the next
@@ -11,7 +14,6 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 * `"ink_per_second"` (long): The amount of Ink to consume every second
 * `"grows_without_catalyst"` (boolean): If true, the player always needs to supply a Catalyst for this recipe to work. Else it is optional
 * `"catalysts"` (list of crystallarieum catalysts): A list of Catalsts that can modify this recipes properties, when supplied
-* `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Crystallarieum Catalysts
 * `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum 
