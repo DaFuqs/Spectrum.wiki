@@ -5,24 +5,28 @@ The Titration Barrel is mainly used to create all kinds of builtin recipes that 
 NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that adds rice and you want to add Sake), please gate the recipe behind the advancement `"spectrum:milestones/confirmed_drinking_age"`. This hidden advancement only unlocks for people that confirmed they are of legal drinking age within the guidebook.
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
-* `"ingredients"` (list of ingredient): The ingredients that have to be put into the Barrel before sealing it with a Colored Plank
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
+* `"ingredients"` (list of up to 5 ingredients): The ingredients that have to be put into the Barrel before sealing it with a Colored Plank
+* "fluid" (fluid identifier): The fluid that has to be in the barrel
 * `"result"` (itemstack + nbt): The output
 * `"min_fermentation_time_hours"` (int): The amount of real-life hours this recipe takes to finish. Counted even if the game is not running.
-* `"tapping_item"` (identifier, optional): An item that is required to get one of the output items of the Barrel, like an empty Bottle
+* `"tapping_item"` (identifier, optional): An item that is required to get one of the outputs of the Barrel, like an empty Bottle
 * `"fermentation_data"` (optional): If present, the `result` will get additional NBT set, depending on various properties of the fermentation process. See Fermentation Data below
-* `"required_advancement"` (advancement identifier, optional): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ### Fermentation Data
 If set, the resulting item stack will get set additional NBT: How long the item was in the Titration Barrel (counted in ingame days) and the Alc % of the 
 
-The % calculation is a logarythmic calculation over time, local downfall and thickness (water content). The `fermentation_speed_mod` is used as a base for this logarythmic calculation. Therefore smaller mods result in high %, while high mods result in low %.
-
 * `"fermentation_speed_mod"`: A modifier that is used to determine how fast the drink ferments.
+
+The alc % calculation is a logarythmic calculation over time, local downfall and thickness (water content). The `fermentation_speed_mod` is used as a base for this logarythmic calculation. Therefore smaller mods result in high %, while high mods result in low %. These following example values are for plains biomes with a thickness of 1:
   * A modifier of <=0 or omitting this value will always result in zero alcohol content (great for non drinkers and minors!)
-  * A modifier of 0,2 would result in 20 % for a real-life day, 40 % for a real-life month (in plains with a thickness of 1)
-  * A modifier of 1 would result in 5 % for a real-life day, 10 % for a real-life month (in plains with a thickness of 1)
-  * A modifier of 4 would result in 2,3 % for a real-life day, 4,5 % for a real-life month (in plains with a thickness of 1)
+  * A modifier of 0,2 would result in 20 % for a real-life day, 40 % for a real-life month
+  * A modifier of 1 would result in 5 % for a real-life day, 10 % for a real-life month
+  * A modifier of 4 would result in 2,3 % for a real-life day, 4,5 % for a real-life month
+
 * `"effects"` (fermentation effects, optional): If set, consuming the output will grant status effect. (See below)
 
 
@@ -71,98 +75,34 @@ A simple recipe that takes 3 different vegetables (equal ones would stack) and a
 ## Example: Brewing Apple Cider
 Brewing Apple Cider, making use of the `fermentation_data` entry.
 
-The `fermentation_speed_mod` of `2.0` makes it very low on alcohol, even when fermented for a long time. It takes at least 12 real-life hours and can grant Speed, Strength, but also Nausea when drunk.
+The `fermentation_speed_mod` of `1.25` makes it very low on alcohol, even when fermented for a long time. It takes at least 12 real-life hours and can grant Speed, Strength, but also Weakness or Nausea when drunk.
 To get one out of the Barrel, the player has to click on it with a Glass Bottle.
 
 ```
 {
   "type": "spectrum:titration_barrel",
-  "group": "infused_beverage",
+  "group": "infused_beverages",
   "ingredients": [
     {
       "item": "minecraft:apple",
-      "count": 4
+      "count": 8
     }
   ],
   "min_fermentation_time_hours": 12,
+  "fluid": "minecraft:water",
   "tapping_item": "minecraft:glass_bottle",
   "fermentation_data": {
-    "fermentation_speed_mod": 2.0,
+    "fermentation_speed_mod": 1.25,
     "effects": [
       {
         "id": "minecraft:speed",
-        "base_duration": 1200,
+        "base_duration": 9600,
         "potency": [
           {
-            "min_alc": 2,
-            "potency": 0
-          },
-          {
-            "min_alc": 3,
-            "potency": 1
-          },
-          {
-            "min_alc": 4,
-            "potency": 2
-          },
-          {
-            "min_alc": 5,
-            "potency": 3
-          },
-          {
-            "min_alc": 6,
-            "potency": 4
-          },
-          {
-            "min_alc": 7,
-            "potency": 5
-          }
-        ]
-      },
-      {
-        "id": "minecraft:strength",
-        "base_duration": 400,
-        "potency": [
-          {
-            "min_alc": 4,
-            "min_thickness": 0.75,
             "potency": 0
           },
           {
             "min_alc": 5,
-            "min_thickness": 0.75,
-            "potency": 1
-          },
-          {
-            "min_alc": 6,
-            "min_thickness": 0.75,
-            "potency": 2
-          },
-          {
-            "min_alc": 7,
-            "min_thickness": 0.75,
-            "potency": 3
-          }
-        ]
-      },
-      {
-        "id": "minecraft:nausea",
-        "base_duration": 1800,
-        "potency": [
-          {
-            "min_alc": 6,
-            "potency": 0
-          },
-          {
-            "min_thickness": 3,
-            "potency": 0
-          },
-          {
-            "min_alc": 7,
-            "potency": 1
-          },
-          {
-            "min_thickness": 4,
             "potency": 1
           },
           {
@@ -170,12 +110,65 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
             "potency": 2
           }
         ]
+      },
+      {
+        "id": "minecraft:strength",
+        "base_duration": 9600,
+        "potency": [
+          {
+            "min_alc": 3,
+            "potency": 0
+          },
+          {
+            "min_alc": 6,
+            "potency": 1
+          }
+        ]
+      },
+      {
+        "id": "minecraft:glowing",
+        "base_duration": 4800,
+        "potency": [
+          {
+            "potency": 0
+          }
+        ]
+      },
+      {
+        "id": "minecraft:weakness",
+        "base_duration": 9600,
+        "potency": [
+          {
+            "min_thickness": 2
+          },
+          {
+            "min_thickness": 3,
+            "potency": 1
+          },
+          {
+            "min_thickness": 4,
+            "potency": 2
+          }
+        ]
+      },
+      {
+        "id": "minecraft:nausea",
+        "base_duration": 600,
+        "potency": [
+          {
+            "min_thickness": 3
+          },
+          {
+            "min_alc": 9
+          }
+        ]
       }
     ]
   },
   "result": {
     "item": "spectrum:infused_beverage",
-    "nbt": "{Variant: \"apple_cider\", Color: 8543530 }"
+    "count": 4,
+    "nbt": "{Variant: \"apple_cider\", Color: 15032656 }"
   },
   "required_advancement": "spectrum:milestones/confirmed_drinking_age"
 }
