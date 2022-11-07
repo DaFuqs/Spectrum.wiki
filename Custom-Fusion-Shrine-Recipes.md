@@ -3,9 +3,9 @@ The Fusion Shrine requires a structure and an optional liquid to craft a list of
 ![Fusion Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fusion_shrine.png?raw=true)
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Pigment Pedestal recipes that have a group set will only trigger a single unlocking popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
 * `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to view this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
 
 * "ingredients": A list of ingredients (item or tag). Max of 7 entries
 * "result": Output item stack, supports NBT. If all input stacks have a count > 1 the output count will je adjusted accordingly
