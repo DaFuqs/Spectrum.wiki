@@ -3,7 +3,10 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 ![Potion Workshop Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/potion_workshop_crafting.png?raw=true)
 
 ## Properties
-* `"group"` (string, optional): A string that represents a recipe group. Potion Workshop Recipes that have a group set will only trigger a single unlocking toast. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized.
+* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
+* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
+* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+
 * `"base_ingredient"` (ingredient): The item identifier used in the filling slot. Usually you want to use "minecraft:bottle" here
 * `"use_up_base_ingredient"` (boolean): If the item in the `"base_item"` slot will get consumed
 * `"required_experience"` (int): The amount of experience drained from the first Experience Provider (like a Knowledge Gem) in the ingredients.
@@ -13,7 +16,6 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 * `"time"` (int): The crafting time in ticks. Defaults to 200
 * `"color"` (int): The color the potion should use. Default: pink (12595288)
 * `"result"` (ItemStack): Output item stack, supports NBT
-* `"required_advancement"` (advancement identifier): The advancement a player must have to be able to craft his recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked
 
 ## Example: Creating Liquid Crystal
 Using Pigments and Sparklestone to create Buckets of Liquid Crystal
