@@ -3,28 +3,32 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 ![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/crystallarieum_growing.png?raw=true)
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+| Entry                    | Type                         | Default | Description                                                                                                                                                                                                                                                             |
+|--------------------------|------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                    | string                       | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret                   | boolean                      | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| required_advancement     | advancement_identifier       | empty   | The advancement a player needs to have to be able to see this recipe.   Spectrum will automatically show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                       |
+| ingredient               | ingredient                   |         | The ingredient   that gets converted into Ink                                                                                                                                                                                                                           |
+| growth_stage_states      | block state list             |         | When a valid ingredient is found on top of the Crystallarieum, the first   block state is getting placed. This block state is advanced every time   `seconds_per_growth_stage` has elapsed, until the last state is reached                                             |
+| seconds_per_growth_stage | long                         |         | How long each block state should take until it get's advanced   to the next                                                                                                                                                                                             |
+| ink_color                | string                       |         | The Ink Color needed to grow this recipe                                                                                                                                                                                                                                |
+| ink_per_second           | long                         |         | The amount of Ink to consume every second                                                                                                                                                                                                                               |
+| grows_without_catalyst   |                              |         | If true, the player always needs to supply a Catalyst for this recipe to   work. Else it is optional                                                                                                                                                                    |
+| catalysts                | crystallarieum catalyst list |         | A list of Catalsts that can modify this recipes properties, when supplied                                                                                                                                                                                               |
 
-* `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum
-* `"growth_stage_states"` (block state list): When a valid ingredient is found on top of the Crystallarieum, the first block state is getting placed. This block state is advanced every time `seconds_per_growth_stage` has elapsed, until the last state is reached
-* `"seconds_per_growth_stage"` (long): How long each block state should take until it get's advanced to the next
-* `"ink_color"` (color string): The Ink Color needed to grow this recipe
-* `"ink_per_second"` (long): The amount of Ink to consume every second
-* `"grows_without_catalyst"` (boolean): If true, the player always needs to supply a Catalyst for this recipe to work. Else it is optional
-* `"catalysts"` (list of crystallarieum catalysts): A list of Catalsts that can modify this recipes properties, when supplied
+### Crystallarieum Catalysts
+| Entry                     | Type       | Default | Description                                                                                 |
+|---------------------------|------------|---------|---------------------------------------------------------------------------------------------|
+| ingredient                | ingredient |         | The ingredient that is used as catalyst                                                     |
+| growth_acceleration_mod   | float      | 1.0     | How much faster/slower the growing should be compared to using no   catalyst (default: 1.0) |
+| ink_consumption_mod       | float      | 1.0     | How much Ink the growing should use compared to using no catalyst   (default: 1.0)          |
+| consume_chance_per_second | float      | 1.0     | The chance for the catalyst to get used up (0.0: never; 1.0: 100 % every   second)          |
 
-## Crystallarieum Catalysts
-* `"ingredient"` (ingredient): The ingredient that has to be thrown on top of the Crystallarieum 
-* `"growth_acceleration_mod"` (float): How much faster/slower the growing should be compared to using no catalyst (default: 1.0)
-* `"ink_consumption_mod"` (float):  How much Ink the growing should use compared to using no catalyst (default: 1.0)
-* `"consume_chance_per_second"` (float): The chance for the catalyst to get used up (0.0: never; 1.0: 100 % every second)
 
-## Example: Growing Iron Clustes/Native Iron from Raw Iron
-To grow Iron with the Crystallarieum, the player has to either throw raw iron on top (the crystallarieum decrements that item stack by 1 and plants a Small Iron Bud on top of it), or place any block state listed in the `growth_stage_states`. The Crystallarieum will slowly grow through all possible stages until the last one is reached.
+## Example: Growing Iron Clusters/Native Iron from Raw Iron
+To grow Iron in the Crystallarieum, the player has to either throw raw iron on top (the crystallarieum decrements that item stack by 1 and plants a Small Iron Bud on top of it), or place any block state listed in the recipes `growth_stage_states`. The Crystallarieum will slowly grow through all possible stages until the last one is reached.
 
-The player can optionally supply Quitoxic Powder to make this growth process 3x as fast (`growth_acceleration_mod`) and since `ink_consumption_mod` is `0.5` secondly used Ink will even be more efficient (grows 3x as fast & only consumes 1/2 the amount of ink => x6 more Ink efficient).
+The player can optionally supply Quitoxic Powder to make this growth process 3x as fast (`growth_acceleration_mod`) and since `ink_consumption_mod` is `0.5` it will only use half the usual amount of Ink (grows 3x as fast & only consumes 1/2 the amount of ink => x6 more Ink efficient).
 
 ```
 {
