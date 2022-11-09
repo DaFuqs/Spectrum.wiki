@@ -26,6 +26,7 @@
 + [Custom Potion Workshop Crafting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Crafting-Recipes)
 + [Custom Potion Workshop Reagents](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Reagents)
 + [Custom Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Spirit-Instiller-Recipes)
++ [Custom Crystal Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crystal-Dipping-Recipes)
 + [Custom Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Midnight-Dipping-Recipes)
 + [Custom Ink Converting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Ink-Converting-Recipes)
 + [Custom Crystallarieum Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crystallarieum-Recipes)
