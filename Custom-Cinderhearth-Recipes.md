@@ -3,14 +3,15 @@ The Cinderhearth is in it's core an advanced Blast Furnace and Furnace, powered 
 ![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/cinderhearth.png?raw=true)
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
-
-* `"ingredient"` (ingredient): The ingredient that get's smelted
-* `"time"` (ingredient): The time it takes for a single smelting process
-* `"experience"` (float): How much experience should be granted for a single smelted item
-* `"results"` (list of items + counts + nbts + chance): Output item stacks. Supports NBT. Chance is a float between 0-1. More than 3 entries will look weird in REI & the Guidebook
+| Entry                | Type                                     | Default | Description                                                                                                                                                                                                                                                             |
+|----------------------|------------------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                | string                                   | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret               | boolean                                  | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| required_advancement | advancement_identifier                   | empty   | The advancement a player needs to have to be able to see this recipe.   Spectrum will automatically show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                       |
+| ingredient           | ingredient                               |         | The ingredient that get's smelted                                                                                                                                                                                                                                       |
+| time                 | integer                                  |         | The time it takes for a single smelting process                                                                                                                                                                                                                         |
+| experience           | float                                    |         | How much experience should be granted for a single smelted   item                                                                                                                                                                                                       |
+| results              | list of items + counts + nbts +   chance |         | Output item stacks. Supports NBT. Chance is a float between 0-1. >3 entries will work, but look weird in REI & the Guidebook                                                                                                                                 |
 
 ## Ink Effects
 The Cinderhearth needs Orange Ink to function. Other types of Ink modify the way it works:
