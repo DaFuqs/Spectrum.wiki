@@ -4,36 +4,39 @@ When using multiple reagents, all of the reagents will be summed up.
 ![Potion Workshop Reagents](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/potion_workshop_reagents.png?raw=true?raw=true)
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
-
-* `"item"` (item identifier): The item that is getting used as reagent
-* `"modifiers"`: A single modifier object OR ALTERNATIVELY an array with a list of modifier objects (see examples)
+| Entry                          | Type                   | Default         | Description                                                                                                                                                                                                                                                             |
+|--------------------------------|------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                          | string                 | empty           | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret                         | boolean                | false           | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| required_advancement           | advancement_identifier | empty           | The advancement a player needs to have to be able to craft this recipe.   Spectrum will automatically show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                     |
+| item                           | item_identifier        |                 | The item that is getting used as reagent                                                                                                                                                                                                                                |
+| modifiers                      | modifier / modifier list |                 | See below                                                                                                                                                                                                                                                               |
 
 ## Available Modifiers
 You can define as many of them in a single reagent recipe as you want. For not-whole numbers (like additional potency of 0.5) a dice will be rolled.
 Values can be negative, so you can use negative entries to balance powerful ones.
 
-* `"flat_duration_bonus_ticks"` (int): Fixed amount of ticks that gets added to duration
-* `"flat_potency_bonus"` (float): Fixed increase in potency
-* `"multiplicative_duration_modifier"` (float): Multiplies the potions duration with this
-* `"multiplicative_potency_modifier"` (float): Multiplies the potions potency with this
-* `"flat_potency_bonus_positive_effects"` (float): Fixed increase in potency, positive effects only
-* `"flat_potency_bonus_negative_effects"` (float): Fixed increase in potency, nevative effects only
-* `"additional_random_positive_effect_count"` (float): Count of additional positive effects, that will be rolled at random
-* `"additional_random_negative_effect_count"` (float): Count of additional negative effects, that will be rolled at random
-* `"chance_to_add_last_effect"` (float): Chance in percent to add the main effect of the last brewed potion
-* `"last_effect_potency_modifier"` (float): If an effect was selected using `chance_to_add_last_effect`, multiply that's potency with this
-* `"flat_yield_bonus"` (float): Increases or decreases the amount of potions brewed (default: 3 potions)
-* `"make_splashing"` (boolean): Creates splash potions
-* `"make_lingering"` (boolean): Creates lingering potions, if `make_splashing`` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows
-* `"no_particles"` (boolean): Makes the potions effects not spawn particles while active
-* `"unidentifiable"` (boolean): Colors the potion completely black and hides it's effect tooltip
-* `"make_effects_positive"` (boolean): Converts all negative effects that have a positive counterpart to the beneficial variant
-* `"potent_decreasing_effect"` (boolean): Makes the potions effects much more powerful at the start, but decreasing in potency over time
-* `"negate_decreasing_duration"` (boolean): Removes the duration penalty of splashing and lingering potions
-* `"fast_drinkable"` (boolean): Makes the potion drinkable much faster
+| Entry                                   | Type    | Description                                                                                                                                    |
+|-----------------------------------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| flat_duration_bonus_ticks               | int     | Fixed amount of ticks that gets added to duration                                                                                              |
+| flat_potency_bonus                      | float   | Fixed increase in potency                                                                                                                      |
+| multiplicative_duration_modifier        | float   | Multiplies the potions duration with this                                                                                                      |
+| multiplicative_potency_modifier         | float   | Multiplies the potions potency with this                                                                                                       |
+| flat_potency_bonus_positive_effects     | float   | Fixed increase in potency, positive effects only                                                                                               |
+| flat_potency_bonus_negative_effects     | float   | Fixed increase in potency, nevative effects only                                                                                               |
+| additional_random_positive_effect_count | float   | Count of additional positive effects, that will be rolled at random                                                                            |
+| additional_random_negative_effect_count | float   | Count of additional negative effects, that will be rolled at random                                                                            |
+| chance_to_add_last_effect               | float   | Chance in percent to add the main effect of the last brewed potion                                                                             |
+| last_effect_potency_modifier            | float   | If an effect was selected using `chance_to_add_last_effect`, multiply that's potency with this                                                 |
+| flat_yield_bonus                        | float   | Increases or decreases the amount of potions brewed (default: 3 potions)                                                                       |
+| make_splashing                          | boolean | Creates splash potions                                                                                                                         |
+| make_lingering                          | boolean | Creates lingering potions, if `make_splashing`` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows |
+| no_particles                            | boolean | Makes the potions effects not spawn particles while active                                                                                     |
+| unidentifiable                          | boolean | Colors the potion completely black and hides it's effect tooltip                                                                               |
+| make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
+| potent_decreasing_effect                | boolean | Makes the potions effects much more powerful at the start, but decreasing in potency over time                                                 |
+| negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
+| fast_drinkable                          | boolean | Makes the potion drinkable much faster                                                                                                         |
 
 ## REI Support
 Each recipe will be visible via REI, if installed.
