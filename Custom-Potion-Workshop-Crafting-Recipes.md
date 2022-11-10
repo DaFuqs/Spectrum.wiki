@@ -3,19 +3,21 @@ The Potion Workshop can not only be used to [brew Potions](https://github.com/Da
 ![Potion Workshop Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/potion_workshop_crafting.png?raw=true)
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+| Entry                          | Type                   | Default         | Description                                                                                                                                                                                                                                                             |
+|--------------------------------|------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                          | string                 | empty           | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret                         | boolean                | false           | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| required_advancement           | advancement_identifier | empty           | The advancement a player needs to have to be able to craft this recipe.   Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier                                                                   |
+| ingredient1                    | ingredient             |                 | Brewing ingredient. For most potions you should use   "minecraft:nether_wart"                                                                                                                                                                                           |
+| ingredient2                    | ingredient             |                 | Brewing ingredient                                                                                                                                                                                                                                                      |
+| ingredient3                    | ingredient             |                 | Brewing Ingredient. If it is a Potion with negative efect you should use   "minecraft:fermented_spider_eye"                                                                                                                                                             |
+| base_ingredient                | ingredient             |                 | The item identifier used in the filling slot. Usually you want to use   "minecraft:bottle" here                                                                                                                                                                         |
+| use_up_base_ingredient         | boolean                | true            | If the item in the `"base_item"` slot will get consumed                                                                                                                                                                                                                 |
+| required_experience            | int                    | 0               | The amount of experience drained from the first Experience Provider (like   a Knowledge Gem) in the ingredients.                                                                                                                                                        |
+| time                           | int                    | 200             | The crafting time in ticks                                                                                                                                                                                                                                              |
+| color                          | int                    | 12595288 (pink) | The color the potion should use                                                                                                                                                                                                                                         |
+| result                         | item_stack             |                 | Output item stack, supports NBT                                                                                                                                                                                                                                         |
 
-* `"base_ingredient"` (ingredient): The item identifier used in the filling slot. Usually you want to use "minecraft:bottle" here
-* `"use_up_base_ingredient"` (boolean): If the item in the `"base_item"` slot will get consumed
-* `"required_experience"` (int): The amount of experience drained from the first Experience Provider (like a Knowledge Gem) in the ingredients.
-* `"ingredient1"` (ingredient): First input ingredient
-* `"ingredient2"` (ingredient): Second input ingredient
-* `"ingredient3"` (ingredient): Third input ingredient
-* `"time"` (int): The crafting time in ticks. Defaults to 200
-* `"color"` (int): The color the potion should use. Default: pink (12595288)
-* `"result"` (ItemStack): Output item stack, supports NBT
 
 ## Example: Creating Liquid Crystal
 Using Pigments and Sparklestone to create Buckets of Liquid Crystal
