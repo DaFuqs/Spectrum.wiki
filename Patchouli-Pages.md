@@ -75,7 +75,7 @@ The book page:
       "button_text": "I am cute",
       "button_text_confirmed": "Confirmed ✔",
       "confirmation": "confirm_being_cute",
-      "text": "Press the button below to confirm you are cure."
+      "text": "Press the button below to confirm you are cute."
 ```
 
 The accompaning advancement `spectrum:milestones/confirmed_being_cute`:
