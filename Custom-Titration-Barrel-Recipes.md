@@ -35,8 +35,6 @@ The alc % calculation is a logarythmic calculation over time, local downfall and
 | Liquor / Creme Liquor | 0,25     | 14% | 18% | 21% | 22% | 24% | 29%  | 33%  |
 | High %                | 0,125    | 26% | 33% | 39% | 43% | 45% | 56%  | 62%  |
 
-* `"effects"` (fermentation effects, optional): If set, consuming the output will grant status effect. (See below)
-
 
 ### Fermentation Effects
 If set, the resulting item stack will grant Status Effects when consumed, similar to a Potion (if the item *can* be consumed, that is).
