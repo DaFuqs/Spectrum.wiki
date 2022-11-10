@@ -12,16 +12,21 @@ _You are able to specify enchantment upgrades over the usual max level (and very
 _Upgrading to those levels will be not possible until the player unlocked the advancement "spectrum:milestones/unlock_overenchanting_with_enchanter" though. If you do not like overenchanting at all or want to make it accessible right when unlocking the Enchanter instead, feel free to modify this advancement with a data pack._
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+| Entry                | Type                   | Default | Description                                                                                                                                                                                                                                                             |
+|----------------------|------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                | string                 | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret               | boolean                | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| required_advancement | advancement_identifier | empty   | The advancement a player needs to have to be able to see this   recipe.   Spectrum will automatically   show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                   |
+| enchantment          | enchantment_identifier |         | The enchantment to upgrade                                                                                                                                                                                                                                              |
+| levels               | level_entry list       |         | An array specifying the requirements for upgrading the enchantment,   starting with level 1=> level 2. Properties                                                                                                                                                       |
 
-* `"enchantment"`: The enchantment identifier for this upgrade path
-* `"levels"`: An object array specifying the requirements for upgrading the enchantment, starting with level 1=> level 2. Properties
-  * `"experience"`: The experience consumed from the Knowledge Gem for this upgrade step
-  * `"item"`: The item identifier required in the Item Bowls (no tags allowed)
-  * `"item_count"`: The item count required in the Item Bowls
-* `"experience"`: How much experience should be spawned per Enchantment Upgrade
+Enchantment Level Entry
+
+| Entry      | Type            | Description                                                          |
+|------------|-----------------|----------------------------------------------------------------------|
+| item       | item_identifier | The item identifier required in the Item Bowls (no tags allowed)     |
+| item_count | int             | The total item count required in the Item Bowls                      |
+| experience | int             | The experience consumed from the Knowledge Gem for this upgrade step |
 
 ## Example
 Upgrade path for Enchanted Books with the "Treasure Hunter" enchantment. Note that there are just two level specifications, but those are for level 1=>2 and level 2=>3 respectively.
