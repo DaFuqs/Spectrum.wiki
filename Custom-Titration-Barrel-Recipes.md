@@ -5,21 +5,26 @@ The Titration Barrel is mainly used to create all kinds of builtin recipes that 
 NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that adds rice and you want to add Sake), please gate the recipe behind the advancement `"spectrum:milestones/confirmed_drinking_age"`. This hidden advancement only unlocks for people that confirmed they are of legal drinking age within the guidebook.
 
 ## Properties
-* `"group"` (string, default empty): A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<<your_group_string>>" so the toast popup is properly localized
-* `"secret"` (boolean, default false): If true, the recipe will never be listed in recipe listing mods, like REI
-* `"required_advancement"` (advancement identifier, default empty): The advancement a player needs to have to be able to craft this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier
+| Entry                       | Type                     | Default | Description                                                                                                                                                                                                                                                             |
+|-----------------------------|--------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| group                       | string                   | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
+| secret                      | boolean                  | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
+| ingredients                 | list of <= 5 ingredients |         | The ingredients that have to be put into the Barrel before sealing it   with a Colored Plank                                                                                                                                                                            |
+| fluid                       | fluid predicate          |         | The fluid that has to be in the barrel                                                                                                                                                                                                                                  |
+| min_fermentation_time_hours | integer                  | 24      | The amount of real-life hours this recipe takes to finish. Counted even   if the game is not running.                                                                                                                                                                   |
+| tapping_item                | float                    | empty   | An item that is required to get one of the outputs of the   Barrel, like an empty Bottle                                                                                                                                                                                |
+| fermentation_data           | fermentation_data        | empty   | If present, the `result` will get additional NBT set, depending on   various properties of the fermentation process. See Fermentation Data below                                                                                                                        |
+| result                      | item_stack               |         | Output   item stack, supports NBT                                                                                                                                                                                                                                       |
 
-* `"ingredients"` (list of up to 5 ingredients): The ingredients that have to be put into the Barrel before sealing it with a Colored Plank
-* "fluid" (fluid identifier): The fluid that has to be in the barrel
-* `"result"` (itemstack + nbt): The output
-* `"min_fermentation_time_hours"` (int): The amount of real-life hours this recipe takes to finish. Counted even if the game is not running.
-* `"tapping_item"` (identifier, optional): An item that is required to get one of the outputs of the Barrel, like an empty Bottle
-* `"fermentation_data"` (optional): If present, the `result` will get additional NBT set, depending on various properties of the fermentation process. See Fermentation Data below
 
 ### Fermentation Data
 If set, the resulting item stack will get set additional NBT: How long the item was in the Titration Barrel (counted in ingame days) and the Alc % of the 
 
-* `"fermentation_speed_mod"`: A modifier that is used to determine how fast the drink ferments.
+| Entry                           | Type                     | Default | Description                                                                                                                                                                                                                         |
+|---------------------------------|--------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| fermentation_speed_mod          | float                    | 1.0     | The ingredient that is used as catalyst                                                                                                                                                                                             |
+| angels_share_percent_per_mc_day | float                    | 0.1     | How much % of the content dissipates each minecraft day in %. The default   of 0.1 makes the barrel "empty" after 1000 ingame days.Special   case: Even if the dissipation reaches 100%, there always is at least 1 bottle   to tap |
+| effects                         | status_effect_entry list | empty   | Which status effects should the item grant when consumed. See below                                                                                                                                                                 |
 
 The alc % calculation is a logarythmic calculation over time, local downfall and thickness (water content). The `fermentation_speed_mod` is used as a base for this logarythmic calculation. Therefore smaller mods result in high %, while high mods result in low %. These following example values are for plains biomes with a thickness of 1:
 
@@ -36,16 +41,21 @@ The alc % calculation is a logarythmic calculation over time, local downfall and
 ### Fermentation Effects
 If set, the resulting item stack will grant Status Effects when consumed, similar to a Potion (if the item *can* be consumed, that is).
 
-* `"id"` (ingredient): The ID of the status effect
-* `"base_duration"`: The duration in ticks of the status effect. Get's shorter the thicker the brew (less water in contrast to item count)
-* `"potency"`: The potency of the effect (potency 0 ^= level 1 effect). Either a single number, or a Potency Entry (see below)
+| Entry         | Type                     | Default | Description                                                                                                             |
+|---------------|--------------------------|---------|-------------------------------------------------------------------------------------------------------------------------|
+| id            | status_effect_identifier |         | The ID of the status effect                                                                                             |
+| base_duration | float                    |         | The duration in ticks of the status effect. Get's shorter the thicker the   brew (less water in contrast to item count) |
+| potency       | potency_entry list       |         | The potency of the effect (potency 0 ^= level 1 effect). Either a single   number, or a Potency Entry (see below)       |    |
 
 ### Potency Entries
 Effect potency can vary based on alc % and thickness. If given a list, the last valid entry in the list will be the final one.
 
-* `"min_alc"` (int, default 0): The min Alc % to use this entry
-* `"min_thickness"` (int, default 0): The min thickness required to use this entry
-* `"potency"` (int, default 0): The potency to use for the effect
+| Entry         | Type | Default | Description                                                                                                             |
+|---------------|------|---------|-------------------------------------------------------------------------------------------------------------------------|
+| min_alc       | int  | 0       | The ID of the status effect                                                                                             |
+| min_thickness | int  | 0       | The duration in ticks of the status effect. Get's shorter the thicker the   brew (less water in contrast to item count) |
+| potency       | int  | 0       | The potency of the effect (potency 0 ^= level 1 effect). Either a single   number, or a Potency Entry (see below)       |
+
 
 ## Example: Kimchi
 A simple recipe that takes 3 different vegetables (equal ones would stack) and a time of 4 real-life hours to get 8 Kimchi. 
