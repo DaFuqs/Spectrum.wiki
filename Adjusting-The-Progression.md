@@ -69,7 +69,7 @@ One of Spectrums more interesting progression methods is the Revelation system. 
 
 Those locks are exposed in the form of advancements. Those advancements are found in the directory "milestones" and will start with the "reveal_".
 
-## Example "reveal_sparklestone"
+## Example "reveal_shimmerstone"
 
 ```
 {
