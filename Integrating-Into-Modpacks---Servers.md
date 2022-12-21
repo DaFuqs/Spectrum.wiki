@@ -22,5 +22,5 @@ Before adjusting recipes to better fit the pack please read the chapter [Adjusti
 # Frequent Problems
 - If you find that Spectrums Guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. (`java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null`). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing I can do about it.
   * Previous Offenders: Besmirchment
-- Check if the biome composition allows for spawning of all of Sprectrum's ores and plants. Especially tricky is the generation of Quitoxix Reeds, for example. They require shallow water in swamps with clay, like vanilla has. Does any one of the mods in the pack makr the genrratiom of these plants hard or impossible? Try bumping up generation chances in the Spectrum config
+- Check if the biome composition allows for spawning of all of Sprectrum's ores and plants. Especially tricky is the generation of Quitoxix Reeds, for example. They require shallow water in swamps with clay, like vanilla has. Does any one of the mods in the pack make the generation of these plants hard or impossible? Try bumping up generation chances in the Spectrum config
   * Previous Offenders: Terralith
