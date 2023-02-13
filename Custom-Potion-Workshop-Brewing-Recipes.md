@@ -23,25 +23,29 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 | applicable_to_potions          | boolean                  | true    | If Potions can be brewed by this recipe                                                                                                                                                                                                                                                                             |
 | applicable_to_tipped_arrows    | boolean                  | true    | If tipped arrows can be created by this recipe                                                                                                                                                                                                                                                                      |
 | applicable_to_potion_fillables | boolean                  | true    | If Potion Fillables, like Potion Pendants, can be filled by this recipe                                                                                                                                                                                                                                             |
+| ink_color                      | string                   | true    | The color of Ink items infused with this effect should consume (see [Color Symbolism](https://github.com/DaFuqs/Spectrum/wiki/Color-Symbolism))                                                                                                                                                                                                                                                                      |
+| ink_cost                       | int                      | true    | The amount of Ink items infused with this effect should consume (varies per item; should be 1 (glowing), 2, 4, 8 (resistance), or 16 (wither) depending on the effects strength                                                                                                                                                                                                                                            |
 
 ## Example
-The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses the same ingredients like brewing in a Brewing Stand and the same base duration of 3.600 ticks. It can be brewed as soon as the potion workshop is unlocked.
+The builtin recipe for Spectrums way of brewing Fire Resistance Potions. It uses the same ingredients like brewing in a Brewing Stand and the same base duration of 3.600 ticks. It can be brewed as soon as the potion workshop is unlocked (`required_advancement` not set).
 
 ```
 {
   "type": "spectrum:potion_workshop_brewing",
+  "group": "vanilla_potions",
   "ingredient1": {
     "item": "minecraft:nether_wart"
   },
   "ingredient2": {
-    "item": "minecraft:amethyst_shard"
+    "item": "minecraft:magma_cream"
   },
-  "effect": "minecraft:haste",
+  "effect": "minecraft:fire_resistance",
   "base_duration_ticks": 3600,
-  "potency_modifier": 1.0,
+  "potency_modifier": 0.0,
   "applicable_to_potions": true,
   "applicable_to_tipped_arrows": true,
   "applicable_to_potion_fillables": true,
-  "required_advancement": "spectrum:progression/unlock_potion_workshop"
+  "ink_color": "orange",
+  "ink_cost": 4
 }
 ```
