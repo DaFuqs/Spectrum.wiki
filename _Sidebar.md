@@ -34,6 +34,7 @@
 + [Custom Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes)
 
 <u><b>More Customisation</b></u>
++ [Customizing Nature's Staff Conversions](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Natures-Staff-Conversions)
 + [Customizing Entity Fishing](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Entity-Fishing)
 + [Customizing Resonance Drops](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Resonance-Drops)
 
