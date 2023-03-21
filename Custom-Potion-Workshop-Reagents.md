@@ -20,14 +20,17 @@ Values can be negative, so you can use negative entries to balance powerful ones
 |-----------------------------------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | flat_duration_bonus_ticks               | int     | Fixed amount of ticks that gets added to duration                                                                                              |
 | flat_potency_bonus                      | float   | Fixed increase in potency                                                                                                                      |
-| multiplicative_duration_modifier        | float   | Multiplies the potions duration with this                                                                                                      |
-| multiplicative_potency_modifier         | float   | Multiplies the potions potency with this                                                                                                       |
+| duration_multiplier                     | float   | Multiplies the potions duration with this                                                                                                      |
+| potency_multiplier                      | float   | Multiplies the potions potency with this                                                                                                       |
 | flat_potency_bonus_positive_effects     | float   | Fixed increase in potency, positive effects only                                                                                               |
-| flat_potency_bonus_negative_effects     | float   | Fixed increase in potency, nevative effects only                                                                                               |
+| flat_potency_bonus_negative_effects     | float   | Fixed increase in potency, negative effects only                                                                                               |
+| flat_duration_bonus_positive_effects    | float   | Fixed increase in duration, positive effects only                                                                                               |
+| flat_duration_bonus_negative_effects    | float   | Fixed increase in diration, negative effects only                                                                                               |
 | additional_random_positive_effect_count | float   | Count of additional positive effects, that will be rolled at random                                                                            |
 | additional_random_negative_effect_count | float   | Count of additional negative effects, that will be rolled at random                                                                            |
 | chance_to_add_last_effect               | float   | Chance in percent to add the main effect of the last brewed potion                                                                             |
 | last_effect_potency_modifier            | float   | If an effect was selected using `chance_to_add_last_effect`, multiply that's potency with this                                                 |
+| last_effect_duration_modifier           | int     | If an effect was selected using `chance_to_add_last_effect`, multiply that's duration with this                                                 |
 | flat_yield_bonus                        | float   | Increases or decreases the amount of potions brewed (default: 3 potions)                                                                       |
 | additional_drink_duration_ticks         | int     | Additional time in ticks the potion takes to drink. Can be negative to make drinking faster                                                                       |
 | make_splashing                          | boolean | Creates splash potions                                                                                                                         |
@@ -37,10 +40,11 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
 | potent_decreasing_effect                | boolean | Makes the potions effects much more powerful at the start, but decreasing in potency over time                                                 |
 | negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
+| additional_drink_duration_ticks         | int     | Makes the potion's drink animation take longer. Negative values decrease drinking time, making the potion consumed faster (down to a cap of 8 ticks)                                                                                                         |
 | random_color                            | boolean | Gives the potion a random color. Supersedes black color of `unidentifiable`                                                                                                         |
 
-## REI Support
-Each recipe will be visible via REI, if installed.
+## Recipe viewer Support
+Each recipe will be visible via Recipe Viewers (REI, EMI), if installed.
 Each reagent will display a description text in the format `"spectrum.rei.potion_workshop_reacting.<<minecraft / mod_id>>.<<item_id>>"` that you should add to your language file. Feel free to keep this description a bit vague and not list exact numbers.
 
 ## Example: Replicating the Splash Potion mechanic
@@ -82,3 +86,28 @@ You can also define a list of modifiers. When a potion is brewed, one of those w
   "required_advancement": "spectrum:collect_four_leaf_clover"
 }
 ```
+
+## Available Modifiers (Spectrum 1.6.x and lower)
+
+| Entry                                   | Type    | Description                                                                                                                                    |
+|-----------------------------------------|---------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| flat_duration_bonus_ticks               | int     | Fixed amount of ticks that gets added to duration                                                                                              |
+| flat_potency_bonus                      | float   | Fixed increase in potency                                                                                                                      |
+| multiplicative_duration_modifier        | float   | Multiplies the potions duration with this                                                                                                      |
+| multiplicative_potency_modifier         | float   | Multiplies the potions potency with this                                                                                                       |
+| flat_potency_bonus_positive_effects     | float   | Fixed increase in potency, positive effects only                                                                                               |
+| flat_potency_bonus_negative_effects     | float   | Fixed increase in potency, negative effects only                                                                                               |
+| additional_random_positive_effect_count | float   | Count of additional positive effects, that will be rolled at random                                                                            |
+| additional_random_negative_effect_count | float   | Count of additional negative effects, that will be rolled at random                                                                            |
+| chance_to_add_last_effect               | float   | Chance in percent to add the main effect of the last brewed potion                                                                             |
+| last_effect_potency_modifier            | float   | If an effect was selected using `chance_to_add_last_effect`, multiply that's potency with this                                                 |
+| flat_yield_bonus                        | float   | Increases or decreases the amount of potions brewed (default: 3 potions)                                                                       |
+| additional_drink_duration_ticks         | int     | Additional time in ticks the potion takes to drink. Can be negative to make drinking faster                                                                       |
+| make_splashing                          | boolean | Creates splash potions                                                                                                                         |
+| make_lingering                          | boolean | Creates lingering potions, if `make_splashing` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows |
+| no_particles                            | boolean | Makes the potions effects not spawn particles while active                                                                                     |
+| unidentifiable                          | boolean | Colors the potion completely black and hides it's effect tooltip                                                                               |
+| make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
+| potent_decreasing_effect                | boolean | Makes the potions effects much more powerful at the start, but decreasing in potency over time                                                 |
+| negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
+| random_color                            | boolean | Gives the potion a random color. Supersedes black color of `unidentifiable`                                                                                                         |
