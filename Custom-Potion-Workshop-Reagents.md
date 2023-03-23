@@ -32,7 +32,6 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | last_effect_potency_modifier            | float   | If an effect was selected using `chance_to_add_last_effect`, multiply that's potency with this                                                 |
 | last_effect_duration_modifier           | int     | If an effect was selected using `chance_to_add_last_effect`, multiply that's duration with this                                                 |
 | flat_yield_bonus                        | float   | Increases or decreases the amount of potions brewed (default: 3 potions)                                                                       |
-| additional_drink_duration_ticks         | int     | Additional time in ticks the potion takes to drink. Can be negative to make drinking faster                                                                       |
 | make_splashing                          | boolean | Creates splash potions                                                                                                                         |
 | make_lingering                          | boolean | Creates lingering potions, if `make_splashing` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows |
 | no_particles                            | boolean | Makes the potions effects not spawn particles while active                                                                                     |
@@ -40,7 +39,7 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
 | potent_decreasing_effect                | boolean | Makes the potions effects much more powerful at the start, but decreasing in potency over time                                                 |
 | negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
-| additional_drink_duration_ticks         | int     | Makes the potion's drink animation take longer. Negative values decrease drinking time, making the potion consumed faster (down to a cap of 8 ticks)                                                                                                         |
+| additional_drink_duration_ticks         | int     | Makes the potion's drink animation take longer. Negative values decrease drinking time, making it be consumed faster (down to a cap of 8 ticks)                                                                                                         |
 | random_color                            | boolean | Gives the potion a random color. Supersedes black color of `unidentifiable`                                                                                                         |
 
 ## Recipe viewer Support
