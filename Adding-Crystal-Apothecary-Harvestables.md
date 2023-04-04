@@ -23,7 +23,7 @@ Allowing the Crystal Apothecary to harvest any block when placed (without compen
 * `harvested_block` (Block ID): The id of a block that should be automatically be broken & it's drops collected
 * `budding_block` (Block ID): 
 * `valid_neighbor_blocks` (List of Block IDs): 
-* `ticks_for_compensation_loot_per_valid_neighbor_block` (int): (adjusted to match increase / decrease via randomTickTimes != 3)
+* `ticks_for_compensation_loot_per_valid_neighbor_block` (int): Vanilla Amethyst roughly grows a finished Cluster every ~10.000 ticks (adjusted to match increase / decrease via randomTickTimes != 3)
 * `compensated_loot` (Item ID + count): 
 
 ## Example: Allowing the Crystal Apothecary to harvest Topaz
