@@ -23,26 +23,28 @@ Allowing the Crystal Apothecary to harvest any block when placed (without compen
 * `harvested_block` (Block ID): The id of a block that should be automatically be broken & it's drops collected
 * `budding_block` (Block ID): 
 * `valid_neighbor_blocks` (List of Block IDs): 
-* `ticks_for_compensation_loot_per_valid_neighbor_block` (int): 
+* `ticks_for_compensation_loot_per_valid_neighbor_block` (int): (adjusted to match increase / decrease via randomTickTimes != 3)
 * `compensated_loot` (Item ID + count): 
 
 ## Example: Allowing the Crystal Apothecary to harvest Topaz
 ```json
 {
-  "harvested_block": "spectrum:topaz_cluster",
-  "budding_block": "spectrum:budding_topaz",
-  "valid_neighbor_blocks": [
-    "spectrum:small_topaz_bud",
-    "spectrum:medium_topaz_bud",
-    "spectrum:large_topaz_bud",
-    "minecraft:air",
-    "minecraft:cave_air",
-    "minecraft:water"
-  ],
-  "ticks_for_compensation_loot_per_valid_neighbor_block": 10000,
-  "compensated_loot": {
-    "item": "spectrum:topaz_shard",
-    "count": 2
+  "harvested_block": "minecraft:amethyst_cluster",
+  "simulated_block_growth": {
+    "budding_block": "minecraft:budding_amethyst",
+    "valid_neighbor_blocks": [
+      "minecraft:small_amethyst_bud",
+      "minecraft:medium_amethyst_bud",
+      "minecraft:large_amethyst_bud",
+      "minecraft:air",
+      "minecraft:cave_air",
+      "minecraft:water"
+    ],
+    "ticks_for_compensation_loot_per_valid_neighbor": 10000,
+    "compensated_loot": {
+      "item": "minecraft:amethyst_shard",
+      "count": 2
+    }
   }
 }
-
+```
