@@ -16,8 +16,8 @@ For Vanillas Amethyst:
 * Vanilla's and Spectrum's Buds all have 4 growth stages to get fully grown
 
 This results in
-* `(<randomTickSpeed> / 16*16*16) * empty_blocks_next_to_budding_blocks * grow_chance * (1 / growth_stage_count)` average grown clusters per tick.
-* => ~10.000 ticks per budding block
+* `(random_tick_speed / (16*16*16)) * empty_blocks_next_to_budding_blocks * grow_chance * (1 / growth_stage_count)` average grown clusters per tick.
+* => ~5.000 ticks per budding block, with all faces exposed
 
 ## Example: Allowing the Crystal Apothecary to harvest Topaz
 ```json
