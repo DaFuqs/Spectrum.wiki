@@ -7,7 +7,17 @@ You can specify additional simulations, or edit existing ones, by placing json f
 * `budding_block` (Block ID): The id of a block that should be searched around of
 * `valid_neighbor_blocks` (List of Block IDs): List of blocks that should be counted next to each `budding_block`
 * `ticks_for_compensation_loot_per_valid_neighbor` (int): The amount of ticks per found valid block it takes to generate compensation loot. Adjusted to match the randomTickTime-gamerule. Vanilla Amethyst roughly grows a finished Cluster every ~10.000 ticks with default randomTickTime of 3
-* `compensated_loot` (Item ID + count + nbt): 
+* `compensated_loot` (Item ID + count + nbt): The item to give
+
+## Growth Estimates (`ticks_for_compensation_loot_per_valid_neighbor`)
+For Vanillas Amethyst:
+* There are `/gamerule randomTickTime` random ticks in each 16*16*16 cube per game tick (default: `3`)
+* When a budding block it ticked, there is a 20% chance to choose a random direction and check if a bud can grow/advance at that pos
+* Vanilla's and Spectrum's Buds all have 4 growth stages to get fully grown
+
+This results in
+* `(<randomTickSpeed> / 16*16*16) * empty_blocks_next_to_budding_blocks * grow_chance * (1 / growth_stage_count)` average grown clusters per tick.
+* => ~10.000 ticks per budding block
 
 ## Example: Allowing the Crystal Apothecary to harvest Topaz
 ```json
