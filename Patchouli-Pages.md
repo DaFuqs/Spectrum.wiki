@@ -1,4 +1,4 @@
-Spectrums Guidebook "Colorful World" is powered by Patchouli, an extensible guidebook api. Spectrum adds new page types everywhere neccessary. All available new page types provided by Spectrum are listed on this page, available to be used by Modpacks and all addons for Spectrum that want to add content to Spectrums Guidebook or provide their own.
+Spectrums guidebook "Colorful World" is powered by Patchouli, an extensible guidebook api. Spectrum adds new page types where neccessary. All available new page types are available to be used by modpacks and all addons for Spectrum that want to add content to Spectrums Guidebook or their own.
 
 ## Hint
 Features obfuscated text and a button that displays the text "Reveal Hint" and the given cost.
@@ -20,6 +20,46 @@ Cost should always be set to never feel grindy to the player, just acting as a s
 }
 ```
 
+
+## Displaying Arbitary Textures
+Displays any kind of image you supply it with by snipping out a part of a texture.
+For that it needs that textures location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
+Also takes a `text` property to display text below that image.
+
+![Snippet Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_snippet_page.jpg?raw=true)
+
+### Example
+```
+{
+  "type": "spectrum:snippet",
+  "title": "Milestones",
+  "resource_path": "spectrum:textures/gui/advancement_frames.png",
+  "resource_width": 256,
+  "resource_height": 256,
+  "texture_x": 0,
+  "texture_y": 0,
+  "texture_width": 26,
+  "texture_height": 26,
+  "text": "Marks the start and [...]"
+}
+```
+
+
+## Status Effect
+Displays the framed icon of a status effect and some text.
+
+![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_status_effect_page.jpg?raw=true)
+
+### Example
+```
+{
+  "type": "spectrum:status_effect",
+  "status_effect_id": "spectrum:swiftness",
+  "text": "$(thing)Increases your attack speed[...]"
+},
+```
+
+
 ## Checklist
 Automatically generates a checklist based on the advancements the player has.
 
@@ -29,29 +69,29 @@ The `checklist` tag consists of a map of advancement : text. Advancements that t
 
 ### Example
 ```
-    {
-      "type": "spectrum:checklist",
-      "title": "Pigments",
-      "checklist": {
-        "spectrum:hidden/collect_pigment/collect_black_pigment": "$(c_black)Black",
-        "spectrum:hidden/collect_pigment/collect_blue_pigment": "$(c_blue)Blue",
-        "spectrum:hidden/collect_pigment/collect_brown_pigment": "$(c_brown)Brown",
-        "spectrum:hidden/collect_pigment/collect_cyan_pigment": "$(c_cyan)Cyan",
-        "spectrum:hidden/collect_pigment/collect_gray_pigment": "$(c_gray)Gray",
-        "spectrum:hidden/collect_pigment/collect_green_pigment": "$(c_green)Green",
-        "spectrum:hidden/collect_pigment/collect_light_blue_pigment": "$(c_light_blue)Light Blue",
-        "spectrum:hidden/collect_pigment/collect_light_gray_pigment": "$(c_light_gray)Light Gray",
-        "spectrum:hidden/collect_pigment/collect_lime_pigment": "$(c_lime)Lime",
-        "spectrum:hidden/collect_pigment/collect_magenta_pigment": "$(c_magenta)Magenta",
-        "spectrum:hidden/collect_pigment/collect_orange_pigment": "$(c_orange)Orange",
-        "spectrum:hidden/collect_pigment/collect_pink_pigment": "$(c_pink)Pink",
-        "spectrum:hidden/collect_pigment/collect_purple_pigment": "$(c_purple)Purple",
-        "spectrum:hidden/collect_pigment/collect_red_pigment": "$(c_red)Red",
-        "spectrum:hidden/collect_pigment/collect_white_pigment": "$(c_white)White",
-        "spectrum:hidden/collect_pigment/collect_yellow_pigment": "$(c_yellow)Yellow"
-      },
-      "text": "Maybe these exist?"
-    }
+{
+  "type": "spectrum:checklist",
+  "title": "Pigments",
+  "checklist": {
+    "spectrum:hidden/collect_pigment/collect_black_pigment": "$(c_black)Black",
+	"spectrum:hidden/collect_pigment/collect_blue_pigment": "$(c_blue)Blue",
+	"spectrum:hidden/collect_pigment/collect_brown_pigment": "$(c_brown)Brown",
+	"spectrum:hidden/collect_pigment/collect_cyan_pigment": "$(c_cyan)Cyan",
+	"spectrum:hidden/collect_pigment/collect_gray_pigment": "$(c_gray)Gray",
+	"spectrum:hidden/collect_pigment/collect_green_pigment": "$(c_green)Green",
+	"spectrum:hidden/collect_pigment/collect_light_blue_pigment": "$(c_light_blue)Light Blue",
+	"spectrum:hidden/collect_pigment/collect_light_gray_pigment": "$(c_light_gray)Light Gray",
+	"spectrum:hidden/collect_pigment/collect_lime_pigment": "$(c_lime)Lime",
+	"spectrum:hidden/collect_pigment/collect_magenta_pigment": "$(c_magenta)Magenta",
+	"spectrum:hidden/collect_pigment/collect_orange_pigment": "$(c_orange)Orange",
+	"spectrum:hidden/collect_pigment/collect_pink_pigment": "$(c_pink)Pink",
+	"spectrum:hidden/collect_pigment/collect_purple_pigment": "$(c_purple)Purple",
+	"spectrum:hidden/collect_pigment/collect_red_pigment": "$(c_red)Red",
+	"spectrum:hidden/collect_pigment/collect_white_pigment": "$(c_white)White",
+	"spectrum:hidden/collect_pigment/collect_yellow_pigment": "$(c_yellow)Yellow"
+  },
+  "text": "Maybe these exist?"
+}
 ```
 
 
@@ -61,7 +101,7 @@ Displays a page containing a Button that triggers an advancement criterion when 
 * `checked_advancement`: The advancement that is queried for completion to determine if the button has been pressed already.
 * `button_text`: The button's text when pressed/player has the advancement
 * `button_text_confirmed`: The button's text when pressed/player has the advancement
-* `confirmation`: 
+* `confirmation`: The name of the checked advancements criterion that will be unlocked pressing the button
 
 ![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_confirmation_button_page.png?raw=true)
 
@@ -69,13 +109,15 @@ Displays a page containing a Button that triggers an advancement criterion when 
 The book page:
 
 ```json
-      "type": "spectrum:confirmation_button",
-      "title": "Important Question",
-      "checked_advancement": "spectrum:milestones/confirmed_being_cute",
-      "button_text": "I am cute",
-      "button_text_confirmed": "Confirmed ✔",
-      "confirmation": "confirm_being_cute",
-      "text": "Press the button below to confirm you are cute."
+{
+  "type": "spectrum:confirmation_button",
+  "title": "Important Question",
+  "checked_advancement": "spectrum:milestones/confirmed_being_cute",
+  "button_text": "I am cute",
+  "button_text_confirmed": "Confirmed ✔",
+  "confirmation": "confirm_being_cute",
+  "text": "Press the button below to confirm you are cute."
+}
 ```
 
 The accompaning advancement `spectrum:milestones/confirmed_being_cute`:
