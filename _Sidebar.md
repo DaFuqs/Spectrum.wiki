@@ -38,6 +38,7 @@
 + [Adding Entity Fishing](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Entity-Fishing)
 + [Adding Resonance Drops](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Resonance-Drops)
 + [Adding Crystal Apothecary Harvestables](https://github.com/DaFuqs/Spectrum/wiki/Adding-Crystal-Apothecary-Harvestables)
++ [Adding Particle Spawner Particles](https://github.com/DaFuqs/Spectrum/wiki/Adding-Particle-Spawner-Particles)
 
 <u><b>For Contributors
 + [Miscellaneous](https://github.com/DaFuqs/Spectrum/wiki/For-Contributors)
