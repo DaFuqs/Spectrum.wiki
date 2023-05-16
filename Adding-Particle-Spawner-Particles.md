@@ -1,6 +1,6 @@
 The Particle Spawner is a decorational block that emits highly customizable particles when powered via redstone. Players are able to customize position, velocity, gravity and more.
 
-You can specify additional particle types, or edit existing ones, by placing json files in the directory: `<data_pack_or_mod_name>/particle_spawner_particles`.
+You can specify additional particle types, or edit existing ones, by placing json files in the directory: `assets/<data_pack_or_mod_name>/particle_spawner_particles`.
 
 ## Properties:
 * `particle_type` (Particle Identifier): The particle type to spawn
