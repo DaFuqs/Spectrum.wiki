@@ -517,8 +517,9 @@ Every upgrade grants the player a bonus to one of that structures properties dep
 Triggered each time a block on the Crystallarieum advances a step. Triggers for the last player that interacted with the Crystallarieum.
 
 ### Properties
-* "item" (Item Predicate): The item used to craft this growing recipe
-* "block" (Block Predicate): The newly grown block
+* "grown_block" (Block Predicate): The newly grown block
+* "used_catalyst" (Item Predicate): The item used as catalyst
+
 
 ### Example
 ```
@@ -526,7 +527,7 @@ Triggered each time a block on the Crystallarieum advances a step. Triggers for 
     "fully_grown_bismuth": {
       "trigger":"spectrum:crystallarieum_growing",
       "conditions": {
-	"block": {
+	"grown_block": {
           "block": "spectrum:bismuth_cluster"
 	}
       }
