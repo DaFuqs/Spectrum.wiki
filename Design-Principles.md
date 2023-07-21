@@ -1,4 +1,4 @@
-## In two words
+## In Two Words
 
 **Discovery + Curiosity**
 
