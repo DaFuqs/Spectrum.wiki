@@ -1,4 +1,4 @@
-There will come a time where you will have to mix the 16 MC colors from the elemental colors Cyan, Magenta and Yellow. The mixing is based on the CMYK color system, as used in painting and print. You can also find these distributions in the guidebooks "Color Mixing" page.
+There will come a time where you will have to mix the 16 Minecraft colors from the elemental colors Cyan, Magenta and Yellow. The mixing is based on the CMYK color system, as used in painting and print. You can also find these distributions in the guidebook's "Color Mixing" page.
 
 |     Color         |     Cyan    |     Magenta    |     Yellow    |     Black    |     White    | Distribution                       |
 |-------------------|-------------|----------------|---------------|--------------|--------------|------------------------------------|
