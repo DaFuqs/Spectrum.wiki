@@ -1,6 +1,6 @@
 Depending on the recipe tier, the Pigment Pedestal requires a structure built around it. To craft the Pigment Pedestal always requires an active Redstone signal.
 
-![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/pigment_pedestal.png?raw=true)
+![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/pigment_pedestal.png)
 
 ## Properties
 | Entry                                 | Type                   | Default | Description                                                                                                                                                                                                                                                                                                    |
@@ -23,22 +23,20 @@ Depending on the recipe tier, the Pigment Pedestal requires a structure built ar
 | result                                | item_stack             |         | Output item stack, supports NBT                                                                                                                                                                                                                                                                                |
 
 ## Pedestal Tiers
-![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/pedestal_guis.png?raw=true)
-The four different Pigment Pedestal Tiers can be recognized by their different borders and shown gemstone shards in their GUI
+![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/pedestal_guis.png)
+The four different Pigment Pedestal tiers can be recognized by their different borders and shown gemstone shards in their GUI
 
-1. `basic` Cyan, Magenta and Yellow pedestal variants
-2. `simple` CMY pedestal variant with matching structure
-3. `advanced` Onyx pedestal variant with matching structure
-4. `complex` Moonstone pedestal variant with matching structure
+1. `basic`: Cyan, Magenta and Yellow pedestal variants
+2. `simple`: CMY pedestal variant with matching structure
+3. `advanced`: Onyx pedestal variant with matching structure
+4. `complex`: Moonstone pedestal variant with matching structure
 
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
-If you specify "black": 2 in a "tier": "simple" recipe, chances are players will not be able to craft this recipe when unlocking it.
+If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players will not be able to craft this recipe when unlocking it.
 
-## Example
-The default crafting recipe of the Ender Dropper
-
-```
+## Example: The crafting recipe of the Ender Dropper
+```json
 {
   "type": "spectrum:pedestal",
   "time": 1200,
@@ -59,7 +57,7 @@ The default crafting recipe of the Ender Dropper
       "item": "spectrum:blue_pigment"
     },
     "S": {
-      "item": "spectrum:ender_treasure"
+      "item": "spectrum:radiating_ender"
     },
     "B": {
       "item": "minecraft:polished_blackstone"
@@ -68,10 +66,10 @@ The default crafting recipe of the Ender Dropper
       "item": "minecraft:redstone"
     }
   },
-  "result" : {
+  "result": {
     "item": "spectrum:ender_dropper",
     "count": 1
   },
-  "required_advancement": "spectrum:progression/unlock_ender_blocks"
+  "required_advancement": "spectrum:unlocks/blocks/ender_blocks"
 }
 ```
