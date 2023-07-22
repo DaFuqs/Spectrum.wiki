@@ -135,7 +135,7 @@ You can use this page to require interaction with the player, like confirming if
 See [Patchouli Confirmation Button Page](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages#confirmation-button)
 
 ## Fusion Shrine Crafting: `spectrum:crafted_with_fusion_shrine`
-Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting), this criterion is evaluated when a Fusion Shrine finishes crafting. The receiver is always the last player that interacted with the shrine.
+Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting-spectrumcrafted_with_pedestal), this criterion is evaluated when a Fusion Shrine finishes crafting. The receiver is always the last player that interacted with the shrine.
 
 ### Properties
 * `(ItemPredicate[]) items`: A list of items that the crafted ItemStack is evaluated against
@@ -184,7 +184,7 @@ Spectrum's main crafting block is the Pigment Pedestal. This criterion is trigge
 ```
 
 ## Spirit Instiller Crafting: `spectrum:crafted_with_spirit_instiller`
-Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting), this criterion is evaluated when a Spirit Instiller finishes crafting. The receiver is always the last player that interacted with the instiller.
+Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting-spectrumcrafted_with_pedestal), this criterion is evaluated when a Spirit Instiller finishes crafting. The receiver is always the last player that interacted with the instiller.
 
 ### Properties
 * `(ItemPredicate[]) items`: A list of items that the crafted ItemStack is evaluated against
