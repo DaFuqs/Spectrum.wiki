@@ -1,41 +1,29 @@
-Spectrums Guidebook "Colorful World" is powered by Patchouli, an extensible guidebook api. Spectrum adds new page types everywhere neccessary. All available new page types provided by Spectrum are listed on this page, available to be used by Modpacks and all addons for Spectrum that want to add content to Spectrums Guidebook or provide their own.
+Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible guidebook API. Spectrum adds new page types everywhere necessary. All available new recipe page types provided by Spectrum are listed on this page, available to be used by modpacks and all addons for Spectrum that want to add content to Spectrum's guidebook, or provide their own.
 
 ## Anvil Crushing
-Renders a single Anvil Crushing Recipe on the page. Also has room for accompanying description text.
+Renders a single Anvil Crushing recipe on the page. Also has room for accompanying description text.
 
-![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_anvil_crushing_page.jpg?raw=true)
-
-### Example
-```
-    {
-      "type": "spectrum:anvil_crushing",
-      "advancement": "spectrum:hidden/collect_blazing_crystal",
-      "recipe": "spectrum:anvil_crushing/fiery_powder_from_blazing_crystal",
-      "text": "Crushing $(thing)Blazing Crystal$() with an Anvil yields this burning hot powder."
-    },
-```
-
-## Pedestal Recipe
-Renders a single Pigment Pedestal Recipe on the page. Also has room for accompanying description text.
-
-![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_pedestal_page.jpg?raw=true)
+![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_anvil_crushing_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
-  "type": "spectrum:pedestal_crafting",
-  "title": "Pedestal Recipe",
-  "recipe": "spectrum:pedestal/tier2/ender_hopper",
-  "text": "Description Text"
-}
+  "type": "spectrum:anvil_crushing",
+  "advancement": "spectrum:hidden/collect_blazing_crystal",
+  "recipe": "spectrum:anvil_crushing/fiery_powder_from_blazing_crystal",
+  "text": "Crushing $(thing)Blazing Crystal$() with an Anvil yields this burning hot powder."
+},
 ```
-## Pedestal Recipe
-Renders a single Pigment Pedestal Recipe on the page. Also has room for accompanying description text.
 
-![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_pedestal_page.jpg?raw=true)
+
+
+## Pigment Pedestal
+Renders a single Pigment Pedestal recipe on the page. Also has room for accompanying description text.
+
+![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_pedestal_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:pedestal_crafting",
   "title": "Pedestal Recipe",
@@ -44,13 +32,15 @@ Renders a single Pigment Pedestal Recipe on the page. Also has room for accompan
 }
 ```
 
-## Fusion Shrine Recipe
-Renders a single Fusion Shrine Recipe on the page. Also has room for accompanying description text.
 
-![Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_fusion_shrine_page.jpg?raw=true)
+
+## Fusion Shrine
+Renders a single Fusion Shrine recipe on the page. Also has room for accompanying description text.
+
+![Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_fusion_shrine_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:fusion_shrine_crafting",
   "title": "Fusion Recipe",
@@ -59,13 +49,15 @@ Renders a single Fusion Shrine Recipe on the page. Also has room for accompanyin
 }
 ```
 
-## Enchanter Crafting
-Renders a single Enchanter Crafting Recipe on the page. Also has room for accompanying description text.
 
-![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_enchanter_recipe.jpg?raw=true)
+
+## Enchanter Crafting
+Renders a single Enchanter Crafting recipe on the page. Also has room for accompanying description text.
+
+![Enchanter Crafting Recipes](https://github.com/DaFuqs/Spectrum/blob/1.19.4/images/wiki/book_enchanter_recipe.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:enchanter_crafting",
   "title": "Enchanter Recipe",
@@ -74,13 +66,15 @@ Renders a single Enchanter Crafting Recipe on the page. Also has room for accomp
 }
 ```
 
-## Enchantment Upgrade
-Renders a single Enchantment Upgrade Recipe on the page. Also has room for accompanying description text.
 
-![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_enchantment_upgrade_recipe.jpg?raw=true)
+
+## Enchantment Upgrade
+Renders a single Enchantment Upgrade recipe on the page. Also has room for accompanying description text.
+
+![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_enchantment_upgrade_recipe.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:enchantment_upgrading",
   "title": "Enchantment Upgrading",
@@ -89,13 +83,15 @@ Renders a single Enchantment Upgrade Recipe on the page. Also has room for accom
 }
 ```
 
-## Potion Workshop Brewing / Crafting
-Renders a single Potion Workshop Recipe on the page. Depending on the type used, searches for brewing or crafting recipes. Also has room for accompanying description text.
 
-![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_potion_workshop.jpg?raw=true)
+
+## Potion Workshop Brewing / Crafting
+Renders a single Potion Workshop recipe on the page. Depending on the type used, searches for brewing or crafting recipes. Also has room for accompanying description text.
+
+![Potion Workshop Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_potion_workshop.jpg?raw=true)
 
 ### Brewing Example
-```
+```json
 {
   "type": "spectrum:potion_workshop_brewing",
   "title": "Absorption",
@@ -105,7 +101,7 @@ Renders a single Potion Workshop Recipe on the page. Depending on the type used,
 ```
 
 ### Crafting Example
-```
+```json
 {
   "type": "spectrum:potion_workshop_crafting",
   "title": "Lava",
@@ -114,48 +110,55 @@ Renders a single Potion Workshop Recipe on the page. Depending on the type used,
 }
 ```
 
-## Spirit Instilling
-Renders a single Spirit Instilling Recipe on the page. Also has room for accompanying description text.
 
-![Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_spirit_instilling_page.jpg?raw=true)
+
+
+## Spirit Instilling
+Renders a single Spirit Instilling tecipe on the page. Also has room for accompanying description text.
+
+![Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_spirit_instilling_page.jpg?raw=true)
 
 ### Example
+```json
+{
+  "type": "spectrum:spirit_instiller_crafting",
+  "title": "Activation Range",
+  "recipe": "spectrum:spirit_instiller/spawner/spawner_required_player_range_change",
+  "text": "Increases the range you can stand for the spawner to still spawn creatures."
+}
 ```
-    {
-      "type": "spectrum:spirit_instiller_crafting",
-      "title": "Activation Range",
-      "recipe": "spectrum:spirit_instiller/spawner/spawner_required_player_range_change",
-      "text": "Increases the range you can stand for the spawner to still spawn creatures."
-    }
-```
+
+
+
+
 
 ## Midnight Dipping
-Renders a single Midnight Dipping Recipe on the page. Also has room for accompanying description text.
+Renders a single Midnight Dipping recipe on the page. Also has room for accompanying description text.
 
-![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_midnight_dipping_page.jpg?raw=true)
+![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_midnight_dipping_page.jpg?raw=true)
 
 ### Example
-```
-    {
-      "type": "spectrum:midnight_solution_converting",
-      "title": "Item Conversion",
-      "recipe": "spectrum:midnight_solution_converting/blackstone",
-      "text": "Throwing some items into the liquid seems to corrupt them up to a point they turn into something else entirely."
-    }
+```json
+{
+  "type": "spectrum:midnight_solution_converting",
+  "title": "Item Conversion",
+  "recipe": "spectrum:midnight_solution_converting/blackstone",
+  "text": "Throwing some items into the liquid seems to corrupt them up to a point they turn into something else entirely."
+}
 ```
 
 ## Titration Barrel
-Renders a one or two Titration Barrel recipes on the page. Also has room for accompanying description text.
+Renders one or two Titration Barrel recipes on the page. Also has room for accompanying description text.
 
-![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_titration_barrel_page.png?raw=true)
+![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_titration_barrel_page.png?raw=true)
 
 ### Example
-```
-    {
-      "type": "spectrum:titration_barrel_fermenting",
-      "title": "Recipes for you",
-      "recipe": "spectrum:titration_barrel/infused_beverages/golden_apple_cider",
-      "recipe2": "spectrum:titration_barrel/infused_beverages/enchanted_apple_cider",
-      "text": "A handy description"
-    }
+```json
+{
+  "type": "spectrum:titration_barrel_fermenting",
+  "title": "Recipes for you",
+  "recipe": "spectrum:titration_barrel/infused_beverages/golden_apple_cider",
+  "recipe2": "spectrum:titration_barrel/infused_beverages/enchanted_apple_cider",
+  "text": "A handy description"
+}
 ```
