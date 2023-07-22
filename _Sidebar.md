@@ -16,7 +16,7 @@
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
 
-<u><b>Spectrums Recipe Types</b></u>
+<u><b>Spectrum's Recipe Types</b></u>
 + [Custom Pigment Pedestal Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Pigment-Pedestal-Recipes)
 + [Custom Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Anvil-Crushing-Recipes)
 + [Custom Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Fusion-Shrine-Recipes)
@@ -28,6 +28,7 @@
 + [Custom Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Spirit-Instiller-Recipes)
 + [Custom Crystal Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crystal-Dipping-Recipes)
 + [Custom Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Midnight-Dipping-Recipes)
++ [Custom Dragonrot Dipping Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Dragonrot-Dipping-Recipes)
 + [Custom Ink Converting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Ink-Converting-Recipes)
 + [Custom Crystallarieum Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crystallarieum-Recipes)
 + [Custom Cinderhearth Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Cinderhearth-Recipes)
