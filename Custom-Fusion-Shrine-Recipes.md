@@ -4,14 +4,14 @@
 
 The Fusion Shrine requires a structure and a liquid to craft a list of item stacks into a single output stack.
 
-![Fusion Crafting](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/fusion_shrine.png?raw=true)
+![Fusion Crafting](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/fusion_shrine.png)
 
 ## Properties
 | Entry                   | Type                         | Default | Description                                                                                                                                                                                                                                                                                                             |
 |-------------------------|------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| group                   | string                       | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized                                                 |
+| group                   | string                       | empty   | A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string `recipeGroup.spectrum.<<your_group_string>>` so the toast popup is properly localized                                                 |
 | secret                  | boolean                      | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                                                                               |
-| required_advancement    | advancement_identifier       | empty   | The advancement a player needs to have to be able to see this   recipe.   Spectrum will automatically   show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                                                                   |
+| required_advancement    | advancement_identifier       | empty   | The advancement a player needs to have to be able to see this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked and reached the set tier                                                                                                                   |
 | ingredients             | ingredient list <= 7 entries |         | The ingredients                                                                                                                                                                                                                                                                                                         |
 | time                    | int                          | 200     | Time in ticks this recipe takes to craft                                                                                                                                                                                                                                                                                |
 | experience              | float                        | 0       | How much experience should be spawned                                                                                                                                                                                                                                                                                   |
@@ -20,44 +20,49 @@ The Fusion Shrine requires a structure and a liquid to craft a list of item stac
 | start_crafting_effect   | crafting_effect              | nothing | See [WorldEffects](#WorldEffects). The effect playing on the last crafting tick                                                                                                                                                                                                                                                                   |
 | during_crafting_effects | crafting_effect list         | empty   | See [WorldEffects](#WorldEffects). The effects playing while crafting. Will be played in order, with each effect playing the same amount of time                                                                                                                                                                     |
 | finish_crafting_effect  | crafting_effect              | nothing | See [WorldEffects](#WorldEffects). The effect playing on the last crafting tick                                                                                                                                                                                                                                                                   |
-| description             | string                       | empty   | A localization string explaining the recipe (like the requirements). Is shown in Recipe Viewers                                                                                                                                                                                                                |
-| disable_yield_upgrades  | boolean                      | false   | When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and   back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable   tools, ...) |
+| description             | string                       | empty   | A localization string explaining the recipe (like the requirements). Is shown in recipe viewers                                                                                                                                                                                                                |
+| disable_yield_upgrades  | boolean                      | false   | When true, yield upgrades does not affect the output of this recipe. Needed for compacting-style recipes (think: iron ingots to iron blocks and back) to prevent item multiplication. Or recipes that should always have a fixed output of 1, but a max stack size >1 (pedestal upgrades, stackable tools, ...) |
 | result                  | item_stack                   |         | Output item stack, supports NBT                                                                                                                                                                                                                                                                                         |
 
 ### WorldConditions
 A list of checks running against the world. All conditions have to validate to true for the recipe to start crafting.
 
-- dimension
-  - `worlds`: A list of dimension names, like `minecraft:overworld`. True if in one of those dimensions
-- moon_phase
-  - `moon_phase`: The required moon phase (0-8). Also takes `full_moon` (0) or `new_moon` (4)
-- time_of_day
-  - `time`: The required time. Possible values: `day`, `noon`, `night`, `sunrise`, `sunset`, `midnight`
-- weather
-  - `weather_condition`: The required weather condition. Possible values: `clear_sky`, `rain` (rain or thunder) `strict_rain` (rain without thunder), `thunder`, `not_thunder` (clear weather or rain)
-- command
-  - `command`: The command that get's executed. True if command returns > 0
+- `[] world_conditions`
+  - `{}`
+    - `(String) type`: `"dimension"`
+    - `(Identifier[]) worlds`: A list of dimension names, like `minecraft:overworld`. True if in one of those dimensions
+  - `{}`
+    - `(String) type`: `"moon_phase"`
+    - `(int) moon_phase`: The required moon phase (0-8)
+    - `(String) moon_phase`: Takes `"full_moon"` (0) or `"new_moon"` (4)
+  - `{}`
+    - `(String) type`: `"time_of_day"`
+    - `(String) time`: The required time. Possible values: `"day"`, `"noon"`, `"night"`, `"sunrise"`, `"sunset"`, `"midnight"`
+  - `{}`
+    - `(String) type`: `"weather"`
+    - `(String) weather_condition`: The required weather condition. Possible values: `"clear_sky"`, `"rain"` (rain or thunder), `"strict_rain"` (rain without thunder), `"thunder"`, and `"not_thunder"` (clear weather or rain)
+  - `{}`
+    - `(String) type`: `"command"`
+    - `(String) command`: The command that gets executed. True if the command returns > 0
 
 #### Example
-
 ```json
-    {
-      "type": "time_of_day",
-      "time": "midnight"
-    }
+"world_conditions": [
+  {
+    "type": "time_of_day",
+    "time": "midnight"
+  }
+]
 ```
-
 
 ### WorldEffects
 An effect playing around the Fusion Shrine, ranging from particles to sounds, explosions or lightning strikes.
 - [All available baked in effects](https://github.com/DaFuqs/Spectrum/blob/1.19-deeper-down/src/main/java/de/dafuqs/spectrum/recipe/fusion_shrine/FusionShrineRecipeWorldEffect.java).
 - Entries starting with `/` will be interpreted and executed as commands
 
-
 ## Example
 Fusing an amethyst, citrine and topaz shard into an onyx shard while causing rain to start.
-
-```
+```json
 {
   "type": "spectrum:fusion_shrine",
   "time": 480,
@@ -88,13 +93,16 @@ Fusing an amethyst, citrine and topaz shard into an onyx shard while causing rai
       "moon_phase": "new_moon"
     }
   ],
-  "start_crafting_effect": "weather_rain",
+  "start_crafting_effect": "weather_thunder_short",
   "during_crafting_effects": [
     "visual_explosions_on_shrine",
     "nothing",
     "visual_explosions_on_shrine"
   ],
-  "finish_crafting_effect": "/weather rain",
+  "finish_crafting_effect": "lightning_on_shrine",
   "description": "spectrum.recipe.fusion_shrine.explanation.onyx_shard"
 }
 ```
+
+## TODO
+* Add the old format file
