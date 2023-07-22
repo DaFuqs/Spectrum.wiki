@@ -1,6 +1,6 @@
 Spectrum adds new loot functions that can be used in loot tables to add data to the generated items.
 
-## `dye_randomly`
+## `spectrum:dye_randomly`
 Colors a dyeable item, like leather armor, in a specific or random color.
 
 ### Data
@@ -9,8 +9,7 @@ Colors a dyeable item, like leather armor, in a specific or random color.
 |-------------------|---------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------------|
 | colors (optional) | list of ints OR list of hex-strings | <unset> | A random color will be chosen from the list and used as coloring for the item. If not set a random color will be generated. |
 
-### Example
-Gives a random piece of leather armor, colored in one if 16 colors.
+### Example: Gives a random piece of leather armor, colored in one of 16 colors
 
 ```json
 {
@@ -59,7 +58,7 @@ Gives a random piece of leather armor, colored in one if 16 colors.
 }
 ```
 
-## `ferment_randomly`
+## `spectrum:ferment_randomly`
 For fermentable items, like Infused Beverages, applies fermentation to it, simulating it having aged a set of minecraft-days.
 
 ### Data
@@ -70,8 +69,8 @@ For fermentable items, like Infused Beverages, applies fermentation to it, simul
 | thickness              | float provider                   | the thickness used for the fermentation calculation                                                                |
 | downfall               | float provider                   | the downfall used for the fermentation calculation                                                                 |
 |                        |                                  |                                                                                                                    |
-| fermentation_recipe_id | identifier of a titration recipe | the identifier of a valid [titration recipe](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes) to pull titration data from (so you don't have to duplicate the values) |
-| fermentation_data      | fermentation data                | [fermentation data](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes#fermentation-data)                                                                                                  |
+| fermentation_recipe_id | identifier of a titration recipe | the identifier of a valid [Titration Recipe](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes) to pull titration data from (so you don't have to duplicate the values) |
+| fermentation_data      | fermentation data                | [Fermentation Data](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes#fermentation-data)                                                                                                  |
 
 ### Example
 ```json
@@ -97,7 +96,7 @@ For fermentable items, like Infused Beverages, applies fermentation to it, simul
 }
 ```
 
-## `merge_nbt_randomly`
+## `spectrum:merge_nbt_randomly`
 Similar to `minecraft:set_nbt`, but instead setting it to a fixed value, pulls a random nbt tag from a list.
 
 ### Data
@@ -106,9 +105,7 @@ Similar to `minecraft:set_nbt`, but instead setting it to a fixed value, pulls a
 |-------|-----------------|-----------------------------------------------------------------------------|
 | tags  | list of strings | one of these entries will be chosen at random and added as nbt for the item |
 
-### Example
-Generates 1 Dirt using one of 3 names, selected randomly.
-
+### Example: Generates 1 Dirt using one of 3 names, selected randomly.
 ```json
 {
   "rolls": 1,
@@ -131,9 +128,8 @@ Generates 1 Dirt using one of 3 names, selected randomly.
 }
 ```
 
-
-## `fill_potion_fillable`
-Used to set the effects for an item that can be filled with Potion Effects in the Potion Workshop.
+## `spectrum:fill_potion_fillable`
+Used to set the effects for an item that can be filled with potion effects in the Potion Workshop.
 
 ### Data
 
@@ -141,7 +137,7 @@ Used to set the effects for an item that can be filled with Potion Effects in th
 |----------------|-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | status_effect  | status effect id OR list of status effect ids                     | The status effect that the item get's filled with. When using a list, a random one will get chosen. |
 | amplifier      | int provider                                                      | the effects amplifier (level 1 ^= potency 0)                                                        |
-| duration       | int provider                                                      | the effects furation                                                                                |
+| duration       | int provider                                                      | the effects duration                                                                                |
 | color          | int (default: the effects color)                                  | the color for the effect                                                                            |
 |                |                                                                   |                                                                                                     |
 | ambient        | boolean (default: false)                                          | if less intrusive particle effects should spawn                                                     |
@@ -150,9 +146,7 @@ Used to set the effects for an item that can be filled with Potion Effects in th
 | ink_color      | one of the 16 minecraft colors OR list of the 16 minecraft colors | the ink color required to pay for granting the effect                                               |
 | ink_cost       | int provider                                                      | the amount of ink required to pay for granting the effect                                           |
 
-### Example
-Gives a Lesser Potion Pendant with one of 3 status effects, requiring one of 3 colors of ink for providing it's effect.
-
+### Example: Gives a Lesser Potion Pendant with one of 3 status effects, requiring one of 3 colors of ink for providing it's effect.
 ```json
 {
   "type": "minecraft:item",
@@ -180,4 +174,3 @@ Gives a Lesser Potion Pendant with one of 3 status effects, requiring one of 3 c
   ]
 }
 ```
-
