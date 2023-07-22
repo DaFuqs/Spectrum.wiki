@@ -135,3 +135,7 @@ The accompanying advancement `spectrum:milestones/confirmed_being_cute`:
   }
 }
 ```
+
+## TODO
+* `spectrum:collection`
+* Status Effect image
