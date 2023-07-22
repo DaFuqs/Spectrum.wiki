@@ -162,3 +162,9 @@ Renders one or two Titration Barrel recipes on the page. Also has room for accom
   "text": "A handy description"
 }
 ```
+
+## TODO
+* `spectrum:cinderhearth_smelting`
+* `spectrum:crystallarieum_growing`
+* `spectrum:dragonrot_converting`
+* `spectrum:liquid_crystal_converting`
