@@ -1,17 +1,17 @@
-Spectrums guidebook "Colorful World" is powered by Patchouli, an extensible guidebook api. Spectrum adds new page types where neccessary. All available new page types are available to be used by modpacks and all addons for Spectrum that want to add content to Spectrums Guidebook or their own.
+Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible guidebook API. Spectrum adds new page types where necessary. All available new page types are available to be used by modpacks and all addons for Spectrum that want to add content to Spectrum's guidebook, or their own.
 
 ## Hint
-Features obfuscated text and a button that displays the text "Reveal Hint" and the given cost.
+Features obfuscated text, a button that displays the text "Reveal Hint," and the given cost.
 By clicking on the button the text will be revealed, given the player has the required items in the inventory.
 Spectrum uses this page in its guidebooks hints category, to allow players to buy some tips if they are stuck in progression.
 Do not use any formatting codes in the text part, or else it will look pretty weird when revealing the entry.
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
 
-![Hint Page](https://github.com/DaFuqs/Spectrum/blob/1.18/images/wiki/book_hint_page.jpg?raw=true)
+![Hint Page](https://github.com/DaFuqs/Spectrum/blob/1.19.4/images/wiki/book_hint_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:hint",
   "title": "Attacked by Phantoms?",
@@ -21,15 +21,16 @@ Cost should always be set to never feel grindy to the player, just acting as a s
 ```
 
 
-## Displaying Arbitary Textures
+
+## Displaying Arbitrary Textures
 Displays any kind of image you supply it with by snipping out a part of a texture.
-For that it needs that textures location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
-Also takes a `text` property to display text below that image.
+For that it needs that texture's location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
+Also takes a `text` property to display text below the image.
 
 ![image](https://user-images.githubusercontent.com/26429514/235874515-53191220-df46-45df-a17d-4ec2074f4fe6.png)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:snippet",
   "title": "Milestones",
@@ -48,10 +49,10 @@ Also takes a `text` property to display text below that image.
 ## Status Effect
 Displays the framed icon of a status effect and some text.
 
-![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_status_effect_page.jpg?raw=true)
+![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_status_effect_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:status_effect",
   "status_effect_id": "spectrum:swiftness",
@@ -60,15 +61,16 @@ Displays the framed icon of a status effect and some text.
 ```
 
 
+
 ## Checklist
 Automatically generates a checklist based on the advancements the player has.
 
-The `checklist` tag consists of a map of advancement : text. Advancements that the player has are displayed with strikethrough and a checkmark.
+The `checklist` tag consists of a map of advancements to text. Advancements that the player has are displayed with strikethrough and a checkmark.
 
-![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_checklist_page.jpg?raw=true)
+![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_checklist_page.jpg?raw=true)
 
 ### Example
-```
+```json
 {
   "type": "spectrum:checklist",
   "title": "Pigments",
@@ -95,15 +97,16 @@ The `checklist` tag consists of a map of advancement : text. Advancements that t
 ```
 
 
+
 ## Confirmation Button
-Displays a page containing a Button that triggers an advancement criterion when pressed. Using this page type, you can actively query the player for confirmation, if they read an entry, understood something, or any other reason you would want some direct interaction.
+Displays a page containing a button that triggers an advancement criterion when pressed. Using this page type, you can actively query the player for confirmation, if they read an entry, understood something, or any other reason you would want some direct interaction.
 
 * `checked_advancement`: The advancement that is queried for completion to determine if the button has been pressed already.
 * `button_text`: The button's text when pressed/player has the advancement
 * `button_text_confirmed`: The button's text when pressed/player has the advancement
 * `confirmation`: The name of the checked advancements criterion that will be unlocked pressing the button
 
-![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.18.2/images/wiki/book_confirmation_button_page.png?raw=true)
+![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_confirmation_button_page.png?raw=true)
 
 ### Example
 The book page:
@@ -120,7 +123,7 @@ The book page:
 }
 ```
 
-The accompaning advancement `spectrum:milestones/confirmed_being_cute`:
+The accompanying advancement `spectrum:milestones/confirmed_being_cute`:
 
 ```json
 {
