@@ -14,6 +14,7 @@
 + [New Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
 + [New Patchouli Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Recipe-Pages)
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
++ [JsonNBT](https://github.com/DaFuqs/Spectrum/wiki/JsonNBT)
 + [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
 
 <u><b>Spectrum's Recipe Types</b></u>
