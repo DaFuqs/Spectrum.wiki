@@ -662,3 +662,13 @@ Every upgrade grants the player a bonus to one of that structures properties dep
   }
 }
 ```
+
+## TODO
+* `spectrum:blood_orchid_plucking`
+* `spectrum:consumed_tea_with_scone`
+* `spectrum:divinity_tick`
+* `spectrum:hummingstone_hymn`
+* `spectrum:ink_projectile_killing`
+* `spectrum:pastel_network_creation`
+* `spectrum:pedestal_recipe_calculated`
+* `spectrum:preservation_check`
