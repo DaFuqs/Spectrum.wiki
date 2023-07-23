@@ -40,7 +40,7 @@
 + [New Loot Functions](https://github.com/DaFuqs/Spectrum/wiki/New-Loot-Functions)
 
 <u><b>More Customisation</b></u>
-+ [Adding Nature's Staff Conversions](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Natures-Staff-Conversions)
++ [Adding Nature's Staff Conversions](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Nature's-Staff-Conversions)
 + [Adding Entity Fishing Entries](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Entity-Fishing)
 + [Adding Resonance Drops](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Resonance-Drops)
 + [Adding Crystal Apothecary Harvestables](https://github.com/DaFuqs/Spectrum/wiki/Adding-Crystal-Apothecary-Harvestables)
