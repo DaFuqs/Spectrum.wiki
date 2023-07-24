@@ -57,17 +57,6 @@ Note that there are four level specifications, for levels 1 => 2, 2 => 3, 3 => 4
       "item_count": 512
     }
   ],
-  "required_advancement": "spectrum:unlocks/enchantments/treasure_hunter",
-  "fabric:load_conditions": [
-    {
-      "condition": "spectrum:enchantments_exist",
-      "values": [
-        "spectrum:treasure_hunter"
-      ]
-    }
-  ]
+  "required_advancement": "spectrum:unlocks/enchantments/treasure_hunter"
 }
 ```
-
-## TODO
-* Explain `fabric:load_conditions`
