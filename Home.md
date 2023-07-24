@@ -1,11 +1,11 @@
 ![Spectrum Banner](https://raw.githubusercontent.com/DaFuqs/Spectrum/1.19.4/images/icons_banners/banner.png "Spectrums Banner")
 
 # Overview
-Spectrum is a story driven, exploration-based magic mod focusing on the natural energies that flow in the world, represented in color.
+Spectrum is a progression and exploration-based magic mod where you combine colours to create magical tools and machines, with the ultimate goal of discovering what lies beneath the once-impenetrable Bedrock floor.
 
-Spectrum is progression based and tries to not give everything away at first glance. Every step in your journey through the mod will be hinted at via advancements and the ingame manual that you will be gifted as soon as you start the mod.
+In the process, you will gain a new perspective and knowledge of things that have always been around you. Things you have always noticed as being out of place, but have never been able to put your finger on because you have lacked the knowledge and tools to observe them. Now is the time!
 
 # Progressing Through the Mod
-Find your first gemstone geode to get started! Everything else is hinted at via advancements and the ingame Guidebook Colorful World, gifted to you, as soon as you collect your first gemstone shard.
+Find your first geode to get started! Everything else is hinted at via advancements and the guidebook gifted to you when you stumble upon your first geode - the Colorful World, your own, personal guide. Everything you stumble upon, every recipe you unlock, every discovery you make you will note there.
 
 **_Spectrum is not meant to be rushed. It is best played alongside your normal playthough._**
