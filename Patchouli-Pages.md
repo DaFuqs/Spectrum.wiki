@@ -1,5 +1,24 @@
 Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible guidebook API. Spectrum adds new page types where necessary. All available new page types are available to be used by modpacks and all addons for Spectrum that want to add content to Spectrum's guidebook, or their own.
 
+## Displaying a list of items
+Displays a list of items, 6 per line in up to 8 rows (less when you use text or a title).
+
+![Collection Page](https://github.com/DaFuqs/Spectrum/blob/1.19-deeper-down/images/wiki/book_collection_page.png?raw=true)
+
+### Example
+```json
+{
+  "type": "spectrum:collection",
+  "title": "Fusion Shrine",
+  "items": [
+	"spectrum:fusion_shrine_basalt",
+	"spectrum:fusion_shrine_calcite"
+  ],
+  "text": "For the process of[...]"
+}
+```
+
+
 ## Hint
 Features obfuscated text, a button that displays the text "Reveal Hint," and the given cost.
 By clicking on the button the text will be revealed, given the player has the required items in the inventory.
@@ -19,7 +38,6 @@ Cost should always be set to never feel grindy to the player, just acting as a s
   "text": "A sleeping a day keeps the phantoms away."
 }
 ```
-
 
 
 ## Displaying Arbitrary Textures
@@ -128,7 +146,7 @@ The accompanying advancement `spectrum:milestones/confirmed_being_cute`:
 ```json
 {
   "criteria": {
-    "confirmed_drinking_cute": {
+    "confirmed_being_cute": {
       "trigger":"spectrum:confirmation_button_pressed",
       "conditions": { "confirmation": "confirm_being_cute" }
     }
