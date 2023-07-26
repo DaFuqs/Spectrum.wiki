@@ -638,7 +638,7 @@ Triggered each time the player equips or unequips one of Spectrum's trinkets
 
 ## Placing down an Upgrade block: `spectrum:upgrade_place`
 Triggered after the player placed down an Upgrade block (speed, yield, efficiency, experience) to enhance one of Spectrum's multiblock structures, like the Pigment Pedestal.
-Every upgrade grants the player a bonus to one of that structures properties depending on it's tier, with multiple upgrades of the same type declining in efficiency (100%, 75%, 50%, and 25% respectively). The defaults for all modifiers are `1.0`, and higher is better.
+Every upgrade grants the player a bonus to one of that structures properties depending on its tier. The defaults for all modifiers are `1.0`, and higher is better.
 
 ### Properties
 * `(BlockPredicate) block`: The particular upgrade block
@@ -663,12 +663,67 @@ Every upgrade grants the player a bonus to one of that structures properties dep
 }
 ```
 
-## TODO
-* `spectrum:blood_orchid_plucking`
-* `spectrum:consumed_tea_with_scone`
-* `spectrum:divinity_tick`
-* `spectrum:hummingstone_hymn`
-* `spectrum:ink_projectile_killing`
-* `spectrum:pastel_network_creation`
-* `spectrum:pedestal_recipe_calculated`
-* `spectrum:preservation_check`
+## Creating or extending a Pastel Network: `spectrum:pastel_network_creation`
+Triggered each time the player places down a Pastel Node to either form a new Pastel Network or to extend an existing, close-by one.
+
+### Properties
+* `(IntRange) total_nodes`: The total count of nodes in the network
+* `(IntRange) connection_nodes`: The count of Connection Nodes
+* `(IntRange) provider_nodes`: The count of Provider Nodes
+* `(IntRange) storage_nodes`: The count of Storage Nodes
+* `(IntRange) sender_nodes`: The count of Sender Nodes
+* `(IntRange) gather_nodes`: The count of Gather Nodes
+
+### Example
+```json
+"criteria": {
+  "created_16_node_pastel_network": {
+    "trigger": "spectrum:pastel_network_creation",
+    "conditions": {
+      "total_nodes": {
+        "min": 32
+      }
+    }
+  }
+}
+```
+
+
+## Placing a valid recipe into the Pigment Pedestal: `spectrum:pedestal_recipe_calculated`
+Triggered when a Pigment Pedestal's inventory gets items added or removed with the result being a valid recipe.
+
+### Properties
+* `(ItemPredicate[]) items`: The recipes output
+* `(IntRange) gained_experience`: The experience the recipe would give (unaffected by upgrades)
+* `(IntRange) crafting_duration_ticks`: The time in ticks this recipe would need to craft (affected by upgrades)
+
+### Example
+```json
+"criteria": {
+  "trying_to_craft_consuming_pedestal_recipe": {
+    "trigger": "spectrum:pedestal_recipe_calculated",
+    "conditions": {
+      "crafting_duration_ticks": {
+        "min": 1200
+      }
+    }
+  }
+}
+```
+
+
+## Scoring a kill using an Ink Projectile: `spectrum:ink_projectile_killing`
+Using the Paintbrush Ink Flinging ability to summon a projectile and killing an entity with it.
+
+### Properties
+* `(EntityPredicate[]) victims`: The entities that got killed
+* `(IntRange) unique_entity_types`: How many unique Entity Types (Zombie, Skeleton, ...) where killed with that one projectile
+
+### Example
+```json
+"criteria": {
+  "killed_any_entity_with_ink_projectile": {
+    "trigger": "spectrum:ink_projectile_killing"
+  }
+}
+```
