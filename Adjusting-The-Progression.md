@@ -55,7 +55,7 @@ Let us look at the recipe for the Crafting Tablet, a very early game item:
 }
 ```
 
-Note that the required advancement is set to a very specific one that only refers to the crafting tablet alone. This is done because this advancement is used both in this recipe and the Crafting Tablet entry in Spectrum's guidebook. Adjusting the value in the recipe alone and leaving the guidebook's entry unchanged would mean that, while you will change the criteria for when the recipe is unlocked, the player will now end up with differing unlock conditions for the Crafting Tablet recipe and its manual entry with the explanation for it. While you could adjust both, let's look at the advancement `spectrum:progression/unlock_crafting_tablet` instead:
+Note that the required advancement is set to a very specific one that only refers to the crafting tablet alone. This is done because this advancement is used both in this recipe and the Crafting Tablet entry in Spectrum's guidebook. Adjusting the value in the recipe alone and leaving the guidebook's entry unchanged would mean that, while you will change the criteria for when the recipe is unlocked, the player will now end up with differing unlock conditions for the Crafting Tablet recipe and its manual entry with the explanation for it. While you could adjust both, let's look at the advancement `spectrum:unlocks/items/crafting_tablet` instead:
 
 ```json
 {
