@@ -1,4 +1,4 @@
-# Warning: Do Not Change This Lightly
+# Warning: Think about what you are doing
 This is a highly advanced topic. Spectrum's progression system differs a lot from most other mods. If not done with caution, you will very likely tamper with the player's enjoyment of the mod, confuse them, or make the player incapable to progress entirely
 
 If you want to adjust Spectrum's progression to weave it into the progression of your mod pack, do it *very* carefully.
