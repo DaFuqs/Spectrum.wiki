@@ -28,10 +28,3 @@ When the skull drops, the player receives advancements that check for the `mob_h
   ]
 }
 ```
-
-## TODO
-* `spectrum:axolotl_variant`
-* `spectrum:fox_type`
-* `spectrum:mooshroom_type`
-* `spectrum:parrot_variant`
-* `spectrum:shulker_color`
