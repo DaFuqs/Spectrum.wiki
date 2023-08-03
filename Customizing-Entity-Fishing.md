@@ -22,8 +22,10 @@ You can specify which entities are fished by placing json files in the directory
 # Example: Dragonrot
 ```json
 {
-  "fluid": {
-    "tag": "spectrum:dragonrot"
+  "location": {
+    "fluid": {
+      "tag": "spectrum:dragonrot"
+    },
   },
   "chance": 0.5,
   "entities": [
