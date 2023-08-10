@@ -19,7 +19,7 @@ You can specify additional resonance drops, or edit existing ones, by placing js
 ```
 
 # Example 2: Preserving Block State
-When a Sculk Shrieker is broken, it retains it's ability to summon the Warden
+When a Respawn Anchor is broken, it retains it's charges.
 
 ```json
 {
