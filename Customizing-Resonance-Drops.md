@@ -1,13 +1,14 @@
-Resonance is an enchantment valid for mining tools, which unlocks in the late game tree. When destroying a block with a resonance enchanted tool, all drops of one item type will be converted to a whole other item type.
+Resonance is an enchantment valid for mining tools, which unlocks in the late game tree. Resonance allows modifying block drops by an extendable variety of ways. Spectrum ships with 2 types of resonance drop modificators:
+- `spectrum:drop_self`: Allows silk-touch like behavior with the ability to copy block entity or block state data
+- `spectrum:modify_drops`: Allows the conversion of drops to a whole other item type
 
-You can specify additional resonance drops, or edit existing ones, by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`.
+You can specify resonance drop modifications by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`. Mods are able to add their own processors by calling `ResonanceDropProcessors.register()`.
 
-# Variant 1: Configuratble Silk Touch
+# `spectrum:drop_self`: Highly configuratble Silk Touch
 Setting the flag `drop_self` to true makes Resonance act as Silk Touch for `block`. You can also specify to copy block entity or block state data.
 
 ## Properties
 * `(Block or Block Tag) block`: The block / block tag that this entry triggers on
-* `(Boolean) drop_self`: Makes the Block drop as-is (like Silk Touch does)
 * `(String[]) nbt_to_copy`: Block Entity NBT to preserve
 * `(String[]) state_properties_to_copy`: Block State Properties to preserve
 * `(Boolean) include_default_state_properties`: Normally, state properties that are the default will be omitted to make items stack better. By setting this flag to true, those will be copied regardless. (like `persistent=false` for leaves)
@@ -15,15 +16,15 @@ Setting the flag `drop_self` to true makes Resonance act as Silk Touch for `bloc
 ## Example: Making Blocks drop themselves
 ```json
 {
-  "block": "spectrum:black_materia",
-  "drop_self": true
+  "type": "spectrum:drop_self",
+  "block": "spectrum:black_materia"
 }
 ```
 
 ```json
 {
-  "block": "#c:buds",
-  "drop_self": true
+  "type": "spectrum:drop_self",
+  "block": "#c:buds"
 }
 ```
 
@@ -32,9 +33,9 @@ When a Sculk Shrieker is broken, retain the ability to summon the Warden.
 
 ```json
 {
+  "type": "spectrum:drop_self",
   "block": "minecraft:sculk_shrieker",
-  "drop_self": true,
-  "state_tags_to_copy": [
+  "state_properties_to_copy": [
     "can_summon"
   ]
 }
@@ -45,8 +46,8 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 
 ```json
 {
+  "type": "spectrum:drop_self",
   "block": "#minecraft:signs",
-  "drop_self": true,
   "nbt_to_copy": [
     "GlowingText",
     "Color",
@@ -58,7 +59,7 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 }
 ```
 
-# Variant 2: Modifying Block Drops
+# `spectrum:modify_drops`: Modifying Block Drops
 
 # Properties
 * `(Block or Block Tag) block`: The block / block tag that this entry triggers on
@@ -70,6 +71,7 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 
 ```json
 {
+  "type": "spectrum:modify_drops",
   "block": "#c:ores",
   "modify_drops": [
     {
