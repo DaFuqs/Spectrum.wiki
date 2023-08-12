@@ -2,44 +2,50 @@ Resonance is an enchantment valid for mining tools, which unlocks in the late ga
 
 You can specify additional resonance drops, or edit existing ones, by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`.
 
-# Properties:
-* `(Ingredient) input`: The item that will be converted
-* `(Identifier) output`: The item that will be dropped instead. Defaults to the original item, if not set.
-* `(String[]) state_tags_to_copy`: Block State to preserve
-* `(String[]) nbt_to_copy`: Block Entity NBT to preserve
+# Variant 1: Configuratble Silk Touch
 
-# Example: Dropping pure coal instead of coal
+## Properties:
+* `(Block or Block Tag) block`: The block / block tag that this entry triggers on
+* `(Boolean) drop_self`: Makes the Block drop as-is (like Silk Touch does)
+* `(String[]) nbt_to_copy`: Block Entity NBT to preserve
+* `(String[]) state_properties_to_copy`: Block State Properties to preserve
+* `(Boolean) include_default_state_tags`: Normally, state properties that are the default will be omitted to make items stack. By setting this flag to true, those will be copied regardless
+
+## Example: Making Blocks drop themselves
 ```json
 {
-  "input": {
-    "item": "minecraft:coal"
-  },
-  "output": "spectrum:pure_coal"
+  "block": "spectrum:black_materia",
+  "drop_self": true
 }
 ```
 
-# Example 2: Preserving Block State
-When a Respawn Anchor is broken, it retains it's charges.
+```json
+{
+  "block": "#c:buds",
+  "drop_self": true
+}
+```
+
+## Example 2: Preserving Block State Properties
+When a Sculk Shrieker is broken, retain the ability to summon the Warden.
 
 ```json
 {
-  "input": {
-    "item": "minecraft:respawn_anchor"
-  },
+  "block": "minecraft:sculk_shrieker",
+  "drop_self": true,
   "state_tags_to_copy": [
-    "charges"
+    "can_summon"
   ]
 }
 ```
 
-# Example 3: Preserving Block Entity Data
+## Example 3: Preserving Block Entity Data
 When a block in the `minecraft:signs` tag is broken with Resonance, various kinds of block entity data is preserved.
 
 ```json
 {
-  "input": {
-    "tag": "minecraft:signs"
-  },
+  "block": "#minecraft:signs",
+  "drop_self": true,
   "nbt_to_copy": [
     "GlowingText",
     "Color",
@@ -47,6 +53,36 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
     "Text2",
     "Text3",
     "Text4"
+  ]
+}
+```
+
+# Variant 2: Modifying Block Drops
+
+# Properties:
+* `(Block or Block Tag) block`: The block / block tag that this entry triggers on
+* `(List) modify_drops`: 
+  * `(Ingredient) input`: The ingredient that will get matched and switched do `output`
+  * `(Identifier) output`: The item that will be dropped instead
+
+## Example
+
+```json
+{
+  "block": "#c:ores",
+  "modify_drops": [
+    {
+      "input": {
+        "item": "minecraft:coal"
+      },
+      "output": "spectrum:pure_coal"
+    },
+    {
+      "input": {
+        "tag": "c:raw_copper"
+      },
+      "output": "spectrum:pure_copper"
+    }
   ]
 }
 ```
