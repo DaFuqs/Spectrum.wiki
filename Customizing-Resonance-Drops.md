@@ -3,8 +3,9 @@ Resonance is an enchantment valid for mining tools, which unlocks in the late ga
 You can specify additional resonance drops, or edit existing ones, by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`.
 
 # Variant 1: Configuratble Silk Touch
+Setting the flag `drop_self` to true makes Resonance act as Silk Touch for `block`. You can also specify to copy block entity or block state data.
 
-## Properties:
+## Properties
 * `(Block or Block Tag) block`: The block / block tag that this entry triggers on
 * `(Boolean) drop_self`: Makes the Block drop as-is (like Silk Touch does)
 * `(String[]) nbt_to_copy`: Block Entity NBT to preserve
@@ -59,7 +60,7 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 
 # Variant 2: Modifying Block Drops
 
-# Properties:
+# Properties
 * `(Block or Block Tag) block`: The block / block tag that this entry triggers on
 * `(List) modify_drops`: 
   * `(Ingredient) input`: The ingredient that will get matched and switched do `output`
