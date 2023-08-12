@@ -10,7 +10,7 @@ Setting the flag `drop_self` to true makes Resonance act as Silk Touch for `bloc
 * `(Boolean) drop_self`: Makes the Block drop as-is (like Silk Touch does)
 * `(String[]) nbt_to_copy`: Block Entity NBT to preserve
 * `(String[]) state_properties_to_copy`: Block State Properties to preserve
-* `(Boolean) include_default_state_tags`: Normally, state properties that are the default will be omitted to make items stack. By setting this flag to true, those will be copied regardless
+* `(Boolean) include_default_state_properties`: Normally, state properties that are the default will be omitted to make items stack better. By setting this flag to true, those will be copied regardless. (like `persistent=false` for leaves)
 
 ## Example: Making Blocks drop themselves
 ```json
