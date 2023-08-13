@@ -8,7 +8,7 @@ You can specify resonance drop modifications by placing json files in the direct
 Making the block drop itself - even ones that can not be harvested via Silk Touch. You can also specify to copy block entity or block state data.
 
 ## Properties
-* `(Block or Block Tag) block`: The block / block tag that this entry triggers on
+* `(BlockPredicate) block`: The block / blocks / block tag that this entry triggers on
 * `(String[]) nbt_to_copy`: Block Entity NBT to preserve
 * `(String[]) state_properties_to_copy`: Block State Properties to preserve
 * `(Boolean) include_default_state_properties`: Normally, state properties that are the default will be omitted to make items stack better. By setting this flag to true, those will be copied regardless. (like `persistent=false` for leaves)
@@ -17,14 +17,20 @@ Making the block drop itself - even ones that can not be harvested via Silk Touc
 ```json
 {
   "type": "spectrum:drop_self",
-  "block": "spectrum:black_materia"
+  "block": {
+    "blocks": [
+      "spectrum:black_materia"
+    ]
+  }
 }
 ```
 
 ```json
 {
   "type": "spectrum:drop_self",
-  "block": "#c:buds"
+  "block": {
+    "tag": "c:buds"
+  }
 }
 ```
 
@@ -34,7 +40,11 @@ When a Sculk Shrieker is broken, retain the ability to summon the Warden.
 ```json
 {
   "type": "spectrum:drop_self",
-  "block": "minecraft:sculk_shrieker",
+  "block": {
+    "blocks": [
+      "minecraft:sculk_shrieker"
+    ]
+  },
   "state_properties_to_copy": [
     "can_summon"
   ]
@@ -47,7 +57,9 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 ```json
 {
   "type": "spectrum:drop_self",
-  "block": "#minecraft:signs",
+  "block": {
+    "tag": "minecraft:signs"
+  },
   "nbt_to_copy": [
     "GlowingText",
     "Color",
@@ -63,7 +75,7 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
 Switching the drops a block / block tag drops.
 
 # Properties
-* `(Block or Block Tag) block`: The block / block tag that this entry triggers on
+* `(BlockPredicate) block`: The block / blocks / block tag that this entry triggers on
 * `(List) modify_drops`: 
   * `(Ingredient) input`: The ingredient that will get matched and switched do `output`
   * `(Identifier) output`: The item that will be dropped instead
@@ -73,7 +85,9 @@ Switching the drops a block / block tag drops.
 ```json
 {
   "type": "spectrum:modify_drops",
-  "block": "#c:ores",
+  "block": {
+    "tag": "c:ores"
+  },
   "modify_drops": [
     {
       "input": {
@@ -83,7 +97,7 @@ Switching the drops a block / block tag drops.
     },
     {
       "input": {
-        "tag": "c:raw_copper"
+        "tag": "c:raw_coppers"
       },
       "output": "spectrum:pure_copper"
     }
