@@ -6,7 +6,7 @@ You can specify additional particle types, or edit existing ones, by placing jso
 * `(Identifier) particle_type`: The particle type to spawn
 * `(Identifier) gui_texture`: The texture that will get displayed in the Particle Spawner gui for this entry
 * `(Identifier) unlock_identifier`: The advancement a player needs to have for this entry to show up. Always available, if omitted
-* `(boolean) supports_coloring`: Whether the particle can be colored
+* `(boolean) supports_coloring`: Whether the particle can be colored (usually true for particles that are grayscale)
 
 ## Example: Adding Azure Dike Rune Particles
 ```json
