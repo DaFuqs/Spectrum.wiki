@@ -34,7 +34,7 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
 | result                                | item_stack             |         | Output item stack, supports NBT                                                                                                                                                                                                                                                                                |
 
 
-# Shaped
+# Shaped Recipes
 
 ## Properties
 | Entry   | Type             | Description                                                                                                         |
@@ -81,7 +81,7 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
 }
 ```
 
-# Shapeless
+# Shapeless Recipes
 
 ## Properties
 | Entry       | Type                 | Description                                                |
