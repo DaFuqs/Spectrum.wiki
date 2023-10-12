@@ -41,6 +41,7 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
 | additional_drink_duration_ticks         | int     | Makes the potion's drink animation take longer. Negative values decrease drinking time, making it be consumed faster (down to a cap of 8 ticks)                                                                                                         |
 | random_color                            | boolean | Gives the potion a random color. Supersedes black color of `unidentifiable`                                                                                                         |
+| additional_effects                      | list     | List of effect definitions that mirror [Potion Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes), with an additional added `chance` property. (see example below)                                                                                                        |
 
 ## Recipe viewer Support
 Each recipe will be visible via Recipe Viewers (REI, EMI), if installed.
@@ -83,6 +84,28 @@ You can also define a list of modifiers. When a potion is brewed, one of those w
     }
   ],
   "required_advancement": "spectrum:collect_four_leaf_clover"
+}
+```
+
+## Example: A modifier that adds an additonal effect
+Using Sand as a reagent has a 50% chance to add the glowing effect to the potion.
+
+```json
+{
+  "type": "spectrum:potion_workshop_reacting",
+  "item": "minecraft:sand",
+  "modifiers": {
+    "additional_effects": [
+      {
+        "effect": "minecraft:glowing",
+        "base_duration_ticks": 1800,
+        "potency_modifier": 0.0,
+        "ink_color": "green",
+        "ink_cost": 1,
+        "chance": 0.5
+      }
+    ]
+  }
 }
 ```
 
