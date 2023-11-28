@@ -311,9 +311,9 @@ This advancement criterion does *not* trigger for the vanilla fishing rod, or on
 
 ### Properties
 * `(ItemPredicate) rod`: The fishing rod
-* `(ExtendedEntityPredicate) bobber`: The fishing bobber at the time of reeling in
-* `(ExtendedEntityPredicate) hooked_entity`: The entity that was hooked at the time of reeling in (like when hooking another player)
-* `(ExtendedEntityPredicate) fished_entity`: The entity that was reeled in via Entity Fishing
+* `(EntityPredicate) bobber`: The fishing bobber at the time of reeling in
+* `(EntityPredicate) hooked_entity`: The entity that was hooked at the time of reeling in (like when hooking another player)
+* `(EntityPredicate) fished_entity`: The entity that was reeled in via Entity Fishing
 * `(ItemPredicate) item`: The item that was reeled in. This will be empty if the player reeled in a living entity or hooked a creature
 * `(FluidPredicate) fluid`: The fluid that was fished in
 
@@ -406,9 +406,9 @@ Triggered each time the stored energy inside a Pigment Palette/Ink Flask/... has
 Triggered each time the player deals a killing blow to an entity while having a Jeopardant equipped as a trinket.
 
 ### Properties
-* `(ExtendedEntityPredicate) entity`: The killed entity
-* `(DamageSourcePredicate) killing_blow`: The damage source predicate of the killing blow. Similar to the same property in [`player_killed_entity`](#player_killed_entity)
-* `(IntRange) lives_left`: The amount of lives the player has at the time of kill
+* `(EntityPredicate) killed_entity`: The killed entity
+* `(DamageSourcePredicate) damage_source`: The damage source predicate of the killing blow. Similar to the same property in [`player_killed_entity`](#player_killed_entity)
+* `(IntRange) health`: The amount of health the player has at the time of kill
 
 ### Example
 ```json
@@ -428,7 +428,7 @@ Triggered each time the player deals a killing blow to an entity while having a 
 Triggered for the player that placed down a memory, when a creature emerges from it after enough time has passed.
 
 ### Properties
-* `(ExtendedEntityPredicate) manifested_entity`: The entity that hatched from the memory
+* `(EntityPredicate) manifested_entity`: The entity that hatched from the memory
 
 ### Example
 ```json
