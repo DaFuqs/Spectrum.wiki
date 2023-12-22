@@ -4,7 +4,7 @@ Resonance is an enchantment valid for mining tools, which unlocks in the late ga
 
 You can specify resonance drop modifications by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`. Mods are able to add their own processors by calling `ResonanceDropProcessors.register()`.
 
-# `spectrum:drop_self`: Highly configuratble Silk Touch
+# `spectrum:drop_self`: Highly configurable Silk Touch
 Making the block drop itself - even ones that can not be harvested via Silk Touch. You can also specify to copy block entity or block state data.
 
 ## Properties
