@@ -9,7 +9,7 @@ Spectrum's progression is a fragile little thing. Because it is so intertwined, 
 - Mods like Dark Enchanting may offer Spectrum's enchantments to players, despite them being set to not be available through normal means. Enchantments obtained that way will not be usable unless enough progress in Spectrum is reached by the player, so it is best to disable Spectrum's enchantments in their configs to not confuse your players.
 
 ## Modifying & Removing Recipes
-Before adjusting recipes to better fit the pack, please read the chapter [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression). Instead of just overwriting the recipe with an empty value, you should check these things instead:
+Before adjusting recipes to better fit the pack, please read the chapter [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-Progression). Instead of just overwriting the recipe with an empty value, you should check these things instead:
 - Set the recipe unlock advancement (e.g. `spectrum:progression/unlock_light staff`) to an impossible value
   * This will also prevent the associated manual page from unlocking ✔
 - If the recipe is associated with any displayed advancements, remove that too. Your players will be unable to complete it and be will confused -- rightfully so
@@ -17,7 +17,6 @@ Before adjusting recipes to better fit the pack, please read the chapter [Adjust
 
 # Server Hosters
 - Fixing weather / daylight cycle or settings to always skip the night will prevent users from getting some necessary resources (like very low `/gameRule sleepPlayerPercentage` values)
-- ~~Enderman will spawn holding Blocks. The gamerule `mobGriefing false` will prevent Endermen from placing those blocks. Since Endermen holding blocks will not despawn they will accumulate over time. Try to use a more granular configurable mod that does not allow Endermen to pick up blocks, but does allow them to place blocks down.~~ Endermen holding those special Blocks are able to despawn in newer versions of Spectrum
 
 # Frequent Problems
 - If you find that Spectrum's guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. (`java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null`). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing we can do about it.
