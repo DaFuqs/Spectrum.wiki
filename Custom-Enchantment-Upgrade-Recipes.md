@@ -1,7 +1,7 @@
 Enchantment Upgrade recipes in the Enchanter differ quite a bit from other recipe types. Specifically, you need just a single recipe file to specify a complete upgrade path for all levels of an enchantment.
 As is normal for recipes in the Enchanter, it requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience (Usually a Knowledge Gem). The bowls have to be filled with a specified amount of a single item and an enchanted book with the enchantment wished to upgrade. The result is always an Enchanted Book with a level equal to the previous level + 1.
 
-![Enchantment Upgrading](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/enchantment_upgrade.png)
+![Enchantment Upgrading](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/enchantment_upgrade.png)
 
 The crafting duration is dependent on the amount of items required for each upgrade step.
 
