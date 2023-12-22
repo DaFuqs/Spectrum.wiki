@@ -10,12 +10,12 @@
 
 <u><b>For Server Admins / Modpack Creators</b></u>
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks-&-Servers)
++ [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-Progression)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [New Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
 + [New Patchouli Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Recipe-Pages)
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [JsonNBT](https://github.com/DaFuqs/Spectrum/wiki/JsonNBT)
-+ [ADVANCED: Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-The-Progression)
 
 <u><b>Spectrum's Recipe Types</b></u>
 + [Custom Pigment Pedestal Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Pigment-Pedestal-Recipes)
