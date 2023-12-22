@@ -3,7 +3,7 @@ Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible gui
 ## Displaying a list of items
 Displays a list of items, 6 per line in up to 8 rows (less when you use text or a title).
 
-![Collection Page](https://github.com/DaFuqs/Spectrum/blob/1.19-deeper-down/images/wiki/book_collection_page.png?raw=true)
+![Collection Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_collection_page.png?raw=true)
 
 ### Example
 ```json
@@ -27,7 +27,7 @@ Do not use any formatting codes in the text part, or else it will look pretty we
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
 
-![Hint Page](https://github.com/DaFuqs/Spectrum/blob/1.19.4/images/wiki/book_hint_page.jpg?raw=true)
+![Hint Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_hint_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -67,7 +67,7 @@ Also takes a `text` property to display text below the image.
 ## Status Effect
 Displays the framed icon of a status effect and some text.
 
-![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_status_effect_page.jpg?raw=true)
+![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_status_effect_page.png?raw=true)
 
 ### Example
 ```json
@@ -85,7 +85,7 @@ Automatically generates a checklist based on the advancements the player has.
 
 The `checklist` tag consists of a map of advancements to text. Advancements that the player has are displayed with strikethrough and a checkmark.
 
-![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_checklist_page.jpg?raw=true)
+![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_checklist_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -124,7 +124,7 @@ Displays a page containing a button that triggers an advancement criterion when 
 * `button_text_confirmed`: The button's text when pressed/player has the advancement
 * `confirmation`: The name of the checked advancements criterion that will be unlocked pressing the button
 
-![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_confirmation_button_page.png?raw=true)
+![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_confirmation_button_page.png?raw=true)
 
 ### Example
 The book page:
@@ -153,7 +153,3 @@ The accompanying advancement `spectrum:milestones/confirmed_being_cute`:
   }
 }
 ```
-
-## TODO
-* `spectrum:collection`
-* Status Effect image
