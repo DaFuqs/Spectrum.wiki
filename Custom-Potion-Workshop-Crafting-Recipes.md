@@ -1,6 +1,6 @@
 The Potion Workshop can not only be used to [brew Potions](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes), but can also be used as a provider for all kinds of recipes, using the recipe type described on this page. Spectrum utilizes this type of recipe to make crafting of its liquids easier and more efficient, but you can get creative.
 
-![Potion Workshop Crafting](https://github.com/DaFuqs/Spectrum/blob/1.19-deeper-down/images/wiki/potion_workshop_crafting.png?raw=true)
+![Potion Workshop Crafting](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/potion_workshop_crafting.png?raw=true)
 
 ## Properties
 | Entry                          | Type                   | Default         | Description                                                                                                                                                                                                                                                             |
