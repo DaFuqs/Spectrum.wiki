@@ -1,6 +1,6 @@
 The Cinderhearth is in it's core an advanced Blast Furnace and Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
 
-![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.18.2/images/wiki/cinderhearth.png?raw=true)
+![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/cinderhearth.png?raw=true)
 
 ## Properties
 | Entry                | Type                                     | Default | Description                                                                                                                                                                                                                                                             |
