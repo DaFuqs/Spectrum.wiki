@@ -638,7 +638,7 @@ Triggered each time the player equips or unequips one of Spectrum's trinkets
 
 ## Placing down an Upgrade block: `spectrum:upgrade_place`
 Triggered after the player placed down an Upgrade block (speed, yield, efficiency, experience) to enhance one of Spectrum's multiblock structures, like the Pigment Pedestal.
-Every upgrade grants the player a bonus to one of that structures properties depending on its tier. The defaults for all modifiers are `1.0`, and higher is better.
+Every upgrade grants the player a bonus to one of that structures properties depending on its tier, ranging from 1-8 without addons installed.
 
 ### Properties
 * `(BlockPredicate) block`: The particular upgrade block
