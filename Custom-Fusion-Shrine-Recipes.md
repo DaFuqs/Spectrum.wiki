@@ -4,7 +4,7 @@
 
 The Fusion Shrine requires a structure and a liquid to craft a list of item stacks into a single output stack.
 
-![Fusion Crafting](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/fusion_shrine.png)
+![Fusion Crafting](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/fusion_shrine.png)
 
 ## Properties
 | Entry                   | Type                         | Default | Description                                                                                                                                                                                                                                                                                                             |
