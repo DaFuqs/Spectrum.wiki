@@ -9,7 +9,7 @@
 + [Stuck on how to progress?](https://github.com/DaFuqs/Spectrum/wiki/Stuck-on-how-to-progress%3F)
 
 <u><b>For Server Admins / Modpack Creators</b></u>
-+ [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks---Servers)
++ [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks)
 + [New Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
 + [New Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
 + [New Patchouli Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Recipe-Pages)
