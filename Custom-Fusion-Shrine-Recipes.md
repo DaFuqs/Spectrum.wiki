@@ -53,7 +53,7 @@ A list of checks running against the world. All conditions have to validate to t
 
 ### WorldEffects
 An effect playing around the Fusion Shrine, ranging from particles to sounds, explosions or lightning strikes.
-- [All available baked in effects](https://github.com/DaFuqs/Spectrum/blob/1.19-deeper-down/src/main/java/de/dafuqs/spectrum/recipe/fusion_shrine/FusionShrineRecipeWorldEffect.java).
+- [All available baked in effects](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/src/main/java/de/dafuqs/spectrum/recipe/fusion_shrine/FusionShrineRecipeWorldEffect.java).
 - Entries starting with `/` will be interpreted and executed as commands
 
 ## Example
