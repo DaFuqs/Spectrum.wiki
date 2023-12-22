@@ -1,4 +1,4 @@
-![Spectrum Banner](https://raw.githubusercontent.com/DaFuqs/Spectrum/1.19.4/images/icons_banners/banner.png "Spectrums Banner")
+![Spectrum Banner](https://raw.githubusercontent.com/DaFuqs/Spectrum/1.20.1-main/images/icons_banners/banner.png "Spectrums Banner")
 
 # Overview
 Spectrum is a progression and exploration-based magic mod where you combine colours to create magical tools and machines, with the ultimate goal of discovering what lies beneath the once-impenetrable Bedrock floor.
