@@ -1,6 +1,6 @@
 The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, with a tenth item to supply experience for those recipes (usually a Knowledge Gem). The output is a single output stack.
 
-![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.19.4/images/wiki/enchanter.png)
+![Enchanter Recipes](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/enchanter.png)
 
 ## Properties
 | Entry                                 | Type                         | Default | Description                                                                                                                                                                                                                                                             |
