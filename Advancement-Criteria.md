@@ -387,15 +387,29 @@ Triggered each time the stored energy inside a Pigment Palette/Ink Flask/... has
   * `(String)`: The name of one of the 16 colors
 * `(LongRange) change_range`: The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
 
-### Example
+### Example 1: filling any container
 ```json
 "criteria": {
-  "filled_pigment_palette_with_black": {
-    "trigger": "spectrum:pigment_palette_change",
+  "filled_ink_container_with_black": {
+    "trigger": "spectrum:ink_container_interaction",
     "conditions": {
       "change_color": "black",
       "change_amount": {
         "min": 1
+      }
+    }
+  }
+}
+```
+
+### Example 2: using a high amount of ink with one action
+```json
+"criteria": {
+  "high_ink_use": {
+    "trigger": "spectrum:ink_container_interaction",
+    "conditions": {
+      "change_amount": {
+        "max": -100
       }
     }
   }
