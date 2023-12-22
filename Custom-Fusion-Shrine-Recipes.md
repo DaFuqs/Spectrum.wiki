@@ -1,7 +1,3 @@
-**! Running Spectrum 1.6.X or lower? Look here: https://github.com/DaFuqs/Spectrum/wiki/Custom-Fusion-Shrine-Recipes-old/**
-
-***
-
 The Fusion Shrine requires a structure and a liquid to craft a list of item stacks into a single output stack.
 
 ![Fusion Crafting](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/fusion_shrine.png)
