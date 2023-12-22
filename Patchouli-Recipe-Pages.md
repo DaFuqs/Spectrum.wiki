@@ -3,7 +3,7 @@ Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible gui
 ## Anvil Crushing
 Renders a single Anvil Crushing recipe on the page. Also has room for accompanying description text.
 
-![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_anvil_crushing_page.jpg?raw=true)
+![Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_anvil_crushing_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -20,7 +20,7 @@ Renders a single Anvil Crushing recipe on the page. Also has room for accompanyi
 ## Pigment Pedestal
 Renders a single Pigment Pedestal recipe on the page. Also has room for accompanying description text.
 
-![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_pedestal_page.jpg?raw=true)
+![Pedestal Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_pedestal_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -37,7 +37,7 @@ Renders a single Pigment Pedestal recipe on the page. Also has room for accompan
 ## Fusion Shrine
 Renders a single Fusion Shrine recipe on the page. Also has room for accompanying description text.
 
-![Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_fusion_shrine_page.jpg?raw=true)
+![Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_fusion_shrine_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -54,7 +54,7 @@ Renders a single Fusion Shrine recipe on the page. Also has room for accompanyin
 ## Enchanter Crafting
 Renders a single Enchanter Crafting recipe on the page. Also has room for accompanying description text.
 
-![Enchanter Crafting Recipes](https://github.com/DaFuqs/Spectrum/blob/1.19.4/images/wiki/book_enchanter_recipe.jpg?raw=true)
+![Enchanter Crafting Recipes](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_enchanter_recipe.jpg?raw=true)
 
 ### Example
 ```json
@@ -71,7 +71,7 @@ Renders a single Enchanter Crafting recipe on the page. Also has room for accomp
 ## Enchantment Upgrade
 Renders a single Enchantment Upgrade recipe on the page. Also has room for accompanying description text.
 
-![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_enchantment_upgrade_recipe.jpg?raw=true)
+![Enchantment Upgrade Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_enchantment_upgrade_recipe.jpg?raw=true)
 
 ### Example
 ```json
@@ -88,7 +88,7 @@ Renders a single Enchantment Upgrade recipe on the page. Also has room for accom
 ## Potion Workshop Brewing / Crafting
 Renders a single Potion Workshop recipe on the page. Depending on the type used, searches for brewing or crafting recipes. Also has room for accompanying description text.
 
-![Potion Workshop Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_potion_workshop.jpg?raw=true)
+![Potion Workshop Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_potion_workshop.jpg?raw=true)
 
 ### Brewing Example
 ```json
@@ -116,7 +116,7 @@ Renders a single Potion Workshop recipe on the page. Depending on the type used,
 ## Spirit Instilling
 Renders a single Spirit Instilling tecipe on the page. Also has room for accompanying description text.
 
-![Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_spirit_instilling_page.jpg?raw=true)
+![Spirit Instiller Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_spirit_instilling_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -135,7 +135,7 @@ Renders a single Spirit Instilling tecipe on the page. Also has room for accompa
 ## Midnight Dipping
 Renders a single Midnight Dipping recipe on the page. Also has room for accompanying description text.
 
-![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_midnight_dipping_page.jpg?raw=true)
+![Midnight Dipping Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_midnight_dipping_page.jpg?raw=true)
 
 ### Example
 ```json
@@ -150,7 +150,7 @@ Renders a single Midnight Dipping recipe on the page. Also has room for accompan
 ## Titration Barrel
 Renders one or two Titration Barrel recipes on the page. Also has room for accompanying description text.
 
-![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.19.4/images/wiki/book_titration_barrel_page.png?raw=true)
+![Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_titration_barrel_page.png?raw=true)
 
 ### Example
 ```json
