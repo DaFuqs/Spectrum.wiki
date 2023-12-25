@@ -12,11 +12,6 @@ Anything in this list also has a chapter in the guidebook's "hints" section. The
 </details>
 
 <details> 
-  <summary><h3>I crafted a Pigment Pedestal, but it does not work</h3></summary>
-  Like the crafting recipe, guidebook, and advancements suggest, the Pigment Pedestal requires a redstone signal to start crafting. Want only one item? Use a button or a short redstone pulse. Want to craft endlessly? Lever it is.
-</details>
-
-<details> 
   <summary><h3>I can not craft an item that I need to progress<h3></summary>
   Chances are, you are missing a piece of progression for that crafting recipe to unlock. Not all triggers are shown via advancements (that would be a LOT of advancements ;) ). For example, if you are missing the recipe for the "Bottle of Failing," try finding a swamp first.
 </details>
