@@ -1,7 +1,7 @@
 Spectrum adds a few new liquids. Each of those comes with it's own unique properties, but also a recipe type to convert items thrown into it to others.
 These recipe types are called `spectrum:mud_converting`, `spectrum:liquid_crystal_converting`, `spectrum:midnight_solution_converting` and `spectrum:dragonrot_converting` respectively. All recipe types use the same json layout, like described below.
 
-![Midnight Dipping](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/midnight_dipping.png?raw=true)
+![Midnight Dipping](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/liquid_dipping.png?raw=true)
 
 ## Properties
 | Entry                | Type                   | Default | Description                                                                                                                                                                                                                                                             |
