@@ -53,7 +53,7 @@ A list of checks running against the world. All conditions have to validate to t
 
 ### WorldEffects
 An effect playing around the Fusion Shrine, ranging from particles to sounds, explosions or lightning strikes.
-- [All available baked in effects](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/src/main/java/de/dafuqs/spectrum/recipe/fusion_shrine/FusionShrineRecipeWorldEffect.java).
+- [All available effects from Spectrum](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/src/main/java/de/dafuqs/spectrum/registries/SpectrumFusionShrineWorldEffects.java) (Other mods are able to register more).
 - Entries starting with `/` will be interpreted and executed as commands
 
 ## Example
@@ -99,6 +99,3 @@ Fusing an amethyst, citrine and topaz shard into an onyx shard while causing rai
   "description": "spectrum.recipe.fusion_shrine.explanation.onyx_shard"
 }
 ```
-
-## TODO
-* Add the old format file
