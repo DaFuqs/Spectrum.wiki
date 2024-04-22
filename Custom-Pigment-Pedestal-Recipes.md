@@ -88,7 +88,7 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
 |-------------|----------------------|------------------------------------------------------------|
 | ingredients | ingredientstack list | List of Ingredient Stacks (ingredients with count and NBT) |
 
-## Example: The crafting recipe of the Ender Dropper
+## Example: The crafting recipe of CMY tier Pedestal
 ```json
 {
   "type": "spectrum:pedestal_shapeless",
