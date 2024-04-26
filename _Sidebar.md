@@ -7,6 +7,7 @@
 + [Getting Started](https://github.com/DaFuqs/Spectrum/wiki/getting-started)
 + [Mixing Colors](https://github.com/DaFuqs/Spectrum/wiki/Mixing-Colors)
 + [Stuck on how to progress?](https://github.com/DaFuqs/Spectrum/wiki/Stuck-on-how-to-progress%3F)
++ [Main Progression Steps](https://github.com/DaFuqs/Spectrum/wiki/Main-Progression-Steps) (MAJOR SPOILERS)
 
 <u><b>For Server Admins / Modpack Creators</b></u>
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks-&-Servers)
