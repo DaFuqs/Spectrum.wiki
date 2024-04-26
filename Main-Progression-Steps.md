@@ -1,5 +1,9 @@
 This is a walkthrough from start to finish, containing only the truly essential steps. The mod has *loads* of side stepping which holds the most interesting mechanics and unlocks, but that is not covered in this step by step walkthrough to keep it short.
 
+**+++ MAJOR SPOILERS BELOW +++**
+
+You can only experience a mod once. Give it 5 seconds and think about the consequences of your actions before you continue reading.
+
 # Chapter 1 - Start of a Journey
 1. Obtain any of the three main gems from a geode (Amethyst deep underground, Citrine around sea level and Topaz in hill/mountains).
 2. Build a Pigment Pedestal (used for basically all generic crafting recipes in Spectrum).
