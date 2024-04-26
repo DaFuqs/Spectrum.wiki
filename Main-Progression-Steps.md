@@ -2,7 +2,7 @@ This is a walkthrough from start to finish, containing only the truly essential 
 
 **+++ MAJOR SPOILERS BELOW +++**
 
-You can only experience a mod once. Give it 5 seconds and think about the consequences of your actions before you continue reading.
+You can only experience a game or mod once. Give it 5 seconds and think about the consequences of your actions before you continue reading.
 
 # Chapter 1 - Start of a Journey
 1. Obtain any of the three main gems from a geode (Amethyst deep underground, Citrine around sea level and Topaz in hill/mountains).
