@@ -1,5 +1,5 @@
 The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arrows. Here the Potion Pendant can be filled with Effects, too. The main differences to the vanilla Brewing Stand are:
-* Instead of Blaze Rods, crafting requires a Mermaids Gem per crafting cycle
+* Instead of Blaze Powder, crafting requires a Mermaids Gem per crafting cycle
 * Brewing is done in a single step
 * Players can choose from a wide range of Reagents to increase the properties of their Potions
 * Cheaper Creation of Tipped Arrows, more similar to Bedrock Edition efficiency
