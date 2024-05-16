@@ -14,8 +14,8 @@ Type Specific Predicates are sub-predicates usable in entity predicates. Specifi
 - `hatless` (bool): Whether the entity has wool on it's head when grown
 
 ## Lurking Lizard
-- `frill_variant`: The entities frill variant, like `spectrum:simple`
-- `horn_variant`: The entities horn variant, like `spectrum:horny`
+- `frill_variant` (id): The entities frill variant, like `spectrum:simple`
+- `horn_variant` (id): The entities horn variant, like `spectrum:horny`
 - `color` (string): The entities color
 
 ## Kindling
