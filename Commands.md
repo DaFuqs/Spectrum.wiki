@@ -30,6 +30,10 @@ If the namespace is omitted, it checks the `spectrum` namespace. Though you can 
 Required permission level: 2
 Dumps all entries of all registries to a subfolder called `registry_dump`, one file per registry.
 
+## `/spectrum dump_tags`
+Required permission level: 2
+Dumps all entries of all tags to a subfolder called `tag_dump`.
+
 ## `/spectrum primordial_fire <<targets>> <<duration in ticks>>`
 Required permission level: 2
 
