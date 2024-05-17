@@ -514,8 +514,8 @@ Also triggers when a Potion Pendant is filled with a new new effect. In that cas
 }
 ```
 
-## Crafted an item in the Potion Workshop: `spectrum:potion_workshop_crafting`
-Triggered every time a player crafts an item in the Potion Workshop.
+## Crafted an item in the Potion Workshop: `spectrum:crafted_with_potion_workshop`
+The Potion Workshop can not only be used to brew Potions, but can also be used [to craft items. ](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Crafting-Recipes)
 
 ### Properties
 * `(ItemPredicate[]) items`: A list of items that the crafted ItemStack is evaluated against
@@ -726,18 +726,94 @@ Triggered when a Pigment Pedestal's inventory gets items added or removed with t
 ```
 
 
-## Scoring a kill using an Ink Projectile: `spectrum:ink_projectile_killing`
-Using the Paintbrush Ink Flinging ability to summon a projectile and killing an entity with it.
+## Plucking a leaf off of a Blood Orchid: `spectrum:blood_orchid_plucking`
 
 ### Properties
-* `(EntityPredicate[]) victims`: The entities that got killed
-* `(IntRange) unique_entity_types`: How many unique Entity Types (Zombie, Skeleton, ...) where killed with that one projectile
+none
+
 
 ### Example
 ```json
 "criteria": {
-  "killed_any_entity_with_ink_projectile": {
-    "trigger": "spectrum:ink_projectile_killing"
+  "plucked_blood_orchid": {
+    "trigger": "spectrum:blood_orchid_plucking"
+  }
+}
+```
+
+
+## Drinking tea with a scone in the hotbar: `spectrum:consumed_tea_with_scone`
+Teas and Scones synergise in a way, that when the player drinks tea and has a Scone in the hotbar, the Scone is automatically consumed, giving its usual effects plus greatly boosting the teas effect.
+
+### Properties
+* `(ItemPredicate) tea_items`: The tea that got drunk
+* `(ItemPredicate) scone_items`: The scone that got automatically consumed
+
+### Example
+```json
+"criteria": {
+  "drank_any_tea_with_scone": {
+    "trigger": "spectrum:consumed_tea_with_scone",
+    "conditions": { }
+  },
+}
+```
+
+
+## Having Divinity applied: `spectrum:divinity_tick`
+Triggered every tick as long as the entity has the Divinity status effect
+
+### Properties
+* `(Bool) is_alive`: Whether the entity is alive
+* `(FloatRange) health`: The current health of the entity
+
+### Example
+```json
+"criteria": {
+  "have_half_a_heart_with_divinity_active": {
+    "trigger": "spectrum:divinity_tick",
+    "conditions": {
+      "is_alive": true,
+      "health": {
+        "max": 1.00
+      }
+    }
+  }
+}
+```
+
+
+## Causing a Hummingstone hymn: `spectrum:hummingstone_hymn`
+Interacting with a Hummingstone (by interacting with it, hitting it with a projectile, ...) sends out events to other hummingstones close to it. They have a chance to echo that event. When many events occur in a short timerange, the Humminstones break, dropping a useful resource.
+
+### Properties
+* `(LocationPredicate) location`: The pos of the Hummingstone block that first started the hymn (received lots of events)
+
+### Example
+```json
+"criteria": {
+  "struck_up_hummingstone_hymn": {
+    "trigger": "spectrum:hummingstone_hymn",
+    "conditions": {}
+  }
+}
+```
+
+
+## Exploring Puzzle Structures: `spectrum:preservation_check`
+This one is a bit more complicated. 
+
+### Properties
+* `(String) check_name`: The name of the preservation check
+* `(Bool) check_passed`: Whether the check passed
+
+### Example
+```json
+"criteria": {
+  "trigger": "spectrum:preservation_check",
+  "conditions": {
+	"check_name": "enter_color_mixing_puzzle_structure",
+	"check_passed": true
   }
 }
 ```
