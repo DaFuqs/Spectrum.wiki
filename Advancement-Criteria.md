@@ -8,6 +8,28 @@ Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelati
 ## Hidden Block/Item Revealed: `revelationary:had_revelation`
 Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelationary/wiki/Advancement-Criteria)
 
+## Player gains / loses Azure Dike charges: `spectrum:fluid_dipping`
+All of Spectrum's fluids support [recipes for throwing items into them](https://github.com/DaFuqs/Spectrum/wiki/Custom-Liquid-Dipping-Recipes). When a stack is thrown in by a player and gets converted, this criterion is triggered.
+
+### Properties
+* `(FluidPredicate) fluid`: The fluid in which the stack converted
+* `(ItemPredicate) source_stack`: The stack that got converted
+* `(ItemPredicate) target_stack`: The resulting stack of the conversion
+
+### Example
+```json
+"criteria": {
+  "dipped_something_into_liquid_crystal": {
+    "trigger": "spectrum:fluid_dipping",
+    "conditions": {
+      "fluid": {
+        "tag": "spectrum:liquid_crystal"
+      }
+    }
+  }
+}
+```
+
 ## Player gains / loses Azure Dike charges: `spectrum:azure_dike_charge_change`
 Triggered each time the player gains / loses Azure Dike charges, like them recharging through equipment, or drained via getting hit.
 
