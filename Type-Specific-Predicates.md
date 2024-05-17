@@ -6,7 +6,7 @@ Type Specific Predicates are sub-predicates usable in entity predicates. Specifi
 # New Type Specific Predicates
 
 ## Shulker
-- `color` (string): The entities color. Empty string (`""`) to match the base vanilla color
+- `color` (string): The entities color. Omit the value to only match the base vanilla color
 
 ## Egg Laying Wooly Pig
 - `color` (string): The entities color
