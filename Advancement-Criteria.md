@@ -801,7 +801,7 @@ Interacting with a Hummingstone (by interacting with it, hitting it with a proje
 
 
 ## Exploring Puzzle Structures: `spectrum:preservation_check`
-This one is a bit more complicated. 
+This one is a bit more complicated. In short, a Preservation Controller stores a lot of data which tells it which player is allowed in the structure, and which is not. It checks the surroundings every second, looks for players and determines of they will be kicked out (`check_passed=false`), or if they may stay (`check_passed=true`). Name name of the check is also set in its nbt.
 
 ### Properties
 * `(String) check_name`: The name of the preservation check
