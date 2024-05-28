@@ -8,4 +8,4 @@ In the process, you will gain a new perspective and knowledge of things that hav
 # Progressing Through the Mod
 Find your first geode to get started! Everything else is hinted at via advancements and the guidebook gifted to you when you stumble upon your first geode - the Colorful World, your own, personal guide. Everything you stumble upon, every recipe you unlock, every discovery you make you will note there.
 
-**_Spectrum is not meant to be rushed. It is best played alongside your normal playthough._**
+**_Spectrum is not meant to be rushed. It is best played alongside your normal playthrough._**
