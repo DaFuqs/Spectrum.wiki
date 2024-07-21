@@ -443,7 +443,6 @@ Triggered each time the player deals a killing blow to an entity while having a 
 
 ### Properties
 * `(EntityPredicate) killed_entity`: The killed entity
-* `(DamageSourcePredicate) damage_source`: The damage source predicate of the killing blow. Similar to the same property in [`player_killed_entity`](#player_killed_entity)
 * `(IntRange) health`: The amount of health the player has at the time of kill
 
 ### Example
