@@ -1,4 +1,4 @@
-The Cinderhearth is in it's core an advanced Blast Furnace and Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
+The Cinderhearth is in it's core an advanced Blast Furnace, powered by Ink. It also utilizes it's own recipe type to allow the smelting of even more, mostly magical, materials.
 
 ![Cinderhearth Smelting](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/cinderhearth.png?raw=true)
 
@@ -20,13 +20,13 @@ The Cinderhearth needs Orange Ink to function. Other types of Ink modify the way
 - Purple: Increases the amount of XP collected into a Knowledge Gem
 - Magenta: Drastically increases Speed
 
-## Example: Smelting Native Iron
+## Example: Smelting Pure Iron
 
 ```
 {
   "type": "spectrum:cinderhearth",
   "ingredient": {
-    "item": "spectrum:native_iron"
+    "item": "spectrum:pure_iron"
   },
   "time": 800,
   "experience": 1.0,
