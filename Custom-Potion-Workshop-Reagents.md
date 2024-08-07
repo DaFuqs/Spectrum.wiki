@@ -34,6 +34,7 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | flat_yield_bonus                        | float   | Increases or decreases the amount of potions brewed (default: 3 potions)                                                                       |
 | make_splashing                          | boolean | Creates splash potions                                                                                                                         |
 | make_lingering                          | boolean | Creates lingering potions, if `make_splashing` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows |
+| base_yield                              | int     | The default yield when brewing potions (default: 3). x4 when creating Tipped Arrows.                                                                                      |
 | no_particles                            | boolean | Makes the potions effects not spawn particles while active                                                                                     |
 | unidentifiable                          | boolean | Colors the potion completely black and hides it's effect tooltip                                                                               |
 | make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
