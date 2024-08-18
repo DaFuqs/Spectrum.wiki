@@ -76,7 +76,7 @@ Renders a single Enchantment Upgrade recipe on the page. Also has room for accom
 ### Example
 ```json
 {
-  "type": "spectrum:enchantment_upgrading",
+  "type": "spectrum:enchanter_upgrading",
   "title": "Enchantment Upgrading",
   "recipe": "spectrum:enchantment_upgrade/vanilla/protection",
   "text": "Description Text"
