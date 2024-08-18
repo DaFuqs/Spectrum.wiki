@@ -168,3 +168,6 @@ Renders one or two Titration Barrel recipes on the page. Also has room for accom
 * `spectrum:crystallarieum_growing`
 * `spectrum:dragonrot_converting`
 * `spectrum:liquid_crystal_converting`
+* `spectrum:midnight_solution_converting`
+* `spectrum:mud_converting`
+* `spectrum:primordial_fire_burning`
