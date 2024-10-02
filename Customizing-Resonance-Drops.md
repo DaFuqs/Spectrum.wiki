@@ -77,7 +77,7 @@ Switching the drops a block / block tag drops.
 # Properties
 * `(BlockPredicate) block`: The block / blocks / block tag that this entry triggers on
 * `(List) modify_drops`: 
-  * `(Ingredient) input`: The ingredient that will get matched and switched do `output`
+  * `(Ingredient) input`: The ingredient that will get matched and turned into `output`
   * `(Identifier) output`: The item that will be dropped instead
 
 ## Example
