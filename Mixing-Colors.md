@@ -2,7 +2,7 @@ There will come a time where you will have to mix the 16 Minecraft colors from t
 
 |     Color         |     Cyan    |     Magenta    |     Yellow    |     Black    |     White    | Distribution                       |
 |-------------------|-------------|----------------|---------------|--------------|--------------|------------------------------------|
-|     BLACK         |     0       |     0          |     0         |     3        |     0        | 1/3 Cyan, 1/3 Magenta, 1/3 Yellow  |
+|     BLACK         |     0       |     0          |     0         |     3        |     0        | 1 Black                            |
 |     BLUE          |     3       |     2          |     1         |     0        |     0        | 3/6 Cyan, 2/6 Magenta, 1/6 Yellow  |
 |     BROWN         |     0       |     1          |     2         |     2        |     0        | 1/5 Magenta, 2/5 Yellow, 2/5 Black |
 |     CYAN          |     1       |     0          |     0         |     0        |     0        | 1 Cyan                             |
