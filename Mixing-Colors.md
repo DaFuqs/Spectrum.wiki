@@ -2,19 +2,19 @@ There will come a time where you will have to mix the 16 Minecraft colors from t
 
 |     Color         |     Cyan    |     Magenta    |     Yellow    |     Black    |     White    | Distribution                       |
 |-------------------|-------------|----------------|---------------|--------------|--------------|------------------------------------|
-|     BLACK         |     0       |     0          |     0         |     3        |     0        | 1 Black                            |
-|     BLUE          |     3       |     2          |     1         |     0        |     0        | 3/6 Cyan, 2/6 Magenta, 1/6 Yellow  |
-|     BROWN         |     0       |     1          |     2         |     2        |     0        | 1/5 Magenta, 2/5 Yellow, 2/5 Black |
-|     CYAN          |     1       |     0          |     0         |     0        |     0        | 1 Cyan                             |
-|     GRAY          |     0       |     0          |     0         |     2        |     1        | 2/3 Black, 1/3 White               |
-|     GREEN         |     2       |     1          |     2         |     0        |     0        | 2/5 Cyan, 1/5 Magenta, 2/5 Yellow  |
-|     LIGHT_BLUE    |     3       |     1          |     0         |     0        |     0        | 3/4 Cyan, 1/4 Magenta              |
-|     LIGHT_GRAY    |     0       |     0          |     0         |     1        |     2        | 1/3 Black, 2/3 White               |
-|     LIME          |     1       |     0          |     2         |     0        |     0        | 1/3 Cyan, 2/3 Yellow               |
-|     MAGENTA       |     0       |     1          |     0         |     0        |     0        | 1 Magenta                          |
-|     ORANGE        |     0       |     1          |     2         |     0        |     0        | 1/3 Magenta, 2/3 Yellow            |
-|     PINK          |     0       |     2          |     1         |     0        |     0        | 2/3 Magenta, 1/3 Yellow            |
-|     PURPLE        |     2       |     3          |     1         |     0        |     0        | 2/6 Cyan, 3/6 Magenta, 1/6 Yellow  |
-|     RED           |     0       |     1          |     1         |     0        |     0        | 1/2 Magenta, 1/2 Yellow            |
-|     WHITE         |     0       |     0          |     0         |     0        |     1        | 1 White                            |
-|     YELLOW        |     0       |     0          |     1         |     0        |     0        | 1 Yellow                           |
+|     BLACK         |     0       |     0          |     0         |     6        |     0        | 100% Black                         |
+|     BLUE          |     3       |     2          |     1         |     0        |     0        | 50% Cyan, 33% Magenta, 17% Yellow  |
+|     BROWN         |     0       |     1          |     3         |     2        |     0        | 17% Magenta, 50% Yellow, 33% Black |
+|     CYAN          |     1       |     0          |     0         |     0        |     0        | 100% Cyan                          |
+|     GRAY          |     0       |     0          |     0         |     2        |     1        | 67% Black, 33% White               |
+|     GREEN         |     2       |     1          |     3         |     0        |     0        | 33% Cyan, 17% Magenta, 33% Yellow  |
+|     LIGHT_BLUE    |     4       |     2          |     0         |     0        |     0        | 33% Cyan, 33% Magenta              |
+|     LIGHT_GRAY    |     0       |     0          |     0         |     2        |     4        | 33% Black, 67% White               |
+|     LIME          |     2       |     0          |     4         |     0        |     0        | 33% Cyan, 67% Yellow               |
+|     MAGENTA       |     0       |     6          |     0         |     0        |     0        | 100% Magenta                       |
+|     ORANGE        |     0       |     2          |     4         |     0        |     0        | 33% Magenta, 67% Yellow            |
+|     PINK          |     0       |     4          |     2         |     0        |     0        | 67% Magenta, 33% Yellow            |
+|     PURPLE        |     2       |     3          |     1         |     0        |     0        | 33% Cyan, 50% Magenta, 17% Yellow  |
+|     RED           |     0       |     3          |     3         |     0        |     0        | 50% Magenta, 50% Yellow            |
+|     WHITE         |     0       |     0          |     0         |     0        |     6        | 100% White                         |
+|     YELLOW        |     0       |     0          |     6         |     0        |     0        | 100% Yellow                        |
