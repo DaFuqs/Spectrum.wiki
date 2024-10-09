@@ -6,7 +6,7 @@ There will come a time where you will have to mix the 16 Minecraft colors from t
 |     BLUE          |     3       |     2          |     1         |     0        |     0        | 50% Cyan, 33% Magenta, 17% Yellow  |
 |     BROWN         |     0       |     1          |     3         |     2        |     0        | 17% Magenta, 50% Yellow, 33% Black |
 |     CYAN          |     1       |     0          |     0         |     0        |     0        | 100% Cyan                          |
-|     GRAY          |     0       |     0          |     0         |     2        |     1        | 67% Black, 33% White               |
+|     GRAY          |     0       |     0          |     0         |     4        |     2        | 67% Black, 33% White               |
 |     GREEN         |     2       |     1          |     3         |     0        |     0        | 33% Cyan, 17% Magenta, 33% Yellow  |
 |     LIGHT_BLUE    |     4       |     2          |     0         |     0        |     0        | 33% Cyan, 33% Magenta              |
 |     LIGHT_GRAY    |     0       |     0          |     0         |     2        |     4        | 33% Black, 67% White               |
