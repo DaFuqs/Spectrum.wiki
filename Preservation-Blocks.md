@@ -22,22 +22,31 @@ A directional block, similar to an Observer.
 - After execution, if it has `change_into_state` set, turns into that state, replacing the Preservation Block Detector (even if all executions failed).
 
 # Preservation Roundel
-An indestructible Item Roundel. 
+An indestructible Item Roundel. While not visible in the model, it is played directionally (`facing=north|east|south|west` state property).
 
 Players are able to put items into it or retrieve it by sneaking. It has space for 6 single items (not 6 stacks!). Each item is rendered individually.
 
-While not visible from the visuals, it is played directionally (`facing=north|east|south|west` state property).
+- Each time a player interacts with it, it compares its inventory with `RequiredItems` (string list of item names) and if all match plays green particles and a sound
+- When solved, optionally notifies the Preservation Controller at position `ControllerOffset` (3 integers specifying the offset as `forward, up, right`) that the right items were put in
+- If you aditionally specify `OtherRoundelOffsets` (1+ lists of 3 integers specifying the offset as `forward, up, right`), all roundels at these offsets have to be solved, too
 
-Each time a player interacts with it, it compares its inventory with `RequiredItems` (string list of item names) and if all match plays green particles and a sound and optionally notifies the Preservation Controller at position `ControllerOffset` (3 integers specifying the offset as `forward, up, right`) that the right items were put in.
+# Preservation Chest
+An indestructible loot chest. It is played directionally (`facing=north|east|south|west` state property).
 
-If you aditionally specify `OtherRoundelOffsets` (1+ lists of 3 integers specifying the offset as `forward, up, right`), all roundels at these offsets have to be solved, too.
-
-# Treasure Chest
-An indestructible loot chest, which is getting filled with fresh loot for each player that opens it.
-
-
-
+- Is getting filled with fresh loot for each player that opens it the first time
+- If the tag `RequiredAdvancement` (advancement identifier) is set, it can only be opened by a player that has thatadvancement. If the player does not have that advancement the chest only plays a 'locked' sound (similar to vanilla locked containers)
+- When closed, optionally notifies the Preservation Controller at position `ControllerOffsetX` (forward), `ControllerOffsetY` (up), `ControllerOffsetZ` (right)
 
 # Preservation Controller
+While not visible in the model, it is played directionally (`facing=north|east|south|west` state property).
 
-+ [triggering a preservation check](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#exploring-puzzle-structures-spectrumpreservation_check)
+- When notified via Preservation Roundel or Preservation Chest, it replaces all blocks in the `spectrum:unbreakable_structure_blocks` tag in a 3x3 grid below it with Polished Calcite
+
+- Can grant/deny access to a certain area by scanning for players in a set area each second
+Specify the box to protect with `CheckBoxOffsetX`/`CheckBoxOffsetY`/`CheckBoxOffsetZ` (center of thebox with forward, up, right) and `CheckRangeX`/`CheckRangeY`/`CheckRangeZ` (size of the box with forward axis, y axis, sideways axis).
+  - Specify the advancement to check for via `RequiredAdvancement` (advancement id)
+  - Players that do not meet the condition are damaged for 1 Dike damage and teleported to the position specified with `EntranceOffsetX`/`EntranceOffsetY`/`EntranceOffsetZ` (forward, up, right)
+  - [This triggers the preservation check advancement criterion](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria#exploring-puzzle-structures-spectrumpreservation_check)
+  - Players in Creative or Spectator are exempt
+
+
