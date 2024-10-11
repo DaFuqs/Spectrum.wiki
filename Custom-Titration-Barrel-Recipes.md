@@ -11,7 +11,7 @@ NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that add
 | secret                      | boolean                  | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
 | required_advancement        | advancement_identifier   | empty   | The advancement a player needs to have to be able to see this   recipe.   Spectrum will automatically   show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                   |
 | ingredients                 | list of <= 5 ingredients |         | The ingredients that have to be put into the Barrel before sealing it   with a Colored Plank                                                                                                                                                                            |
-| fluid                       | fluid predicate          |         | The fluid that has to be in the barrel                                                                                                                                                                                                                                  |
+| fluid                       | [fluid ingredient](https://github.com/DaFuqs/Spectrum/wiki/Fluid-Ingredients)          |         | The fluid that has to be in the barrel                                                                                                                                                                                                                                  |
 | min_fermentation_time_hours | integer                  | 24      | The amount of real-life hours this recipe takes to finish. Counted even   if the game is not running.                                                                                                                                                                   |
 | tapping_item                | float                    | empty   | An item that is required to get one of the outputs of the   Barrel, like an empty Bottle                                                                                                                                                                                |
 | fermentation_data           | fermentation_data        | empty   | If present, the `result` will get additional NBT set, depending on   various properties of the fermentation process. See Fermentation Data below                                                                                                                        |
@@ -101,7 +101,9 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
     }
   ],
   "min_fermentation_time_hours": 12,
-  "fluid": "minecraft:water",
+  "fluid": {
+    "fluid": "minecraft:water"
+  },
   "tapping_item": "minecraft:glass_bottle",
   "fermentation_data": {
     "fermentation_speed_mod": 1.25,
