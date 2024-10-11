@@ -8,7 +8,7 @@ Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelati
 ## Hidden Block/Item Revealed: `revelationary:had_revelation`
 Moved to [Revelationary/Advancement-Criteria](https://github.com/DaFuqs/Revelationary/wiki/Advancement-Criteria)
 
-## Player gains / loses Azure Dike charges: `spectrum:fluid_dipping`
+## Converting an item using a fluid dipping recipe: `spectrum:fluid_dipping`
 All of Spectrum's fluids support [recipes for throwing items into them](https://github.com/DaFuqs/Spectrum/wiki/Custom-Liquid-Dipping-Recipes). When a stack is thrown in by a player and gets converted, this criterion is triggered.
 
 ### Properties
