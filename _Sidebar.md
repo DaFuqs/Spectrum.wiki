@@ -19,6 +19,9 @@
 + [Type Specific Predicates](https://github.com/DaFuqs/Spectrum/wiki/Type-Specific-Predicates)
 + [JsonNBT](https://github.com/DaFuqs/Spectrum/wiki/JsonNBT)
 
+<u><b>For Map Makers</b></u>
++ [Preservation Blocks](https://github.com/DaFuqs/Spectrum/wiki/Preservation-Blocks)
+
 <u><b>Spectrum's Recipe Types</b></u>
 + [Custom Pigment Pedestal Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Pigment-Pedestal-Recipes)
 + [Custom Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Anvil-Crushing-Recipes)
