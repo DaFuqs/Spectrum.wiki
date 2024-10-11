@@ -11,7 +11,7 @@ The Fusion Shrine requires a structure and a liquid to craft a list of item stac
 | ingredients             | ingredient list <= 7 entries |         | The ingredients                                                                                                                                                                                                                                                                                                         |
 | time                    | int                          | 200     | Time in ticks this recipe takes to craft                                                                                                                                                                                                                                                                                |
 | experience              | float                        | 0       | How much experience should be spawned                                                                                                                                                                                                                                                                                   |
-| fluid                   | fluid_identifier             | empty   | The fluid that has to be in the shrine (omitting it means the shrine has to be empty)                                                                                                                                                                                                                                 |
+| fluid                   | [fluid ingredient](https://github.com/DaFuqs/Spectrum/wiki/Fluid-Ingredients)             | empty   | The fluid ingredient that has to be in the shrine (omitting it means the shrine has to be empty)                                                                                                                                                                                                                                 |
 | world_conditions        | world_condition list         | empty   | See [WorldConditions](#WorldConditions). A list of conditions about the world that have to be met for the crafting to progress.                                                                                                                                                                                                                        |
 | start_crafting_effect   | crafting_effect              | nothing | See [WorldEffects](#WorldEffects). The effect playing on the last crafting tick                                                                                                                                                                                                                                                                   |
 | during_crafting_effects | crafting_effect list         | empty   | See [WorldEffects](#WorldEffects). The effects playing while crafting. Will be played in order, with each effect playing the same amount of time                                                                                                                                                                     |
@@ -64,7 +64,9 @@ Fusing an amethyst, citrine and topaz shard into an onyx shard while causing rai
   "type": "spectrum:fusion_shrine",
   "time": 480,
   "experience": 2.0,
-  "fluid": "minecraft:lava",
+  "fluid": {
+    "fluid": "minecraft:lava"
+  },
   "ingredients": [
     {
       "item": "spectrum:topaz_shard"
