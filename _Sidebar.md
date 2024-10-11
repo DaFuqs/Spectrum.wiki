@@ -35,6 +35,8 @@
 + [Custom Cinderhearth Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Cinderhearth-Recipes)
 + [Custom Titration Barrel Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Titration-Barrel-Recipes)
 
++ [Fluid Ingredients](https://github.com/DaFuqs/Spectrum/wiki/Fluid-Ingredients)
+
 <u><b>Loot Tables</b></u>
 + [New Loot Conditions](https://github.com/DaFuqs/Spectrum/wiki/New-Loot-Conditions)
 + [New Loot Functions](https://github.com/DaFuqs/Spectrum/wiki/New-Loot-Functions)
