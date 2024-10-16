@@ -138,15 +138,13 @@ Used to set the effects for an item that can be filled with potion effects in th
 | status_effect  | status effect id OR list of status effect ids                     | The status effect that the item get's filled with. When using a list, a random one will get chosen. |
 | amplifier      | int provider                                                      | the effects amplifier (level 1 ^= potency 0)                                                        |
 | duration       | int provider                                                      | the effects duration                                                                                |
-| color          | int (default: the effects color)                                  | the color for the effect                                                                            |
-|                |                                                                   |                                                                                                     |
+| color          | int (default: the effects color)                                  | the color for the effect                                                                          |
 | ambient        | boolean (default: false)                                          | if less intrusive particle effects should spawn                                                     |
-| show_particles | boolean (default: false)                                          | if no particle effects should spawn                                                                 |
-|                |                                                                   |                                                                                                     |
+| show_particles | boolean (default: false)                                          | if no particle effects should spawn                                       |
 | ink_color      | one of the 16 minecraft colors OR list of the 16 minecraft colors | the ink color required to pay for granting the effect                                               |
 | ink_cost       | int provider                                                      | the amount of ink required to pay for granting the effect                                           |
 
-### Example: Gives a Lesser Potion Pendant with one of 3 status effects, requiring one of 3 colors of ink for providing it's effect.
+### Example: Gives a Lesser Potion Pendant with one of 3 status effects, requiring one of 3 colors of ink for providing its effect.
 ```json
 {
   "type": "minecraft:item",
