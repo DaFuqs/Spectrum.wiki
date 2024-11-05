@@ -9,7 +9,7 @@ At the start of Midgame, the player gets introduced to Spectrums energy system, 
 | secret               | boolean                | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
 | required_advancement | advancement_identifier | empty   | The advancement a player needs to have to be able to see this recipe.   Spectrum will automatically show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                       |
 | ingredient           | ingredient             |         | The ingredient   that gets converted into Ink                                                                                                                                                                                                                           |
-| color                | string                 |         | The color of   Ink that get's produced (One of the 16 minecraft colors)                                                                                                                                                                                                 |
+| color                | color identifier       |         | The color of   Ink that get's produced (the 16 minecraft colors ship with base spectrum)                                                                                                                                                                                                 |
 | amount               | long                   |         | The amount of   Ink to generate                                                                                                                                                                                                                                         |
 
 ## Example: Creating Cyan Ink from Pigment
@@ -21,7 +21,7 @@ Pigment always generates 100 Ink per item, vanilla Dyes 5.
   "ingredient": {
     "item": "spectrum:cyan_pigment"
   },
-  "color": "cyan",
+  "color": "spectrum:cyan",
   "amount": 100,
   "required_advancement": "spectrum:hidden/collect_pigment/collect_cyan_pigment"
 }
