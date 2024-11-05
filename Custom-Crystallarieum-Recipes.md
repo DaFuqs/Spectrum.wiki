@@ -11,7 +11,7 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 | ingredient               | ingredient                   |         | The ingredient   that gets converted into Ink                                                                                                                                                                                                                           |
 | growth_stage_states      | block state list             |         | When a valid ingredient is found on top of the Crystallarieum, the first   block state is getting placed. This block state is advanced every time   `seconds_per_growth_stage` has elapsed, until the last state is reached                                             |
 | seconds_per_growth_stage | long                         |         | How long each block state should take until it get's advanced   to the next                                                                                                                                                                                             |
-| ink_color                | string                       |         | The Ink Color needed to grow this recipe                                                                                                                                                                                                                                |
+| ink_color                | color identifier             |         | The Ink Color needed to grow this recipe                                                                                                                                                                                                                                |
 | ink_cost_tier            | int                          |         | Defines how much Ink is consumed every second. Higher the more valuable a resources is. From 1 (coal) to 4 (endgame resources). 0 means no ink is required.                                                                                                                                                                                                                               |
 | grows_without_catalyst   |                              |         | If true, the player always needs to supply a Catalyst for this recipe to   work. Else it is optional                                                                                                                                                                    |
 | catalysts                | crystallarieum catalyst list |         | A list of Catalsts that can modify this recipes properties, when supplied                                                                                                                                                                                               |
@@ -43,7 +43,7 @@ The player can optionally supply Quitoxic Powder to make this growth process 3x 
     "spectrum:iron_cluster"
   ],
   "seconds_per_growth_stage": 800,
-  "ink_color": "brown",
+  "ink_color": "spectrum:brown",
   "ink_per_second": 10,
   "grows_without_catalyst": true,
   "catalysts": [
