@@ -37,14 +37,9 @@ Dumps all entries of all tags to a subfolder called `tag_dump`.
 ## `/spectrum primordial_fire <<targets>> <<duration in ticks>>`
 Required permission level: 2
 
-Lights the given targets on Primordial Fire for the given duration.
+Sets the selected targets on primordial fire for  `<<duration>>` ticks.
 
 ## `/spectrum spawn_shooting_star <<targets>> <<amount>>`
 Required permission level: 2
 
 Spawns `<<amount>>` shooting stars for the target entities. This applies regardless of whether a targeted player has unlocked the required progression. To best see the shooting stars, use the command in the night with night vision.
-
-## `/spectrum primordial_fire <<targets>> <<duration>>`
-Required permission level: 2
-
-Sets the selected targets on primordial fire for  `<<duration>>` ticks.
