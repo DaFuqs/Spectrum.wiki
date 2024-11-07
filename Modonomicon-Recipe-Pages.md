@@ -6,21 +6,21 @@ Spectrum adds new page types where necessary. All available new recipe page type
 
 Recipe page types:
  - `spectrum:anvil_crushing`
- - `spectrum:pedestal_crafting`
- - `spectrum:fusion_shrine_crafting`
+ - `spectrum:cinderhearth_smelting`
+ - `spectrum:crystallarieum_growing`
+ - `spectrum:dragonrot_converting`
  - `spectrum:enchanter_crafting`
  - `spectrum:enchanter_upgrading`
- - `spectrum:potion_workshop_brewing`
- - `spectrum:potion_workshop_crafting`
- - `spectrum:spirit_instiller_crafting`
+ - `spectrum:fusion_shrine_crafting`
  - `spectrum:liquid_crystal_converting`
  - `spectrum:midnight_solution_converting`
- - `spectrum:dragonrot_converting`
  - `spectrum:mud_converting`
- - `spectrum:crystallarieum_growing`
- - `spectrum:cinderhearth_smelting`
- - `spectrum:titration_barrel_fermenting`
+ - `spectrum:pedestal_crafting`
+ - `spectrum:potion_workshop_brewing`
+ - `spectrum:potion_workshop_crafting`
  - `spectrum:primordial_fire_burning`
+ - `spectrum:spirit_instiller_crafting`
+ - `spectrum:titration_barrel_fermenting`
 
 They all follow the same format:
 ```json
