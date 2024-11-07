@@ -19,7 +19,7 @@ Displays a list of items, 6 per line in up to 8 rows (less when you use text or 
 ```
 
 
-## Hint
+## Buyable Hint
 Features obfuscated text, a button that displays a button with text and a given cost.
 By clicking on the button the text will be revealed, given the player has the required items in the inventory.
 Spectrum uses this page in its guidebooks "idea" pages, to allow players to buy some tips if they are stuck in progression.
@@ -116,7 +116,6 @@ The `checklist` tag consists of a map of advancements to text. Advancements that
   "text": "book.spectrum.guidebook.pigment.page1.text"
 }
 ```
-
 
 
 ## Confirmation Button
