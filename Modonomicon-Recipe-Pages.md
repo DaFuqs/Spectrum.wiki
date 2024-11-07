@@ -32,6 +32,9 @@ They all follow the same format:
 },
 ```
 
+By default recipe pages are automatically hidden unless the player has the unlock advancement set for that recipe.
+You can skip that advancement check by adding `"skip_recipe_unlock_check": true` to make the page always render (the other unlock conditions still apply)
+
 ## Double Pages
 
 Some recipe pages can also display two recipes in one page, namely:
