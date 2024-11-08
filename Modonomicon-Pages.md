@@ -64,7 +64,7 @@ Spectrum uses this page in its guidebooks "idea" pages, to allow players to buy 
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
 
-![Idea Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_idea_page.jpg?raw=true)
+![Idea Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_idea_page.png?raw=true)
 
 ### Example
 ```json
@@ -86,7 +86,7 @@ Displays any kind of image you supply it with by snipping out a part of a textur
 For that it needs that texture's location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
 Also takes a `text` property to display text below the image.
 
-![Idea Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_snippet_page.jpg?raw=true)
+![Snippet Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_snippet_page.png?raw=true)
 
 ### Example
 ```json
