@@ -22,6 +22,8 @@ Recipe page types:
  - `spectrum:spirit_instiller_crafting`
  - `spectrum:titration_barrel_fermenting`
 
+![Item Crushing Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_item_crushing_page.png?raw=true)#
+
 They all follow the same format:
 ```json
 {
@@ -40,6 +42,8 @@ You can skip that advancement check by adding `"skip_recipe_unlock_check": true`
 Some recipe pages can also display two recipes in one page, namely:
 - `spirit_instiller_crafting`
 - `titration_barrel_fermenting`
+
+![Titration Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_titration_page.png?raw=true)
 
 ```json
 {
