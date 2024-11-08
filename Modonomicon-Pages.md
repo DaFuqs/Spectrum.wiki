@@ -1,5 +1,43 @@
 Spectrum's guidebook "Colorful World" is powered by Modonomicon starting with Spectrum 1.8.x, an extensible guidebook API. Spectrum adds new page types where necessary. All available new page types are available to be used by modpacks and all addons for Spectrum that want to add content to Spectrum's guidebook, or their own.
 
+## Display a button that opens an url
+
+
+![Link Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_link_page.png?raw=true)
+
+### Example
+```json
+{
+  "type": "spectrum:link",
+  "text": "book.spectrum.guidebook.brown_is_weird.page1.text",
+  "url": "https://www.youtube.com/watch?v=wh4aWZRtTwU",
+  "link_text": "book.spectrum.guidebook.brown_is_weird.page1.link_text"
+}
+```
+
+
+## Displaying a an ingredient or item with nbt
+
+
+![Nbt Spotlight Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_nbt_spotlight_page.png?raw=true)
+
+### Example
+```json
+{
+  "type": "spectrum:nbt_spotlight",
+  "item": {
+	"item": "spectrum:memory",
+	"nbt": {
+	  "EntityTag": {
+		"id": "minecraft:fox"
+	  },
+	  "TicksToManifest": 20
+	}
+  },
+  "text": "book.spectrum.guidebook.memories.page0.text"
+}
+```
+
 ## Displaying a list of items
 Displays a list of items, 6 per line in up to 8 rows (less when you use text or a title).
 
