@@ -127,7 +127,7 @@ Automatically generates a checklist based on the advancements the player has.
 
 The `checklist` tag consists of a map of advancements to text. Advancements that the player has are displayed with strikethrough and a checkmark.
 
-![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_checklist_page.jpg?raw=true)
+![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_checklist_page.png?raw=true)
 
 ### Example
 ```json
