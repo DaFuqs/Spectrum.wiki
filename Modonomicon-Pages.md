@@ -86,7 +86,7 @@ Displays any kind of image you supply it with by snipping out a part of a textur
 For that it needs that texture's location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
 Also takes a `text` property to display text below the image.
 
-![image](https://user-images.githubusercontent.com/26429514/235874515-53191220-df46-45df-a17d-4ec2074f4fe6.png)
+![Idea Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_snippet_page.jpg?raw=true)
 
 ### Example
 ```json
