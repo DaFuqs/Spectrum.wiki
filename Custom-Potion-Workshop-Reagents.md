@@ -24,8 +24,8 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | potency_multiplier                      | float   | Multiplies the potions potency with this                                                                                                       |
 | flat_potency_bonus_positive_effects     | float   | Fixed increase in potency, positive effects only                                                                                               |
 | flat_potency_bonus_negative_effects     | float   | Fixed increase in potency, negative effects only                                                                                               |
-| flat_duration_bonus_positive_effects    | float   | Fixed increase in duration, positive effects only                                                                                               |
-| flat_duration_bonus_negative_effects    | float   | Fixed increase in diration, negative effects only                                                                                               |
+| flat_duration_bonus_ticks_positive_effects    | int | Fixed increase in duration, positive effects only                                                                                               |
+| flat_duration_bonus_ticks_negative_effects    | int | Fixed increase in diration, negative effects only                                                                                               |
 | additional_random_positive_effect_count | float   | Count of additional positive effects, that will be rolled at random                                                                            |
 | additional_random_negative_effect_count | float   | Count of additional negative effects, that will be rolled at random                                                                            |
 | chance_to_add_last_effect               | float   | Chance in percent to add the main effect of the last brewed potion                                                                             |
