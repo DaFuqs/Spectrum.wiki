@@ -51,8 +51,8 @@ Effect potency can vary based on alc % and thickness. If given a list, the last 
 
 | Entry         | Type | Default | Description                                                                                                             |
 |---------------|------|---------|-------------------------------------------------------------------------------------------------------------------------|
-| min_alc       | int  | 0       | The ID of the status effect                                                                                             |
-| min_thickness | int  | 0       | The duration in ticks of the status effect. Get's shorter the thicker the   brew (less water in contrast to item count) |
+| min_alc       | float| 0       | The ID of the status effect                                                                                             |
+| min_thickness | float| 0       | The duration in ticks of the status effect. Get's shorter the thicker the   brew (less water in contrast to item count) |
 | potency       | int  | 0       | The potency of the effect (potency 0 ^= level 1 effect). Either a single   number, or a Potency Entry (see below)       |
 
 
