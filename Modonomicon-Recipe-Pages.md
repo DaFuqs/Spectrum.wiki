@@ -1,4 +1,4 @@
-Spectrum's guidebook "Colorful World" is powered by Patchouli, an extensible guidebook API.
+Spectrum's guidebook "Colorful World" is powered by Modonomicon, an extensible guidebook API.
 
 Spectrum adds new page types where necessary. All available new recipe page types provided by Spectrum are listed on this page, available to be used by modpacks and all addons for Spectrum that want to add content to Spectrum's guidebook, or provide their own.
 
