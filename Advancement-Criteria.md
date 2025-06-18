@@ -501,6 +501,7 @@ Also triggers when a Potion Pendant is filled with a new new effect. In that cas
 
 ### Properties
 * `(ItemPredicate) item`: An item that the brewed ItemStack is evaluated against
+* `(ItemPredicate) reagent`: An item that every used reagent is evaluated against (any match)
 * `(EntityEffectPredicate) effects`: The list of effect identifiers of the potion
 * `(IntRange) highest_amplifier`: The highest amplifier of all effects of the potion
 * `(IntRange) longest_duration`: The longest duration of all effects of the potion
