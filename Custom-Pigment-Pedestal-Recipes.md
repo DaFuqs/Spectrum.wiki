@@ -21,11 +21,7 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
 | group                                 | string                 | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized                                        |
 | secret                                | boolean                | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                                                                      |
 | required_advancement                  | advancement_identifier | empty   | The advancement a player needs to have to be able to see this   recipe.   Spectrum will automatically   show a toast to the player when this advancement   has been unlocked and reached the set tier                                                                                                          |
-| cyan                                  | int                    | 0       | Required amount of Topaz Powder                                                                                                                                                                                                                                                                                |
-| magenta                               | int                    | 0       | Required amount of Amethyst Powder                                                                                                                                                                                                                                                                             |
-| yellow                                | int                    | 0       | Required amount of Citrine Powder                                                                                                                                                                                                                                                                              |
-| black                                 | int                    | 0       | Required amount of Onyx Powder                                                                                                                                                                                                                                                                                 |
-| white                                 | int                    | 0       | Required amount of Moonstone Powder                                                                                                                                                                                                                                                                            |
+| colors                                  | map (ink color id : count) | empty   | Required amount of Gemstone Powders                                                                                                                                                                                                                                                                       |
 | tier                                  | pedestal_tier          |         | The required pedestal tier                                                                                                                                                                                                                                                                                     |
 | time                                  | int                    | 200     | The crafting time in ticks                                                                                                                                                                                                                                                                                     |
 | experience                            | float                  |         | How much experience should be spawned when crafting is finished                                                                                                                                                                                                                                                |
@@ -48,11 +44,10 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
   "type": "spectrum:pedestal",
   "time": 1200,
   "tier": "simple",
-  "cyan": 2,
-  "magenta": 4,
-  "yellow": 0,
-  "white": 0,
-  "black": 0,
+  "colors": {
+    "spectrum:cyan": 4,
+    "spectrum:black": 1
+  },
   "experience": 2.0,
   "pattern": [
     "BSB",
@@ -94,11 +89,7 @@ If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players 
   "type": "spectrum:pedestal_shapeless",
   "time": 200,
   "tier": "basic",
-  "cyan": 0,
-  "magenta": 0,
-  "yellow": 0,
-  "white": 0,
-  "black": 0,
+  "colors": {},
   "experience": 4.0,
   "ingredients": [
     {
