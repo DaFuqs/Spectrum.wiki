@@ -13,8 +13,6 @@ The four different Pigment Pedestal tiers can be recognized by their different b
 
 Keep in mind that players that have not unlocked the "advanced" stage of pedestal crafting most likely do not have access to onyx shards, and therefore onyx powder yet. Same with "complex" crafting and moonstone shards.
 
-If you specify `"black": 2` in a `"tier": "simple"` recipe, chances are players will not be able to craft this recipe when unlocking it.
-
 # General Properties
 | Entry                                 | Type                   | Default | Description                                                                                                                                                                                                                                                                                                    |
 |---------------------------------------|------------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
