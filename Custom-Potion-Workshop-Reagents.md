@@ -36,6 +36,7 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | make_lingering                          | boolean | Creates lingering potions, if `make_splashing` is set via any (other) used reagent. If true the player can use Arrows to create tipped arrows |
 | no_particles                            | boolean | Makes the potions effects not spawn particles while active                                                                                     |
 | unidentifiable                          | boolean | Colors the potion completely black and hides it's effect tooltip                                                                               |
+| severe | boolean | Makes the effects hard to cure                                                                                     |
 | make_effects_positive                   | boolean | Converts all negative effects that have a positive counterpart to the beneficial variant                                                       |
 | potent_decreasing_effect                | boolean | Makes the potions effects much more powerful at the start, but decreasing in potency over time                                                 |
 | negate_decreasing_duration              | boolean | Removes the duration penalty of splashing and lingering potions                                                                                |
