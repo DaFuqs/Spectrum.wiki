@@ -96,36 +96,37 @@ For fermentable items, like Infused Beverages, applies fermentation to it, simul
 }
 ```
 
-## `spectrum:merge_nbt_randomly`
+## `spectrum:set_components_randomly`
 Similar to `minecraft:set_nbt`, but instead setting it to a fixed value, pulls a random nbt tag from a list.
 
 ### Data
 
-| Entry | Type            | Description                                                                 |
-|-------|-----------------|-----------------------------------------------------------------------------|
-| tags  | list of strings | one of these entries will be chosen at random and added as nbt for the item |
+| Entry  | Type                           | Description                                                                 |
+|--------|--------------------------------|-----------------------------------------------------------------------------|
+| options| list of data component patches | one of these entries will be chosen at random and added to the stack        |
 
-### Example: Generates 1 Dirt using one of 3 names, selected randomly.
+### Example: Sets the `spectrum:stored_recipe` to one of three recipes
 ```json
 {
-  "rolls": 1,
-  "entries": [
-    {
-      "type": "minecraft:item",
-      "name": "minecraft:dirt"
-    }
-  ],
+  "type": "minecraft:item",
+  "name": "spectrum:crafting_tablet",
   "functions": [
     {
-      "function": "spectrum:merge_nbt_randomly",
-      "tags": [
-        "{display:{Name:'{\"translate\":\"named_item.spectrum.dirt_of_shame\"}'}}",
-        "{display:{Name:'{\"translate\":\"named_item.spectrum.dirt_of_fame\"}'}}",
-        "{display:{Name:'{\"translate\":\"named_item.spectrum.dirt_of_lame\"}'}}",
+      "function": "spectrum:set_components_randomly",
+      "options": [
+        {
+          "spectrum:stored_recipe": "spectrum:pedestal/tier1/food/myceylon_apple_pie"
+        },
+        {
+          "spectrum:stored_recipe": "spectrum:pedestal/tier1/food/myceylon_apple_pie"
+        },
+        {
+          "spectrum:stored_recipe": "minecraft:bread"
+        }
       ]
-    },
+    }
   ]
-}
+},
 ```
 
 ## `spectrum:fill_potion_fillable`
