@@ -13,13 +13,10 @@
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks-&-Servers)
 + [Adjusting Progression](https://github.com/DaFuqs/Spectrum/wiki/Adjusting-Progression)
 + [Advancement Criteria](https://github.com/DaFuqs/Spectrum/wiki/Advancement-Criteria)
-+ [1.7.x: Patchouli Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages)
-+ [1.7.x: Patchouli Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Recipe-Pages)
-+ [1.8.x: Modonomicon Pages](https://github.com/DaFuqs/Spectrum/wiki/Modonomicon-Pages)
-+ [1.8.x: Modonomicon Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Modonomicon-Recipe-Pages)
++ [Modonomicon Pages](https://github.com/DaFuqs/Spectrum/wiki/Modonomicon-Pages)
++ [Modonomicon Recipe Pages](https://github.com/DaFuqs/Spectrum/wiki/Modonomicon-Recipe-Pages)
 + [Commands](https://github.com/DaFuqs/Spectrum/wiki/Commands)
 + [Type Specific Predicates](https://github.com/DaFuqs/Spectrum/wiki/Type-Specific-Predicates)
-+ [JsonNBT](https://github.com/DaFuqs/Spectrum/wiki/JsonNBT)
 
 <u><b>For Map Makers</b></u>
 + [Preservation Blocks](https://github.com/DaFuqs/Spectrum/wiki/Preservation-Blocks)
