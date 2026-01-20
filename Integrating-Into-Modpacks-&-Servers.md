@@ -15,11 +15,5 @@ Before adjusting recipes to better fit the pack, please read the chapter [Adjust
 - If the recipe is associated with any displayed advancements, remove that too. Your players will be unable to complete it and be will confused -- rightfully so
 - Check if any of the advancements you modified/removed are associated in other (hidden) advancements. You will need to add replacements there and switch them to functional ones
 
-# Server Hosters
-- Fixing weather / daylight cycle or settings to always skip the night will prevent users from getting some necessary resources (like very low `/gameRule sleepPlayerPercentage` values)
-
-# Frequent Problems
-- If you find that Spectrum's guidebook has all entries unlocked from the start, some mod did bad stuff to Patchouli. (`java.lang.NullPointerException: Cannot read field "entries" because "this.contents" is null`). Try to find out which mod did it by disabling mods with a Patchouli book one by one and open an issue on their issue tracker to get it fixed. There is nothing we can do about it.
-  * Previous offenders: Besmirchment
-- Check if the biome composition allows for spawning of all of Spectrum's ores and plants. Especially tricky is the generation of Quitotic Reeds: they require shallow water in swamps with clay, like vanilla has. Does any one of the mods in the pack make the generation of these plants hard or impossible? Try bumping up generation chances in the Spectrum config
-  * Previous offenders: Terralith
+# Server Admins
+- Fixed weather / daylight cycle or settings to always skip the night will prevent users from getting some necessary resources (like very low `/gameRule sleepPlayerPercentage` values)
