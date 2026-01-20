@@ -39,7 +39,6 @@
 + [Fluid Ingredients](https://github.com/DaFuqs/Spectrum/wiki/Fluid-Ingredients)
 
 <u><b>Loot Tables</b></u>
-+ [New Loot Conditions](https://github.com/DaFuqs/Spectrum/wiki/New-Loot-Conditions)
 + [New Loot Functions](https://github.com/DaFuqs/Spectrum/wiki/New-Loot-Functions)
 
 <u><b>More Customisation</b></u>
