@@ -7,10 +7,7 @@ You can specify additional simulations, or edit existing ones, by placing json f
 * `(Identifier) budding_block`: The id of a block that should be searched around of
 * `(Identifier[]) valid_neighbor_blocks`: List of blocks that should be counted next to each `budding_block`
 * `(int) ticks_for_compensation_loot_per_valid_neighbor`: The amount of ticks per found valid block it takes to generate compensation loot. Adjusted to match the `randomTickSpeed` gamerule. Vanilla amethyst roughly grows a finished Cluster every ~10.000 ticks with default `randomTickSpeed` of 3
-* `{} compensated_loot`:
-  * `(Identifier) item`: The item to give
-  * `(int) count`: The number of items to give
-  * `(String) nbt`: An nbt string for the result
+* `(ItemStack) compensated_loot`: the stack to generate
 
 ## Growth Estimates (`ticks_for_compensation_loot_per_valid_neighbor`)
 For Vanilla's amethyst:
@@ -37,7 +34,7 @@ This results in
   ],
   "ticks_for_compensation_loot_per_valid_neighbor": 10000,
   "compensated_loot": {
-    "item": "minecraft:amethyst_shard",
+    "id": "minecraft:amethyst_shard",
     "count": 2
   }
 }
