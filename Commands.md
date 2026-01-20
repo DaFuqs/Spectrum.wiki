@@ -34,6 +34,10 @@ Dumps all entries of all registries to a subfolder called `registry_dump`, one f
 Required permission level: 2
 Dumps all entries of all tags to a subfolder called `tag_dump`.
 
+## `/spectrum list_item_tags <<item>>`
+Required permission level: 0
+Prints all the items tags. Defaults to the players main hand
+
 ## `/spectrum primordial_fire <<targets>> <<duration in ticks>>`
 Required permission level: 2
 
