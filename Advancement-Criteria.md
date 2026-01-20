@@ -23,7 +23,7 @@ All of Spectrum's fluids support [recipes for throwing items into them](https://
     "trigger": "spectrum:fluid_dipping",
     "conditions": {
       "fluid": {
-        "tag": "spectrum:liquid_crystal"
+        "fluids": "#spectrum:liquid_crystal"
       }
     }
   }
@@ -56,7 +56,6 @@ Triggered when a block is broken by a player.
 ### Properties
 * `(BrokenBlockPredicate) broken_block`:
   * `(Identifier[]) blocks`: A list of block identifiers
-  * `(Identifier) tag`: A block tag identifier
   * `(StatePredicate) state`: A block state predicate
 
 ### Example
@@ -90,6 +89,7 @@ Triggered each time an item is smelted in the Cinderhearth
 ### Properties
 * `(ItemPredicate) input`: The item that was smelted
 * `(ItemPredicate) output`: The item that was given as output. If there are > 1 outputs this Criterion is triggered once for every output
+* `(IntRange) gained_experience` : How much XP the smelting process rewarded. Gets validated even if there is no Knowledge Orb in the Cinderhearth
 * `(IntRange) speed_multiplier` : When Magenta was supplied, the multiplier for how much faster the recipe was smelted (default: 1.0. 0.5: twice as fast)
 * `(IntRange) yield_multiplier`: When Light Blue Ink was supplied, how many times the output was generated in this one cycle
 * `(IntRange) efficiency_multiplier`: When Black was supplied, the divisor for the efficiency of smelting
@@ -98,14 +98,11 @@ Triggered each time an item is smelted in the Cinderhearth
 ### Example
 ```json
 "criteria": {
-  "smelted_raw_iron_in_cinderhearth": {
+  "smelted_in_cinderhearth_with_yield_upgrades": {
     "trigger": "spectrum:cinderhearth_smelting",
     "conditions": {
-      "input": {
-        "item": "minecraft:raw_iron"
-      },
       "yield_multiplier": {
-        "min": 2.0
+        "min": 1
       }
     }
   }
@@ -116,7 +113,7 @@ Triggered each time an item is smelted in the Cinderhearth
 Triggered when a Crystal Apothecary that was placed by the player harvests a block in the `#crystal_apothecary_harvestable` block tag.
 
 ### Properties
-* `(ItemPredicate) item`: A ItemStack that was dropped as the result of the harvesting
+* `(ItemPredicate) item`: The harvested ItemStack put into the Crystal Apothecary's inventory
 
 ### Example
 ```json
@@ -125,7 +122,7 @@ Triggered when a Crystal Apothecary that was placed by the player harvests a blo
     "trigger":"spectrum:collect_using_crystal_apothecary",
     "conditions": {
       "item": {
-        "tag": "spectrum:gemstone_shards"
+        "items": "#spectrum:gemstone_shards"
       }
     }
   }
@@ -133,7 +130,7 @@ Triggered when a Crystal Apothecary that was placed by the player harvests a blo
 ```
 
 ## Build Multiblock: `spectrum:completed_multiblock`
-Triggered by Spectrum's implementation of Patchouli's multiblock system. Triggers when a multiblock structure successfully matches the construction of one of Spectrum's multiblocks.
+Triggered by Spectrum's implementation of Modonomicon's multiblock system. Triggers when a multiblock structure successfully matches the construction of one of Spectrum's multiblocks.
 
 ### Properties
 * `(Identifier) multiblock_identifier`: The completed multiblock
@@ -151,10 +148,10 @@ Triggered by Spectrum's implementation of Patchouli's multiblock system. Trigger
 ```
 
 ## Pressing the button in a dedicated guidebook page: `spectrum:confirmation_button_pressed`
-Spectrum adds a custom page for Patchouli (Spectrum's guidebook API) that can be used to request a confirmation from a player.
+Spectrum adds a custom page for Modonomicon (Spectrum's guidebook API) that can be used to request a confirmation from a player.
 You can use this page to require interaction with the player, like confirming if they have read a specific entry.
 
-See [Patchouli Confirmation Button Page](https://github.com/DaFuqs/Spectrum/wiki/Patchouli-Pages#confirmation-button)
+See [Modonomicon Confirmation Button Page](https://github.com/DaFuqs/Spectrum/wiki/Modonomicon-Pages#confirmation-button)
 
 ## Fusion Shrine Crafting: `spectrum:crafted_with_fusion_shrine`
 Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting-spectrumcrafted_with_pedestal), this criterion is evaluated when a Fusion Shrine finishes crafting. The receiver is always the last player that interacted with the shrine.
@@ -186,6 +183,7 @@ Spectrum's main crafting block is the Pigment Pedestal. This criterion is trigge
 
 ### Properties
 * `(ItemPredicate[]) items`: A list of items that the crafted ItemStack is evaluated against
+* `(LocationPredicate) location`: The pos of the Pedestal
 * `(IntRange) gained_experience`: The experience rewarded for crafting that recipe
 * `(IntRange) crafting_duration_ticks`: The length of the crafting process, in ticks
 
@@ -220,9 +218,7 @@ Analog to [`spectrum:crafted_with_pedestal`](#pedestal-crafting-spectrumcrafted_
     "conditions": {
       "items": [
         {
-          "items": [
-            "spectrum:budding_onyx"
-          ]
+          "items": "spectrum:budding_onyx"
         }
       ]
     }
@@ -235,7 +231,7 @@ Triggered each time a block on the Crystallarieum advances a step. Triggers for 
 
 ### Properties
 * `(BlockPredicate) grown_block`: The newly grown block
-* `(ItemPredicate) used_catalyst`: The item used as catalyst
+* `(ItemPredicate) used_catalyst`: The stack used as catalyst
 
 ### Example
 ```json
@@ -244,7 +240,7 @@ Triggered each time a block on the Crystallarieum advances a step. Triggers for 
     "trigger":"spectrum:crystallarieum_growing",
     "conditions": {
       "grown_block": {
-        "block": "spectrum:bismuth_cluster"
+        "blocks": "spectrum:bismuth_cluster"
       }
     }
   }
@@ -266,14 +262,19 @@ Experience is supplied via Knowledge Gems.
   "crafted_resonance_book": {
     "trigger": "spectrum:enchanter_crafting",
     "conditions": {
-      "item": [
-        "item": "minecraft:enchanted_book",
-        "enchantments": [
-          {
-            "enchantment": "spectrum:resonance"
-          }
-        ]
-      ]
+      "item": {
+        "items": "minecraft:enchanted_book",
+        "predicates": {
+          "minecraft:stored_enchantments": [
+            {
+              "enchantments": "spectrum:resonance",
+              "levels": {
+                "min": 1
+              }
+            }
+          ]
+        }
+      }
     }
   }
 }
@@ -307,19 +308,20 @@ Triggered every time a recipe of type `spectrum:enchantment_upgrade` is crafted.
 Note that the target levels can exceed vanilla max level limits, as long as the player has the required progression and it specified that way in the recipe's json file.
 
 ### Properties
-* `(Identifier) enchantment_identifier`: The output item after all enchantments have been applied
-* `(IntRange) enchantment_level`: The resulting enchantment level
+* `(EnchantmentPredicate) enchantments`: The enchantment after it was upgraded
 * `(IntRange) spent_experience`: The amount of experience used
 
 ### Example
 ```json
 "criteria": {
-  "requirement": {
+  "upgraded_enchanted_book_to_fortune4": {
     "trigger": "spectrum:enchantment_upgraded",
     "conditions": {
-      "enchantment_identifier": "minecraft:fortune",
-      "enchantment_level": {
-        "min": 4
+      "enchantments": {
+        "enchantments": "minecraft:fortune",
+        "levels": {
+          "min": 4
+        }
       }
     }
   }
@@ -346,7 +348,7 @@ This advancement criterion does *not* trigger for the vanilla fishing rod, or on
     "trigger": "spectrum:fishing_rod_hooked",
     "conditions": {
       "fluid": {
-        "tag": "minecraft:lava"
+        "fluids": "#minecraft:lava"
       }
     }
   },
@@ -364,7 +366,8 @@ Triggered every time a player breaks a block using Spectrumls Inertia enchantmen
 This enchantment is an alternative to efficiency. Instead giving a flat bonus to block breaking speed, it gets faster and faster the more blocks of the same type the player breaks.
 
 ### Properties
-* `(StatePredicate) state`: The block state that was broken
+* `(Block)`: The broken block
+* `(StatePredicate) state`: The broken block state
 * `(IntRange) amount`: The amount of continuous blocks broken of the same type. Includes the now broken block (so always > 0)
 
 ### Example
@@ -407,7 +410,7 @@ Triggered each time the stored energy inside a Pigment Palette/Ink Flask/... has
 * `(ItemPredicate) item`: The item that was changed
 * `(ColorPredicate) change_color`: The color that was stored / drained
   * `(String)`: The name of one of the 16 colors
-* `(LongRange) change_range`: The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
+* `(LongRange) change_amount`: The total amount of energy stored / drained in that single transaction. Positive if stored, negative if drained.
 
 ### Example 1: filling any container
 ```json
@@ -451,7 +454,7 @@ Triggered each time the player deals a killing blow to an entity while having a 
   "killed_entity_with_jeopardant_and_half_a_heart": {
     "trigger": "spectrum:jeopardant_kill",
     "conditions": {
-      "lives_left": {
+      "health": {
         "max": 1
       }
     }
@@ -468,8 +471,13 @@ Triggered for the player that placed down a memory, when a creature emerges from
 ### Example
 ```json
 "criteria": {
-  "hatch_any": {
-    "trigger":"spectrum:memory_manifesting"
+  "hatch_egg_laying_wooly_pig": {
+    "trigger":"spectrum:memory_manifesting",
+    "conditions": {
+      "manifested_entity": {
+        "type": "spectrum:egg_laying_wooly_pig"
+      }
+    }
   }
 }
 ```
@@ -503,10 +511,12 @@ Also triggers when a Potion Pendant is filled with a new new effect. In that cas
 * `(ItemPredicate) item`: An item that the brewed ItemStack is evaluated against
 * `(ItemPredicate) reagent`: An item that every used reagent is evaluated against (any match)
 * `(EntityEffectPredicate) effects`: The list of effect identifiers of the potion
+* `(IntRange) brewed_count`: How many items were brewed
 * `(IntRange) highest_amplifier`: The highest amplifier of all effects of the potion
 * `(IntRange) longest_duration`: The longest duration of all effects of the potion
 * `(IntRange) effect_count`: The total count of effects
 * `(IntRange) unique_effect_count`: The total count of unique effects
+* `(Subobject consisting of make_splashing, make_lingering, no_particles, unidentifiable, make_effects_beneficial, make_effects_harmful, potent_decreasing_effect, negate_decreasing_duration, random_color, severe (Boolean) & additional_effects (List of Status Effects)) reagent_flags`: Effects applied via reagents
 
 ### Example
 ```json
@@ -531,6 +541,15 @@ Also triggers when a Potion Pendant is filled with a new new effect. In that cas
           }
         }
       ]
+    }
+  },
+  "brew_potion_with_beneficial_and_harmful_reagents_in_potion_workshop": {
+    "trigger": "spectrum:potion_workshop_brewing",
+    "conditions": {
+      "reagent_flags": {
+        "make_effects_harmful": true,
+        "make_effects_beneficial": true
+      }
     }
   }
 }
@@ -618,33 +637,9 @@ Triggered each time the player interacts with a Titration Barrel which was seale
     "conditions": {
       "items": [
         {
-          "items": [
-            "spectrum:suspicious_brew"
-          ]
+          "items": "spectrum:suspicious_brew"
         }
       ]
-    }
-  }
-}
-```
-
-## Item dropped by using the Treasure Hunter enchantment: `spectrum:treasure_hunter_drop`
-Triggers when killing an entity with a Treasure Hunter enchanted tool and a Treasure Hunter-specific drop happens.
-
-### Properties
-* `(ItemPredicate) dropped_item`: The ItemStack dropped via the Treasure Hunter enchantment
-
-### Example
-```json
-"criteria": {
-  "dropped_any_head": {
-    "trigger": "spectrum:treasure_hunter_drop",
-    "conditions": {
-      "dropped_item": {
-        "items": [
-          "spectrum:mob_heads"
-        ]
-      }
     }
   }
 }
@@ -692,7 +687,7 @@ Every upgrade grants the player a bonus to one of that structures properties dep
     "conditions": {
       "count": 4
       "block": {
-        "tag": "spectrum:pedestals"
+        "blocks": "#spectrum:pedestals"
       }
     }
   }
@@ -740,7 +735,7 @@ Triggered when a Pigment Pedestal's inventory gets items added or removed with t
     "trigger": "spectrum:pedestal_recipe_calculated",
     "conditions": {
       "crafting_duration_ticks": {
-        "min": 1200
+        "min": 1201
       }
     }
   }
@@ -753,7 +748,6 @@ Triggered when a Pigment Pedestal's inventory gets items added or removed with t
 ### Properties
 none
 
-
 ### Example
 ```json
 "criteria": {
@@ -764,20 +758,24 @@ none
 ```
 
 
-## Drinking tea with a scone in the hotbar: `spectrum:consumed_tea_with_scone`
-Teas and Scones synergise in a way, that when the player drinks tea and has a Scone in the hotbar, the Scone is automatically consumed, giving its usual effects plus greatly boosting the teas effect.
+## Drinking tea with a scone in the hotbar: `spectrum:consumed_paired_food`
+Teas and Scones synergise in a way, that when the player drinks tea and has a Scone in the hotbar, the Scone is automatically consumed, giving its usual effects plus greatly boosting the teas effect. It uses a item component that you can attach to basically everything, actually!
 
 ### Properties
-* `(ItemPredicate) tea_items`: The tea that got drunk
-* `(ItemPredicate) scone_items`: The scone that got automatically consumed
+* `(ItemPredicate) consumed_item`: The item that the player actively consumed
+* `(ItemPredicate) paired_item`: The additional item that automatically got consumed
 
 ### Example
 ```json
 "criteria": {
   "drank_any_tea_with_scone": {
-    "trigger": "spectrum:consumed_tea_with_scone",
-    "conditions": { }
-  },
+    "trigger": "spectrum:consumed_paired_food",
+    "conditions": {
+      "paired_item": {
+        "item": "spectrum:scone"
+      }
+    }
+  }
 }
 ```
 
@@ -832,10 +830,12 @@ This one is a bit more complicated. In short, a Preservation Controller stores a
 ### Example
 ```json
 "criteria": {
-  "trigger": "spectrum:preservation_check",
-  "conditions": {
-	"check_name": "enter_color_mixing_puzzle_structure",
-	"check_passed": true
+  "entered_color_mixing_structure": {
+    "trigger": "spectrum:preservation_check",
+    "conditions": {
+      "check_name": "enter_color_mixing_puzzle_structure",
+      "check_passed": true
+    }
   }
 }
 ```
