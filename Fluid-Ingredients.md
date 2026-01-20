@@ -16,5 +16,5 @@ The syntax is exactly the same as vanilla ingredients that match items.
 ```json
 {
   "tag": "c:milk"
-},
+}
 ```
