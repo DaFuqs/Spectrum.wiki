@@ -1,6 +1,6 @@
 The Crystallarieum can be best described as a player created, ink-powered artificial Budding Block. In contrast to normal Budding Blocks, this one can only grow Resources on it's top, but it can grow a a wide range of crystal materials (chemically speaking, refined metals are crystals, too!)
 
-![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/crystallarieum_growing.png?raw=true)
+![Crystallarieum Growing](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/crystallarieum_growing.png?raw=true)
 
 ## Properties
 | Entry                    | Type                         | Default | Description                                                                                                                                                                                                                                                             |
