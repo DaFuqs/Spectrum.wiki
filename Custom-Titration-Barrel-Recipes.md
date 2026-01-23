@@ -1,6 +1,6 @@
 The Titration Barrel is mainly used to create all kinds of builtin recipes that require fermenting in a way. It's special mechanic is that is runs on real-life, instead of ingame time, making it's recipes time-gated and requiring some patience. The Titration Barrel can fit up to 64 items in total, distributed over up to 5 different stacks. To start the crafting process, it has to be sealed with a single Colored Plank, which is consumed.
 
-![Titration Barrel Fermenting](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/titration_barrel_fermenting.png?raw=true)
+![Titration Barrel Fermenting](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/titration_barrel_fermenting.png?raw=true)
 
 NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that adds rice and you want to add Sake), please gate the recipe behind the advancement `"spectrum:milestones/confirmed_drinking_age"`. This hidden advancement only unlocks for people that confirmed they are of legal drinking age within the guidebook.
 
