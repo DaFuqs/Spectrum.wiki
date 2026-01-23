@@ -3,7 +3,7 @@ Spectrum's guidebook "Colorful World" is powered by Modonomicon starting with Sp
 ## Display a button that opens an url
 
 
-![Link Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_link_page.png?raw=true)
+![Link Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/link.png?raw=true)
 
 ### Example
 ```json
@@ -15,33 +15,10 @@ Spectrum's guidebook "Colorful World" is powered by Modonomicon starting with Sp
 }
 ```
 
-
-## Displaying a an ingredient or item with nbt
-
-
-![Nbt Spotlight Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_nbt_spotlight_page.png?raw=true)
-
-### Example
-```json
-{
-  "type": "spectrum:nbt_spotlight",
-  "item": {
-	"item": "spectrum:memory",
-	"nbt": {
-	  "EntityTag": {
-		"id": "minecraft:fox"
-	  },
-	  "TicksToManifest": 20
-	}
-  },
-  "text": "book.spectrum.guidebook.memories.page0.text"
-}
-```
-
 ## Displaying a list of items
 Displays a list of items, 6 per line in up to 8 rows (less when you use text or a title).
 
-![Collection Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_collection_page.png?raw=true)
+![Collection Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/collection.png?raw=true)
 
 ### Example
 ```json
@@ -64,7 +41,7 @@ Spectrum uses this page in its guidebooks "idea" pages, to allow players to buy 
 
 Cost should always be set to never feel grindy to the player, just acting as a small fee to encourage discovering more by themselves.
 
-![Idea Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_idea_page.png?raw=true)
+![Idea Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/idea.png?raw=true)
 
 ### Example
 ```json
@@ -86,7 +63,7 @@ Displays any kind of image you supply it with by snipping out a part of a textur
 For that it needs that texture's location (`resource_path`), the size of that image (`resource_width` & `resource_height`), the starting point (`texture_x` & `texture_y`), as well as it's size (`texture_width` & `texture_height`).
 Also takes a `text` property to display text below the image.
 
-![Snippet Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_snippet_page.png?raw=true)
+![Snippet Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/snippet.png?raw=true)
 
 ### Example
 ```json
@@ -109,7 +86,7 @@ Also takes a `text` property to display text below the image.
 ## Status Effect
 Displays the framed icon of a status effect and some text.
 
-![Status Effect Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_status_effect_page.png?raw=true)
+![Status Effect Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/status_effect.png?raw=true)
 
 ### Example
 ```json
@@ -127,7 +104,7 @@ Automatically generates a checklist based on the advancements the player has.
 
 The `checklist` tag consists of a map of advancements to text. Advancements that the player has are displayed with strikethrough and a checkmark.
 
-![Checklist Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_checklist_page.png?raw=true)
+![Checklist Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/checklist.png?raw=true)
 
 ### Example
 ```json
@@ -164,7 +141,7 @@ Displays a page containing a button that triggers an advancement criterion when 
 * `button_text_confirmed`: The button's text when pressed/player has the advancement
 * `confirmation`: The name of the checked advancements criterion that will be unlocked pressing the button
 
-![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/book_confirmation_button_page.png?raw=true)
+![Confirmation Button Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/confirmation_button.png?raw=true)
 
 ### Example
 The book page:
