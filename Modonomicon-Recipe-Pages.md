@@ -22,7 +22,7 @@ Recipe page types:
  - `spectrum:spirit_instiller_crafting`
  - `spectrum:titration_barrel_fermenting`
 
-![Item Crushing Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_item_crushing_page.png?raw=true)#
+![Item Crushing Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/item_crushing_recipes.png?raw=true)
 
 They all follow the same format:
 ```json
@@ -43,7 +43,7 @@ Some recipe pages can also display two recipes in one page, namely:
 - `spirit_instiller_crafting`
 - `titration_barrel_fermenting`
 
-![Titration Page](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/book_titration_page.png?raw=true)
+![Titration Page](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/guidebook_pages/titration_recipes.png?raw=true)
 
 ```json
 {
