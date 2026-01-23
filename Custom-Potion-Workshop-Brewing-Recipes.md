@@ -4,7 +4,7 @@ The Potion Workshop is Spectrums Way of creating various Potions and Tipped Arro
 * Players can choose from a wide range of Reagents to increase the properties of their Potions
 * Cheaper Creation of Tipped Arrows, more similar to Bedrock Edition efficiency
 
-![Potion Workshop Brewing](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/potion_workshop_brewing.png?raw=true)
+![Potion Workshop Brewing](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/potion_workshop_brewing.png?raw=true)
 
 ## Properties
 | Entry                          | Type                     | Default | Description                                                                                                                                                                                                                                                                                                         |
