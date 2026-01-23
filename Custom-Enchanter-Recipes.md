@@ -53,7 +53,7 @@ The Enchanter requires a structure with 8 Item Bowls, making the input 9 items, 
   ],
   "result": {
     "item": "minecraft:enchanted_book",
-    "nbt": "{StoredEnchantments: [{id: \"spectrum:autosmelt\", lvl: 1s}]}"
+    "components": [...]
   },
   "required_advancement": "spectrum:unlocks/enchantments/autosmelt"
 }
