@@ -1,6 +1,6 @@
 At the start of Midgame, the player gets introduced to Spectrums energy system, Ink. Ink comes in all 16 Minecraft colors and is used to power most of Spectrums tools and apparati. Converting items to Ink is done in the Color Picker.
 
-![Ink Converting](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/color_picker.png?raw=true)
+![Ink Converting](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/color_picker.png?raw=true)
 
 ## Properties
 | Entry                | Type                   | Default | Description                                                                                                                                                                                                                                                             |
