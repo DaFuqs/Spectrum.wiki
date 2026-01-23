@@ -1,6 +1,6 @@
 Depending on the recipe tier, the Pigment Pedestal requires a structure built around it. To craft the Pigment Pedestal always requires an active Redstone signal.
 
-![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/pigment_pedestal.png)
+![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/pigment_pedestal.png?raw=true)
 
 ## Pedestal Tiers
 ![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/pedestal_guis.png)
