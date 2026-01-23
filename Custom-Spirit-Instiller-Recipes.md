@@ -1,6 +1,6 @@
 The Spirit Instiller is a Structure unlocked in Midgame. The structure features two item bowls to put items into and the Spirit Instiller itself, which holds another item. Lore-wise the Spirit Instiller is used to combine the two items in the Item Bowls using the center item on the Spirit Instiller itself.
 
-![Spirit Instiller Crafting](https://github.com/DaFuqs/Spectrum/blob/1.20.1-main/images/wiki/spirit_instiller_crafting.png?raw=true)
+![Spirit Instiller Crafting](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/spirit_instiller_crafting.png?raw=true)
 
 ## Properties
 
