@@ -3,7 +3,7 @@ Depending on the recipe tier, the Pigment Pedestal requires a structure built ar
 ![Pigment Pedestal Crafting](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/recipe/pigment_pedestal.png?raw=true)
 
 ## Pedestal Tiers
-![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/raw/1.20.1-main/images/wiki/pedestal_guis.png)
+![Pigment Pedestal GUIs](https://github.com/DaFuqs/Spectrum/blob/wiki_resources/images/about/pedestal_guis.png?raw=true)
 The four different Pigment Pedestal tiers can be recognized by their different borders and shown gemstone shards in their GUI
 
 1. `basic`: Cyan, Magenta and Yellow pedestal variants
