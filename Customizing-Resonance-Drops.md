@@ -2,7 +2,7 @@ Resonance is an enchantment valid for mining tools, which unlocks in the late ga
 - `spectrum:drop_self`: Allows silk-touch like behavior with the ability to copy block entity or block state data
 - `spectrum:modify_drops`: Allows the conversion of drops to a whole other item type
 
-You can specify resonance drop modifications by placing json files in the directory `<data_pack_or_mod_name>/resonance_drops/`. Mods are able to add their own processors by calling `ResonanceDropProcessors.register()`.
+You can specify resonance drop modifications by placing json files in the directory `<data_pack_or_mod_name>/resonance_processor/`. Mods are able to add their own processors by calling `ResonanceDropProcessors.register()`.
 
 # `spectrum:drop_self`: Highly configurable Silk Touch
 Making the block drop itself - even ones that can not be harvested via Silk Touch. You can also specify to copy block entity or block state data.
@@ -61,12 +61,9 @@ When a block in the `minecraft:signs` tag is broken with Resonance, various kind
     "tag": "minecraft:signs"
   },
   "nbt_to_copy": [
-    "GlowingText",
-    "Color",
-    "Text1",
-    "Text2",
-    "Text3",
-    "Text4"
+    "front_text",
+    "back_text",
+    "is_waxed"
   ]
 }
 ```
