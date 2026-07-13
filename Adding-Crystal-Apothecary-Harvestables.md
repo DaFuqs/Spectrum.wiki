@@ -1,7 +1,7 @@
 The Crystal Apothecary is a functional block that automatically harvests blocks in it's vicinity. Making blocks harvestable is as simple as adding them to the `spectrum:crystal_apothecary_harvestable` block tag.
 There is another functionality to the Crystal Apothecary, though: It can simulate block growth in unloaded chunks (mainly intended, but not limited to for gemstone cluster type blocks). Whenever a Crystal Apothecary get's loaded it checks how long it was unloaded, checks it's surroundings and tries to estimate, for example, how much Amethyst would have been grown in a geode, based on the amount of budding blocks & blocks next to them that match certain criteria (where Amethyst Clusters could grow).
 
-You can specify additional simulations, or edit existing ones, by placing json files in the directory `<data_pack_or_mod_name>/crystal_apothecary_simulations/`.
+You can specify additional simulations, or edit existing ones, by placing json files in the directory `<data_pack_or_mod_name>/crystal_apothecary_simulation/`.
 
 ## Properties:
 * `(Identifier) budding_block`: The id of a block that should be searched around of
