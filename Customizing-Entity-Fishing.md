@@ -2,7 +2,7 @@ Spectrum's Fishing Rods (in addition to being able to fish in more than just wat
 
 You can specify which entities are fished by placing json files in the directory `<data_pack_or_mod_name>/entity_fishing/`.
 
-# Properties:
+# Properties
 * `{} location`: Predicates that have to pass for this fishing entry to evaluate
   * `(FluidPredicate) fluid`: The fluid that can contain fishable entities (as via fluid id or fluid tag).
   * `(BiomePredicate) biome`: The biomes in which these entities can be fished.
