@@ -47,6 +47,8 @@
 + [Adding Resonance Drops](https://github.com/DaFuqs/Spectrum/wiki/Customizing-Resonance-Drops)
 + [Adding Crystal Apothecary Harvestables](https://github.com/DaFuqs/Spectrum/wiki/Adding-Crystal-Apothecary-Harvestables)
 + [Adding Particle Spawner Particles](https://github.com/DaFuqs/Spectrum/wiki/Adding-Particle-Spawner-Particles)
++ [Adding Color Mappings](https://github.com/DaFuqs/Spectrum/wiki/Color-Mappings)
++ [Adding Geode Ores](https://github.com/DaFuqs/Spectrum/wiki/Geode-Ores)
 
 <u><b>For Contributors
 + [Miscellaneous](https://github.com/DaFuqs/Spectrum/wiki/For-Contributors)
