@@ -3,7 +3,7 @@ Spectrum's progression is a fragile little thing. Because it is so intertwined, 
 - Do not disable any Spectrum advancements unless you know what you do. Spectrum's entire progression system is based on advancements. Removing/locking advancements will lock players out of almost the entire mod
 - Make sure the Overworld generates Citrine and Topaz geodes. You are able to tweak the generation heights and frequency in the respective placed features. Otherwise, players would not be able to progress after just a few hours of play time.
   * The default values are perfectly fine for the vanilla terrain generator
-- Make sure the world generates swamp, ocean and plains biomes and that finding them is not too hard. Otherwise, add suitable alternatives in the mods config.
+- Make sure the world generates swamp, ocean and plains biomes and that finding them is not too hard. Otherwise, add suitable alternatives that are tagged as swamp/ocean.
 - Using only 1-high flat bedrock world bottoms is discouraged. While it does not make the mod impossible to finish, it makes it quite a bit harder for players to get certain materials
 - Check for recipe conflicts. Since Spectrum uses its own recipe types 99% of the time you will me mostly fine. The critical things are the smelting/blast furnace recipes for Polished Calcite and Polished Basalt blocks, as well as the 3x3 Amethyst blocks.
   * Known conflicts: Consistency+
