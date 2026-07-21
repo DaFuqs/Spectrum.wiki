@@ -1,5 +1,6 @@
 # Modpack Makers
 Spectrum's progression is a fragile little thing. Because it is so intertwined, there is some stuff to look out for when creating a modpack. Here is a small checklist of the most essential stuff to look out for:
+- Do not disable any Spectrum advancements unless you know what you do. Spectrum's entire progression system is based on advancements. Removing/locking advancements will lock players out of almost the entire mod
 - Make sure the Overworld generates Citrine and Topaz geodes. Adjust the generation heights and frequency in the config. Otherwise, players would not be able to progress after just a few hours of play time.
   * The default values are perfectly fine for the vanilla terrain generator
 - Make sure the world generates swamp, ocean and plains biomes and that finding them is not too hard. Otherwise, add suitable alternatives in the mods config.
