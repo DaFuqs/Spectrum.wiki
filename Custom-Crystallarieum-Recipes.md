@@ -33,28 +33,69 @@ The player can optionally supply Quitoxic Powder to make this growth process 3x 
 ```
 {
   "type": "spectrum:crystallarieum_growing",
+  "fluid_medium": {
+    "fluid": "spectrum:liquid_crystal"
+  },
+  "additional_recipe_manager_results": [
+    {
+      "count": 1,
+      "id": "spectrum:pure_iron"
+    }
+  ],
+  "catalysts": [
+    {
+      "consume_chance_per_second": 0.2,
+      "growth_acceleration_mod": 4.0,
+      "ingredient": {
+        "item": "minecraft:iron_nugget"
+      },
+      "ink_consumption_mod": 0.5
+    },
+    {
+      "consume_chance_per_second": 0.05,
+      "growth_acceleration_mod": 8.0,
+      "ingredient": {
+        "item": "spectrum:bedrock_dust"
+      },
+      "ink_consumption_mod": 2.0
+    },
+    {
+      "consume_chance_per_second": 0.02,
+      "growth_acceleration_mod": 1.5,
+      "ingredient": {
+        "item": "spectrum:neolith"
+      },
+      "ink_consumption_mod": 0.25
+    }
+  ],
+  "growth_stage_states": [
+    {
+      "Name": "spectrum:small_iron_bud",
+      "Properties": {
+        "facing": "up",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "Name": "spectrum:large_iron_bud",
+      "Properties": {
+        "facing": "up",
+        "waterlogged": "false"
+      }
+    },
+    {
+      "Name": "spectrum:iron_cluster",
+      "Properties": {
+        "facing": "up",
+        "waterlogged": "false"
+      }
+    }
+  ],
   "ingredient": {
     "item": "minecraft:raw_iron"
   },
-  "growth_stage_states": [
-    "spectrum:small_iron_bud",
-    "spectrum:medium_iron_bud",
-    "spectrum:large_iron_bud",
-    "spectrum:iron_cluster"
-  ],
-  "seconds_per_growth_stage": 800,
   "ink_color": "spectrum:brown",
-  "ink_per_second": 10,
-  "grows_without_catalyst": true,
-  "catalysts": [
-    {
-      "ingredient": {
-        "item": "spectrum:quitoxic_powder"
-      },
-      "growth_acceleration_mod": 3.0,
-      "ink_consumption_mod": 0.5,
-      "consume_chance_per_second": 0.04
-    }
-  ]
+  "ink_cost_tier": 2,
+  "seconds_per_growth_stage": 60
 }
 ```
