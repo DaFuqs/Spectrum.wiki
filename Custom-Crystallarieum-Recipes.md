@@ -18,7 +18,7 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 | fluid                             | fluid ingredient             |         | The fluid that needs to be in the Crystallarieum                                                                                                                                                                                                                                                                                                            |
 | additional_recipe_manager_results | ItemStack list               | empty   | A list of ItemStacks, that shows up as outputs in recipe managers. If the recipe handles crystal cluster blocks, for example, you want to add the drops of the grown cluster blocks in here so the users can find them with their "how can I get that block" keybind in the recipe viewers. This has no gameplay relevance, but is a nice QoL thing for your players. |
 
-### Crystallarieum Catalysts
+### Crystallarieum Additives
 | Entry                     | Type       | Default | Description                                                                                 |
 |---------------------------|------------|---------|---------------------------------------------------------------------------------------------|
 | ingredient                | ingredient |         | The ingredient that is used as catalyst                                                     |
