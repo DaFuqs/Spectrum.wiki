@@ -22,11 +22,11 @@ _Upgrading to those levels will be not possible until the player unlocked the ad
 
 ### Enchantment Level Entry
 
-| Entry      | Type            | Description                                                          |
-|------------|-----------------|----------------------------------------------------------------------|
-| item       | item_identifier | The item identifier required in the Item Bowls (no tags allowed)     |
-| item_count | int             | The total item count required in the Item Bowls                      |
-| experience | int             | The experience consumed from the Knowledge Gem for this upgrade step |
+| Entry                     | Type            | Description                                                          |
+|---------------------------|-----------------|----------------------------------------------------------------------|
+| ingredient                | ingredient      | The ingredient required in the Item Bowls                            |
+| ingredient_count_per_bowl | int             | The item count required per Item Bowl (total of 8 bowls)             |
+| experience                | int             | The experience consumed from the Knowledge Gem for this upgrade step |
 
 ## Example: Upgrade path for enchanted books with the "Treasure Hunter" enchantment.
 Note that there are four level specifications, for levels 1 => 2, 2 => 3, 3 => 4, and 4 => 5.
@@ -37,24 +37,32 @@ Note that there are four level specifications, for levels 1 => 2, 2 => 3, 3 => 4
   "enchantment": "spectrum:treasure_hunter",
   "levels": [
     {
-      "experience": 200,
-      "item": "spectrum:light_blue_pigment",
-      "item_count": 8
+      "ingredient": {
+        "item": "spectrum:light_blue_pigment"
+      },
+      "ingredient_count_per_bowl": 2,
+      "experience": 400
     },
     {
-      "experience": 400,
-      "item": "spectrum:light_blue_pigment",
-      "item_count": 32
+      "ingredient": {
+        "item": "spectrum:light_blue_pigment"
+      },
+      "ingredient_count_per_bowl": 4,
+      "experience": 800
     },
     {
-      "experience": 2000,
-      "item": "spectrum:light_blue_pigment",
-      "item_count": 128
+      "ingredient": {
+        "item": "spectrum:light_blue_pigment"
+      },
+      "ingredient_count_per_bowl": 8,
+      "experience": 1600
     },
     {
-      "experience": 10000,
-      "item": "spectrum:light_blue_pigment",
-      "item_count": 512
+      "ingredient": {
+        "item": "spectrum:light_blue_pigment"
+      },
+      "ingredient_count_per_bowl": 16,
+      "experience": 3200
     }
   ],
   "required_advancement": "spectrum:unlocks/enchantments/treasure_hunter"
