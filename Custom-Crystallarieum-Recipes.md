@@ -13,8 +13,8 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 | seconds_per_growth_stage          | int                          |         | How long each block state should persist until it get's advanced to the next                                                                                                                                                                                                                                                                                |
 | ink_color                         | color identifier             |         | The Ink Color needed to grow this recipe                                                                                                                                                                                                                                                                                                                    |
 | ink_cost_tier                     | int                          |         | Defines how much Ink is consumed every second. Higher the more valuable a resources is. From 1 (coal) to 4 (endgame resources). 0 means no ink is required.                                                                                                                                                                                                 |
-| grows_without_catalyst            |                              |         | If true, the player is not required to supply a Catalyst for this recipe to work                                                                                                                                                                                                                                                                               |
-| catalysts                         | crystallarieum catalyst list |         | A list of Catalsts that will modify this recipes properties, when supplied; see below                                                                                                                                                                                                                                                                       |
+| grows_without_additive            |                              |         | If true, the player is not required to supply an Additive for this recipe to work                                                                                                                                                                                                                                                                               |
+| additives                         | crystallarieum additive list |         | A list of Additives that will modify this recipes properties, when supplied; see below                                                                                                                                                                                                                                                                       |
 | fluid                             | fluid ingredient             |         | The fluid that needs to be in the Crystallarieum                                                                                                                                                                                                                                                                                                            |
 | additional_recipe_manager_results | ItemStack list               | empty   | A list of ItemStacks, that shows up as outputs in recipe managers. If the recipe handles crystal cluster blocks, for example, you want to add the drops of the grown cluster blocks in here so the users can find them with their "how can I get that block" keybind in the recipe viewers. This has no gameplay relevance, but is a nice QoL thing for your players. |
 
@@ -35,7 +35,7 @@ The player can optionally supply Quitoxic Powder to make this growth process 3x 
 ```
 {
   "type": "spectrum:crystallarieum_growing",
-  "fluid_medium": {
+  "fluid": {
     "fluid": "spectrum:liquid_crystal"
   },
   "additional_recipe_manager_results": [
@@ -44,7 +44,7 @@ The player can optionally supply Quitoxic Powder to make this growth process 3x 
       "id": "spectrum:pure_iron"
     }
   ],
-  "catalysts": [
+  "additives": [
     {
       "consume_chance_per_second": 0.2,
       "growth_acceleration_mod": 4.0,
