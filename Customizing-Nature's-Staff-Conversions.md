@@ -11,7 +11,7 @@ You can specify additional conversions, or edit existing ones, by placing json f
 ```json
 {
   "input_block": "minecraft:azalea_leaves",
-  "output_state": "minecraft:azalea_leaves[persistent=true]",
+  "output_state": "minecraft:flowering_azalea_leaves[persistent=true]",
   "unlock_identifier": "spectrum:revive_dead_bush"
 }
 ```
