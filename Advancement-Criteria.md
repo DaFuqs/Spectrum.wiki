@@ -55,7 +55,7 @@ Triggered when a block is broken by a player.
 
 ### Properties
 * `(BrokenBlockPredicate) broken_block`:
-  * `(Identifier[]) blocks`: A list of block identifiers
+  * `(Identifier[]) blocks`: A block tag or list of blocks
   * `(StatePredicate) state`: A block state predicate
 
 ### Example
@@ -63,20 +63,26 @@ Triggered when a block is broken by a player.
 "criteria": {
   "broken_budding_block_with_resonance": {
     "trigger": "spectrum:block_broken",
-    "conditions": {
-      "player": {
-        "equipment": {
-          "mainhand": {
-            "enchantments": [
-              {
-                "enchantment": "spectrum:resonance"
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "predicates": {
+                "minecraft:enchantments": [
+                  {
+                    "enchantments": "spectrum:resonance",
+                    "levels": {
+                      "min": 1
+                    }
+                  }
+                ]
               }
-            ]
+            }
           }
+        },
+        "block": {
+          "blocks": "#spectrum:budding_blocks"
         }
-      },
-      "broken_block": {
-        "tag": "spectrum:budding_blocks"
       }
     }
   }
