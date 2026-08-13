@@ -56,35 +56,46 @@ Triggered when a block is broken by a player.
 ### Properties
 * `(BrokenBlockPredicate) broken_block`:
   * `(Identifier[]) blocks`: A block tag or list of blocks
-  * `(StatePredicate) state`: A block state predicate
+  * `(ContextAwarePredicate) location`: A list of conditions to check, identical to the one used in `minecraft:item_used_on_block`
 
 ### Example
 ```json
 "criteria": {
-  "broken_budding_block_with_resonance": {
-    "trigger": "spectrum:block_broken",
-      "conditions": {
-        "player": {
-          "equipment": {
-            "mainhand": {
-              "predicates": {
-                "minecraft:enchantments": [
-                  {
-                    "enchantments": "spectrum:resonance",
-                    "levels": {
-                      "min": 1
-                    }
-                  }
-                ]
+"broken_budding_block_with_resonance": {
+  "trigger": "spectrum:block_broken",
+  "conditions": {
+    "player": {
+      "type_specific": {
+        "type": "minecraft:player",
+        "advancements": {
+          "spectrum:unlocks/enchantments/resonance_usage": true
+        }
+      },
+      "equipment": {
+        "mainhand": {
+          "predicates": {
+            "minecraft:enchantments": [
+              {
+                "enchantments": "spectrum:resonance",
+                "levels": {
+                  "min": 1
+                }
               }
-            }
+            ]
           }
-        },
-        "block": {
-          "blocks": "#spectrum:budding_blocks"
         }
       }
-    }
+    },
+    "location": [
+      {
+        "condition": "minecraft:location_check",
+        "predicate": {
+          "block": {
+            "blocks": "#spectrum:budding_blocks"
+          }
+        }
+      }
+    ]
   }
 }
 ```
