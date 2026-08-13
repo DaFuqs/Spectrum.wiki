@@ -43,6 +43,7 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | additional_drink_duration_ticks         | int     | Makes the potion's drink animation take longer. Negative values decrease drinking time, making it be consumed faster (down to a cap of 8 ticks)                                                                                                         |
 | random_color                            | boolean | Gives the potion a random color. Supersedes black color of `unidentifiable`                                                                                                         |
 | additional_effects                      | list     | List of effect definitions that mirror [Potion Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Potion-Workshop-Brewing-Recipes), with an additional added `chance` property. (see example below)                                                                                                        |
+| color                                   | int      | The color to color the potion in. If multiple reagents with that property are used, they will be blended (same goes to `random_color`.                                                                                                        |
 
 ## Recipe viewer Support
 Each recipe will be visible via Recipe Viewers (REI, EMI), if installed.
