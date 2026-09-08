@@ -6,8 +6,9 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 | Entry                             | Type                         | Default | Description                                                                                                                                                                                                                                                                                                                                                 |
 |-----------------------------------|------------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | group                             | string                       | empty   | A string that represents a recipe group. Recipes with a common group will only trigger a single unlock popup, if multiple are unlocked at once. Add a localization string "recipeGroup.spectrum.<>" so the toast popup is properly localized                                                                                                                |
-| secret                            | boolean                      | false   | If true, the recipe will never be listed in recipe listing mods                                                                                                                                                                                                                                                                                             |
 | required_advancement              | advancement_identifier       | empty   | The advancement a player needs to have to be able to see this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked                                                                                                                                                                                        |
+| reveal_secret_advancement             | advancement_identifier | empty   | If set, the recipe shows up as a secret in recipe viewers at first, until the player has the set advancement. You can set a hint by adding a lang key `recipe.spectrum.<recipe_type_id>.secret.<recipe_id>.hint`                                                                                                                                                                                                                                      |
+| additional_recipe_viewer_results      | itemstack list         | empty   | Items that will be considered an "output" of the recipe for recipe viewers when pressing "R". Has no gameplay relevance, but is a nice QoL thing for your players, if your recipe does something funky.                                                                                                                                                                                                                                       |
 | ingredient                        | ingredient                   |         | The ingredient that has to be thrown onto the Crystallarieum to start the recipe                                                                                                                                                                                                                                                                            |
 | growth_stage_states               | block state list             |         | When a valid ingredient is found on top of the Crystallarieum, the first block state is getting placed. This block state is advanced every time `seconds_per_growth_stage` has elapsed, until the last state is reached and the recipe deemed finished                                                                                                      |
 | seconds_per_growth_stage          | int                          |         | How long each block state should persist until it get's advanced to the next                                                                                                                                                                                                                                                                                |
@@ -27,10 +28,10 @@ The Crystallarieum can be best described as a player created, ink-powered artifi
 | consume_chance_per_second | float      | 1.0     | The chance for the catalyst to get used up (0.0: never; 1.0: 100 % every   second)          |
 
 
-## Example: Growing Iron Clusters/Native Iron from Raw Iron
+## Example: Growing Iron Clusters/Pure Iron from Raw Iron
 To grow Iron in the Crystallarieum, the player has to either throw raw iron on top (the crystallarieum decrements that item stack by 1 and plants a Small Iron Bud on top of it), or place any block state listed in the recipes `growth_stage_states`. The Crystallarieum will slowly grow through all possible stages until the last one is reached.
 
-The player can optionally supply Quitoxic Powder to make this growth process 3x as fast (`growth_acceleration_mod`) and since `ink_consumption_mod` is `0.5` it will only use half the usual amount of Ink (grows 3x as fast & only consumes 1/2 the amount of ink => x6 more Ink efficient).
+The player can optionally supply Iron Nuggets to make this growth process 4x as fast (`growth_acceleration_mod`) and since `ink_consumption_mod` is `0.5` it will only use half the usual amount of Ink.
 
 ```
 {
@@ -52,22 +53,6 @@ The player can optionally supply Quitoxic Powder to make this growth process 3x 
         "item": "minecraft:iron_nugget"
       },
       "ink_consumption_mod": 0.5
-    },
-    {
-      "consume_chance_per_second": 0.05,
-      "growth_acceleration_mod": 8.0,
-      "ingredient": {
-        "item": "spectrum:bedrock_dust"
-      },
-      "ink_consumption_mod": 2.0
-    },
-    {
-      "consume_chance_per_second": 0.02,
-      "growth_acceleration_mod": 1.5,
-      "ingredient": {
-        "item": "spectrum:neolith"
-      },
-      "ink_consumption_mod": 0.25
     }
   ],
   "growth_stage_states": [
