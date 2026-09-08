@@ -22,6 +22,7 @@
 + [Preservation Blocks](https://github.com/DaFuqs/Spectrum/wiki/Preservation-Blocks)
 
 <u><b>Recipe Types</b></u>
++ [Custom Crafting Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Crafting-Recipes)
 + [Custom Pigment Pedestal Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Pigment-Pedestal-Recipes)
 + [Custom Anvil Crushing Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Anvil-Crushing-Recipes)
 + [Custom Fusion Shrine Recipes](https://github.com/DaFuqs/Spectrum/wiki/Custom-Fusion-Shrine-Recipes)
