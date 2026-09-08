@@ -8,8 +8,9 @@ NOTE: If you plan adding alcoholic beverages (maybe your pack has a mod that add
 | Entry                       | Type                     | Default | Description                                                                                                                                                                                                                                                             |
 |-----------------------------|--------------------------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | group                       | string                   | empty   | A string that represents a recipe group. Recipes with a common group will   only trigger a single unlock popup, if multiple are unlocked at once. Add a   localization string   "recipeGroup.spectrum.<<your_group_string>>" so the   toast popup is properly localized |
-| secret                      | boolean                  | false   | If true, the recipe will never be listed in recipe listing mods, like REI                                                                                                                                                                                               |
 | required_advancement        | advancement_identifier   | empty   | The advancement a player needs to have to be able to see this recipe. Spectrum will automatically show a toast to the player when this advancement has been unlocked                                                                   |
+| reveal_secret_advancement             | advancement_identifier | empty   | If set, the recipe shows up as a secret in recipe viewers at first, until the player has the set advancement. You can set a hint by adding a lang key `recipe.spectrum.<recipe_type_id>.secret.<recipe_id>.hint`                                                                                                                                                                                                                                      |
+| additional_recipe_viewer_results      | itemstack list         | empty   | Items that will be considered an "output" of the recipe for recipe viewers when pressing "R". Has no gameplay relevance, but is a nice QoL thing for your players, if your recipe does something funky.                                                                                                                                                                                                                                       |
 | ingredients                 | list of <= 5 ingredients |         | The ingredients that have to be put into the Barrel before sealing it with a Colored Plank                                                                                                                                                                            |
 | fluid                       | [fluid ingredient](https://github.com/DaFuqs/Spectrum/wiki/Fluid-Ingredients)          |         | The fluid that has to be in the barrel                                                                                                                                                                                                                                  |
 | min_fermentation_time_hours | integer                  | 24      | The amount of real-life hours this recipe takes to finish. Counted even if the game is not running.                                                                                                                                                                   |
@@ -105,7 +106,7 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
     "fluid": "minecraft:water"
   },
   "tapping_item": "minecraft:glass_bottle",
-  "fermentation_data": {
+  "fermentation": {
     "fermentation_speed_mod": 1.25,
     "effects": [
       {
@@ -136,15 +137,6 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
           {
             "min_alc": 6,
             "potency": 1
-          }
-        ]
-      },
-      {
-        "id": "minecraft:glowing",
-        "base_duration": 4800,
-        "potency": [
-          {
-            "potency": 0
           }
         ]
       },
@@ -180,10 +172,15 @@ To get one out of the Barrel, the player has to click on it with a Glass Bottle.
     ]
   },
   "result": {
-    "item": "spectrum:infused_beverage",
+    "id": "spectrum:infused_beverage",
     "count": 4,
-    "nbt": "{Variant: \"apple_cider\", Color: 15032656 }"
+    "components": {
+      "spectrum:infused_beverage": {
+        "color": 15032656,
+        "variant": "apple_cider"
+      }
+    }
   },
-  "required_advancement": "spectrum:milestones/confirmed_drinking_age"
+  "required_advancement": "spectrum:triggers/confirmed_drinking_age"
 }
 ```
