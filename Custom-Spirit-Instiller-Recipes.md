@@ -18,8 +18,8 @@ The Spirit Instiller is a Structure unlocked in Midgame. The structure features 
 | disable_yield_and_efficiency_upgrades | boolean                | false   | When true, yield and efficiency upgrades do not affect the output of this   recipe                                                                                                                                                                                      |
 | result                                | item_stack             |         | Output item stack, supports NBT                                                                                                                                                                                                                                         |
 
-## Example: Creating the Ominous Sapling
-The creation of the Ominous Sapling by combining a common Sapling with a Spectral Shard using Vegetal as binding agent.
+## Example: An alternate Red Sapling recipe
+The creation of a Red Sapling by combining a common Sapling with Red Dye using Vegetal as binding agent.
 
 ```
 {
@@ -30,13 +30,13 @@ The creation of the Ominous Sapling by combining a common Sapling with a Spectra
     "tag": "minecraft:saplings"
   },
   "ingredient2": {
-    "item": "spectrum:spectral_shard"
+    "item": "spectrum:red_dye"
   },
   "center_ingredient": {
     "item": "spectrum:vegetal"
   },
   "result" : {
-    "item": "spectrum:ominous_sapling"
+    "id": "spectrum:red_sapling"
   },
   "required_advancement": "spectrum:lategame/spectrum_lategame"
 }
