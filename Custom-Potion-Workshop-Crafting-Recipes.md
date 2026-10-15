@@ -67,7 +67,7 @@ The creation of Lava by utilising a Wet Lava Sponge. The Wet Lava Sponge will no
     "item": "spectrum:orange_pigment"
   },
   "result" : {
-    "item": "minecraft:lava_bucket"
+    "id": "minecraft:lava_bucket"
   }
 }
 ```
