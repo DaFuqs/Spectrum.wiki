@@ -33,17 +33,17 @@ The Cinderhearth needs Orange Ink to function. Other types of Ink modify the way
   "experience": 1.0,
   "results": [
     {
-      "item": "minecraft:iron_ingot",
+      "id": "minecraft:iron_ingot",
       "count": 2,
       "chance": 1.0
     },
     {
-      "item": "minecraft:iron_nugget",
+      "id": "minecraft:iron_nugget",
       "count": 3,
       "chance": 0.2
     },
     {
-      "item": "minecraft:iron_block",
+      "id": "minecraft:iron_block",
       "count": 1,
       "chance": 0.05
     }
