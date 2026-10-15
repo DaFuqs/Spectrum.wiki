@@ -102,7 +102,7 @@ Keep in mind that players that have not unlocked the "advanced" stage of pedesta
     }
   ],
   "result": {
-    "item": "spectrum:pedestal_all_basic",
+    "id": "spectrum:pedestal_all_basic",
     "count": 1
   },
   "required_advancement": "spectrum:unlocks/blocks/cmy_pedestal",
