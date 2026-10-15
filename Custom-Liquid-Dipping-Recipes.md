@@ -23,7 +23,7 @@ Dropping Stone into Liquid Crystal converts it to Deepslate.
     "item": "minecraft:stone"
   },
   "result" : {
-    "item": "minecraft:deepslate",
+    "id": "minecraft:deepslate",
     "count": 1
   }
 }
