@@ -28,7 +28,7 @@ Anvil Crushing recipes are "crafted" by dropping an item stack on the ground and
   "crushedItemsPerPointOfDamage": 2,
   "experience": 0.0,
   "result" : {
-    "item": "minecraft:blaze_powder",
+    "id": "minecraft:blaze_powder",
     "count": 4
   },
   "particleEffectIdentifier": "lava",
