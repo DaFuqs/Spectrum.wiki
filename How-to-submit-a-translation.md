@@ -29,6 +29,6 @@ Feel free to reach out to the team directly, like via Discord! We will be happy 
 ## Why no Crowdin?
 Spectrum has a LOT of lang.
 
-When I checked out Crowdin in September 2026, [the free plan was limited to 60k Words](https://crowdin.com/pricing). The english language file alone consisted of like 50k words at the time due to the sheer size of the mod. Supporting the top 20 languages at Crowdin would leave us with 50k*20 words (and growing), with an estimated cost of 250€ / month.
+When I checked out Crowdin in September 2026, [the free plan was limited to 60k Words](https://crowdin.com/pricing). Spectrum's english language file alone consisted of like 50k words at the time. Block and item names, advamcents and especially all the guidebook entries add up fast. Supporting the top 20 languages at Crowdin would leave us with 50k*20 words (and growing), with an estimated cost of 250€ / month.
 
 With Spectrum being developed solely as a passion project, this is not something I will ever be able to afford.
