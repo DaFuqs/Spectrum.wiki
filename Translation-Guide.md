@@ -10,33 +10,35 @@ As you might notice I am a big music & meme fan.
 Azure, like the color
 
 #### Quitoxic Reeds
-  "block.spectrum.quitoxic_reeds": "Quitoxic Reeds",
-quitoxic; entirely made up, minus the 'toxic' referencing its outlandish appearance
+Mostly a made up name  
+qui-'toxic' references its outlandish appearance more than it actually being toxic (tummy ache material, though)
 
 #### Radiating Ender
-  "block.spectrum.radiating_ender": "Radiating Ender",
+It originates from Endermen! (and is liked to the End in lore)
+Radiating Ender really does radiate - it is not radioactive, but it... tinkers with spacetime a bit.
 
 #### Downstone
-Downstone is named after Dawnstone, a metal prominent in all kinds of fandoms (german pythology, pokemon, warhammer, dragon age, ...), but phrased as 
-"down", since, well, it generates in the deeper down. De-mystifying what people see as a very rare stone by prepending it with something so generic as "stone" seemed funny and fitting for me for a kinda mythical blocks that is literally everywhere in the DD. 
+Downstone is named after Dawnstone, a metal prominent in all kinds of fandoms (german mpythology, pokemon, warhammer, dragon age, ...), but spun as 
+"down", since, well, it generates in the Deeper Down.  
+De-mystifying what people see as a very rare stone by prepending it with something so generic as "stone" seemed funny and fitting for me for a kinda mythical blocks that is literally everywhere in the dimension.
 
 #### Paltaeria
-  "block.spectrum.paltaeria_ore": "Paltaeria Ore",
-paltaeria:  Pale + Aerial (air-y)
+Pale + Aerial (air-y)
 
 #### Stratine
-  "block.spectrum.stratine_ore": "Stratine Ore",
+<I do not remember, actually>
 
 #### Noxwood
-noxwood; the word "nox" is the Latin word for night (nox, nocis), hence night-wood
+"nox" is the Latin word for night (nox, nocis), hence night-wood
 
 ### Locations
 
 #### The Deeper Down
-"block.spectrum.deeper_down_portal": "Portal Deeper Down", // The dimension is literally "deeper down", so this is what the player references it as
+The dimension is literally "deeper down", so this is what the player references it as.  
+The Lightweavers that came before the player knew it as something else, but that's not something the player would know at the time of discovery.
   
 #### Preservation Structures / Stone / Turrets / ...
-  "block.spectrum.preservation_stone": "Preservation Stone",
+<WIP>
 
 ### The Player's creations
 
@@ -67,7 +69,9 @@ Like a dam, it keeps problems away until it breaks.
   "item.spectrum.blackest_lotus": "Blackest Lotus", // Botania compat item. Botania comes with the "Black Lotus" and the "Blacker Lotus", referencing a famous MTG card
   "item.spectrum.least_black_lotus": "Blackest Lotus", // Botania compat item. Botania comes with the "Black Lotus" and the "Blacker Lotus", referencing a famous MTG card
 
+  // Fantasy RPG races, having physical abilities matching the pieces effects
   "item.spectrum.fetchling_helmet": "Fetchling Helmet",
+  "item.spectrum.ferocious_chestplate": "Ferocious Chestplate",
   "item.spectrum.oread_boots": "Oread Boots",
   "item.spectrum.sylph_leggings": "Sylph Leggings",
 
@@ -114,27 +118,26 @@ Like a dam, it keeps problems away until it breaks.
   "advancements.spectrum.eat_each_cookbook_heavy_meal.title": "The Gourmand", // A chubby Rainworld character
   "advancements.spectrum.enchant_seven_league_boots.title": "Hell for Leather", // An english saying
   "advancements.spectrum.equip_neat_ring.title": "Neat", // is a mod by Vazkii
-  "advancements.spectrum.fill_knowledge_gem.title": "I dumped CHA instead", // 
-  "advancements.spectrum.fill_knowledge_gem_for_real_this_time.title": "My INT-Mod is +6", // 
+  "advancements.spectrum.fill_knowledge_gem.title": "I dumped CHA instead", // RPG reference
+  "advancements.spectrum.fill_knowledge_gem_for_real_this_time.title": "My INT-Mod is +6", // RPG reference
   "advancements.spectrum.fill_pigment_palette.title": "So much Room for Activities", // A meme
   "advancements.spectrum.find_excavation_site.title": "Very Boring", // wordplay on boring having two meanings
-  "advancements.spectrum.grow_bismuth_in_crystallarieum.title": "A solid Improvement",
-  "advancements.spectrum.get_tool_with_inertia_500_blocks_broken.title": "The fastest Pick in the West",
-  "advancements.spectrum.grow_bismuth_in_crystallarieum.title": "A solid Improvement",
-  "advancements.spectrum.kill_a_mob_with_frenzy3.title": "Dark Passion Play",
-  "advancements.spectrum.kill_entity_with_jeopardant_and_half_a_heart.title": "Living on the Edge",
-  "advancements.spectrum.manifest_memory.title": "Back Again",
-  "advancements.spectrum.plant_ominous_sapling.title": "Let it grow, let it grow!",
-  "advancements.spectrum.pluck_blood_orchid_petal.title": "They fear me, they fear me not",
+  "advancements.spectrum.get_tool_with_inertia_500_blocks_broken.title": "The fastest Pick in the West", // "the fastest draw in the west" meme
+  "advancements.spectrum.grow_bismuth_in_crystallarieum.title": "A solid Improvement", // "solid" can be understoof in two ways here
+  "advancements.spectrum.kill_a_mob_with_frenzy3.title": "Dark Passion Play", // Album by Nightwish
+  "advancements.spectrum.kill_entity_with_jeopardant_and_half_a_heart.title": "Living on the Edge", // Song by Aerosmith
+  "advancements.spectrum.manifest_memory.title": "Back Again", // Song by ArchieV / Archie (https://www.youtube.com/watch?v=91wK-WFHAhQ)
+  "advancements.spectrum.plant_ominous_sapling.title": "Let it grow, let it grow!", // Willemijn Verkaik - "Let it go!"
+  "advancements.spectrum.pluck_blood_orchid_petal.title": "They fear me, they fear me not", // Based on the "she loves me, she loves me not" rhyme
   "advancements.spectrum.put_too_many_low_gravity_blocks_into_animal.title": "I must go, my planet needs me",
-  "advancements.spectrum.reached_dd_floor.title": "Bedrock 2: Electric Boogaloo",
+  "advancements.spectrum.reached_dd_floor.title": "Bedrock 2: Electric Boogaloo", // based on the "... 2: Electric Boogaloo" meme
   "advancements.spectrum.revive_dead_bush.title": "Revivify", // A Pathfinder healing spell (https://www.d20pfsrd.com/magic/variant-magic-rules/rune-magic/script-list/revivify/)
-  "advancements.spectrum.solve_wireless_redstone_preservation_ruin.title": "Remote Connected",
-  "advancements.spectrum.start_crafting_time_consuming_pedestal_recipe.title": "Being Paintient",
+  "advancements.spectrum.solve_wireless_redstone_preservation_ruin.title": "Remote Connected", // In Flames - Cloud Connected
+  "advancements.spectrum.start_crafting_time_consuming_pedestal_recipe.title": "Being Paintient", // Being patient =/= paint
   "advancements.spectrum.tap_suspicious_brew.title": "Not a Cow's Udder Juice", // "Milk"
-  "advancements.spectrum.use_perturbed_eye.title": "I like to move it, move it",
-  "advancements.spectrum.become_enlightened.title": "The Professional Catposter", // This was a 
-  "advancements.spectrum.failed_creating_empty_or_blacklisted_spawner.title": "This Ain't It, Chief",
+  "advancements.spectrum.use_perturbed_eye.title": "I like to move it, move it", // Song by Erick Morillo
+  "advancements.spectrum.become_enlightened.title": "The Professional Catposter", // Based on an ARG on the Spectrum Discord, where lots of 'A' were involved. Hosted by Noaaaaaaaaaan
+  "advancements.spectrum.failed_creating_empty_or_blacklisted_spawner.title": "This Ain't It, Chief", // based on a meme template
 }
 ```
 
