@@ -2,10 +2,94 @@ There are quite a few word plays which origins aren't clear for people from diff
 
 As you might notice I am a big music & meme fan.
 
+---
+
+### Natural Resources
+
+#### Azurite
+Azure, like the color
+
+#### Quitoxic Reeds
+  "block.spectrum.quitoxic_reeds": "Quitoxic Reeds",
+quitoxic; entirely made up, minus the 'toxic' referencing its outlandish appearance
+
+#### Radiating Ender
+  "block.spectrum.radiating_ender": "Radiating Ender",
+
+#### Downstone
+Downstone is named after Dawnstone, a metal prominent in all kinds of fandoms (german pythology, pokemon, warhammer, dragon age, ...), but phrased as 
+"down", since, well, it generates in the deeper down. De-mystifying what people see as a very rare stone by prepending it with something so generic as "stone" seemed funny and fitting for me for a kinda mythical blocks that is literally everywhere in the DD. 
+
+#### Paltaeria
+  "block.spectrum.paltaeria_ore": "Paltaeria Ore",
+paltaeria:  Pale + Aerial (air-y)
+
+#### Stratine
+  "block.spectrum.stratine_ore": "Stratine Ore",
+
+#### Noxwood
+noxwood; the word "nox" is the Latin word for night (nox, nocis), hence night-wood
+
+### Locations
+
+#### The Deeper Down
+"block.spectrum.deeper_down_portal": "Portal Deeper Down", // The dimension is literally "deeper down", so this is what the player references it as
+  
+#### Preservation Structures / Stone / Turrets / ...
+  "block.spectrum.preservation_stone": "Preservation Stone",
+
+### The Player's creations
+
+#### Spirit Sallow
+The Spirit Sallow is a - yet as of writing - unimplemented tree comparable to a off-white glowing weeping willow (beautiful trees, I love them <3).  
+It's name references the Spirit Sallows from the Ori games by Moon Studios.
+
+#### Neolith
+An own creation both by the player, thus named as such.  
+"neo"="new" and "lith" being a common syllable for rocks.
+
+#### Bidents
+Tridents with two (bi) pokers!
+
+#### Dike
+Dike is a shield around the players, made by the same aura that is visible with Azurite Ore and other Azurite blocks, but much thicker.  
+Trinkets made from Azurite form a bubble of energy around the player and hold it there, like a soap bubble.  
+Regenerating this bubble takes a while, once popped, hence the regeneration being rather slow, once depleted.  
+Like a dam, it keeps problems away until it breaks. 
+
+**Note**: Dike like dam, not Dyke like lesbian. Though I am all for it. Free love, whooooo!
+
+## Other / Minor Things
+```json5
+{
+  "block.spectrum.bottomless_bundle": "Bottomless Bundle", // In Pathfinder, the Bottomless Bag is a famous item fitting lots of stuff
+  "block.spectrum.shimmel": "Shimmel", // derived from the german "Schimmel" (mold / mildew)
+  "item.spectrum.blackest_lotus": "Blackest Lotus", // Botania compat item. Botania comes with the "Black Lotus" and the "Blacker Lotus", referencing a famous MTG card
+  "item.spectrum.least_black_lotus": "Blackest Lotus", // Botania compat item. Botania comes with the "Black Lotus" and the "Blacker Lotus", referencing a famous MTG card
+
+  "item.spectrum.fetchling_helmet": "Fetchling Helmet",
+  "item.spectrum.oread_boots": "Oread Boots",
+  "item.spectrum.sylph_leggings": "Sylph Leggings",
+
+  "item.spectrum.freigeist": "Freigeist", // German word for "freethinker"; "frei" also means "free", "geist" is "ghost" - referencing hardcore death
+  "item.spectrum.le_fishe_au_chocolat": "Le Fishe au Chocolat",
+  "item.spectrum.lucky_roll": "Lucky Roll", // It is a roll; Lucky Roll can also be a highroll in RPGs / digital games / ...
+  "item.spectrum.myceylon": "Myceylon", // Ceylon Cinnamon
+  "item.spectrum.neat_ring": "A Neat Ring", // is a mod by Vazkii
+  "item.spectrum.neat_ring.tooltip": "§7§oIt's neat", // is a mod by Vazkii
+  "item.spectrum.surstromming": "Surstromming", // Stinky fish dish
+  "item.spectrum.seven_league_boots": "Seven-League Boots", // Based on boots from Hop-o'-My-Thumb, famous european folklore
+
+  "block.spectrum.vantaclast": "Vantaclast", // Vantablack is considered the "blackest black" color
+  "block.spectrum.daydreamer": "Daydreamer", // Generates Ink passively based on weather/daytime, so it dreams "ink" into existence by lying in the grass, watching the clouds
+}
+```
+
+## Advancements with nudges & references
 ```json5
 {
   "advancements.spectrum.break_cracked_dragonbone.title": "The Dragon lies Bleeding" // references a song with the same title by Hammerfall
-"advancements.spectrum.break_decayed_bedrock.title": "Groundbreaking"
+  "advancements.spectrum.break_decayed_bedrock.title": "Groundbreaking" // Word with double meaning: you are literally breaking the ground, which is a groundbreaking event
   "advancements.spectrum.build_spirit_instiller_structure.title": "The Will of the Wisps", // References the Ori game by the same name by Moon Studios
   "advancements.spectrum.carry_too_many_heavy_gravity_blocks.title": "Encumbrance? We ignored that", // Nudge to classical tabletop RPGs that have rules for encumbrance/carrying too much stuff, that are rarely respected
   "advancements.spectrum.collect_all_basic_pigments_besides_brown.title": "Brown is weird", // References a populat youtube video by the channel Tech Connections (linked in the guidebook)
@@ -51,46 +135,6 @@ As you might notice I am a big music & meme fan.
   "advancements.spectrum.use_perturbed_eye.title": "I like to move it, move it",
   "advancements.spectrum.become_enlightened.title": "The Professional Catposter", // This was a 
   "advancements.spectrum.failed_creating_empty_or_blacklisted_spawner.title": "This Ain't It, Chief",
-
-  "block.spectrum.azurite_ore": "Azurite Ore", // Azure, like the color
-  "block.spectrum.bottomless_bundle": "Bottomless Bundle",
-  "block.spectrum.cyan_spirit_sallow_vines_body": "Cyan Spirit Sallow Vines",
-  "block.spectrum.deeper_down_portal": "Portal Deeper Down", // The dimension is literally "deeper down", so this is what the player references it as
-  "block.spectrum.dike_gate": "Dike Gate",
-  "block.spectrum.neolith_block": "Block of Neolith",
-  "block.spectrum.paltaeria_ore": "Paltaeria Ore",
-  "block.spectrum.preservation_stone": "Preservation Stone",
-  "block.spectrum.quitoxic_reeds": "Quitoxic Reeds",
-  "block.spectrum.radiating_ender": "Radiating Ender",
-  "block.spectrum.shimmel": "Shimmel",
-  "block.spectrum.stratine_ore": "Stratine Ore",
-  "entity.spectrum.bident": "Bident", // It's a Trident with two (bi) pokers
-  "item.spectrum.blackest_lotus": "Blackest Lotus",
-  "item.spectrum.fetchling_helmet": "Fetchling Helmet",
-  "item.spectrum.freigeist": "Freigeist",
-  "item.spectrum.le_fishe_au_chocolat": "Le Fishe au Chocolat",
-  "item.spectrum.lucky_roll": "Lucky Roll",
-  "item.spectrum.myceylon": "Myceylon",
-  "item.spectrum.neat_ring": "A Neat Ring",
-  "item.spectrum.neat_ring.tooltip": "§7§oIt's neat",
-  "item.spectrum.neolith": "Neolith",
-  "item.spectrum.oread_boots": "Oread Boots",
-  "item.spectrum.paltaeria_gem": "Paltaeria Gem",
-  "item.spectrum.stratine_fragments": "Stratine Fragments",
-  "item.spectrum.stratine_gem": "Stratine Gem",
-  "item.spectrum.surstromming": "Surstromming",
-  "item.spectrum.seven_league_boots": "Seven-League Boots",
-  "item.spectrum.sylph_leggings": "Sylph Leggings",
-  "block.spectrum.vantaclast": "Vantaclast",
-  "block.spectrum.daydreamer": "Daydreamer",
-
-
-
-paltaeria:  Pale + Aerial (air-y)
-stratine
-noxwood; the word "nox" is the Latin word for night (nox, nocis), hence night-wood
-quitoxic; entirely made up, minus the 'toxic' referencing its outlandish appearance
-Downstone is named after Dawnstone, a metal prominent in all kinds of fandoms (german pythology, pokemon, warhammer, dragon age, ...), but phrased as "down", since, well, it generates in the deeper down. De-mystifying what people see as a very rare stone by prepending it with something so generic as "stone" seemed funny and fitting for me for a kinda mythical blocks that is literally everywhere in the DD. 
 }
 ```
 
