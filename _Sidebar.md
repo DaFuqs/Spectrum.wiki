@@ -10,7 +10,8 @@
 + [Main Progression Steps](https://github.com/DaFuqs/Spectrum/wiki/Main-Progression-Steps) (MAJOR SPOILERS)
 
 <u><b>For Translators</b></u>
-+ [Translation Guide](https://github.com/DaFuqs/Spectrum/wiki/translation-guide)
++ [How to submit a translation](https://github.com/DaFuqs/Spectrum/wiki/how-to-submit-a-translation)
++ [Translation Guide / Tips](https://github.com/DaFuqs/Spectrum/wiki/translation-guide)
 
 <u><b>For Server Admins / Modpack Creators</b></u>
 + [Integrating into Modpacks](https://github.com/DaFuqs/Spectrum/wiki/Integrating-Into-Modpacks-&-Servers)
