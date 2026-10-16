@@ -15,8 +15,7 @@ Assuming you have not worked with Github before. If you did, you probably know w
   - the file format json consists of key-value pairs (`"my.translation.key": "Ingame Text"`), split via comma & newlines, wrapped in `{}` at the start and end of the file
 3. Find out the locale code of the language you want to translate to
   - [The Minecraft Wiki](https://minecraft.wiki/w/Language) has the full list of languages Minecraft currently supports (column "Locale Code JE")
-  - 
-4. Figure out if there is already a file named `<your locale code>.json`
+4. Figure out if there is already a file named `<your locale code>.json` in your copy of Spectrum
   - If there is, someone already submitted translations for that language! Github lists when it was last modified - it might be outdated and thus might need tweaking anyways
   - if the file does not exist, create it using "Add File"/"Upload File" in Githubs GUI. The `en_us.json` is the "main" language file, you can use that as a template
 5. Do the actual translating
