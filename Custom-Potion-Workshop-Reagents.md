@@ -47,10 +47,10 @@ Values can be negative, so you can use negative entries to balance powerful ones
 | color                                   | int      | The color to color the potion in. If multiple reagents with that property are used, they will be blended (same goes to `random_color`.                                                                                                        |
 
 ## Recipe viewer Support
-Each recipe will be visible via Recipe Viewers (REI, EMI), if installed.
+Each reagent will be visible via Recipe Viewers (REI, EMI), if installed.
 Each reagent will display a description text in the format `"spectrum.rei.potion_workshop_reacting.<<minecraft / mod_id>>.<<item_id>>"` that you should add to your language file. Feel free to keep this description a bit vague and not list exact numbers.
 
-## Example: Replicating the Splash Potion mechanic
+## Example 1: Replicating the Splash Potion mechanic
 
 ```
 {
@@ -62,8 +62,23 @@ Each reagent will display a description text in the format `"spectrum.rei.potion
 }
 ```
 
-## Example: Using a list of modifiers
-You can also define a list of modifiers. When a potion is brewed, one of those will be selected at random. This Reagent will only be viewable in REI when the player got the specified advancement. They, however, would be able to use the reagent regardless before that, if they got hold of that item.
+## Example 2: Multiple effects
+This reagent creates splash potions and additionally adds a random positive effect.  
+Since `required_advancement` is set, this reagent will only be displayed in recipe viewers, once when the player got the specified advancement. They, however, would be able to use the reagent regardless before that, if they got hold of that item.
+
+```
+{
+  "type": "spectrum:potion_workshop_reacting",
+  "item": "minecraft:gunpowder",
+  "modifiers": {
+    "make_splashing": true,
+    "additional_random_positive_effect_count": 1.0
+  }
+}
+```
+
+## Example 3: Random Reagents
+If you define a list of modifiers, when a potion is brewed, one entry will be selected at random.
 
 ```
 {
@@ -90,8 +105,8 @@ You can also define a list of modifiers. When a potion is brewed, one of those w
 }
 ```
 
-## Example: A modifier that adds an additonal effect
-Using Sand as a reagent has a 50% chance to add the glowing effect to the potion.
+## Example 4: A reagent that adds an additonal effect
+Sand will result in a 50% chance to add the glowing effect to the potion.
 
 ```json
 {
